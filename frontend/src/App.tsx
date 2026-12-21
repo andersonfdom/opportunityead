@@ -9,10 +9,12 @@ import { AdminPage } from "./pages/AdminPage";
 import { Icon } from "./components/Icon";
 import { ContentCard } from "./components/ContentCard";
 import { BookingPage } from "./pages/BookingPage";
+import { TrustPage, TrustFooter, TRUST_PATHS } from "./pages/TrustPage";
 
 export function App({ data }: { data: Bootstrap }) {
   let body;
-  if (data.notFound)
+  if (TRUST_PATHS.includes(data.path)) body = <TrustPage path={data.path} />;
+  else if (data.notFound)
     body = (
       <main id="conteudo" className="site-main not-found">
         <div className="container container--narrow not-found__inner">
@@ -150,6 +152,7 @@ export function App({ data }: { data: Bootstrap }) {
       <Header site={data.site} />
       {body}
       <SourceLayout html={data.site.footer_layout} site={data.site} />
+      <TrustFooter />
     </PageContext.Provider>
   );
 }
