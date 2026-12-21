@@ -44,6 +44,12 @@ BACKUP_DIR = Path(
 if not BACKUP_DIR.is_absolute():
     BACKUP_DIR = APP_DIR / BACKUP_DIR
 INTEGRATIONS_ENABLED = os.getenv("INTEGRATIONS_ENABLED", "false").lower() == "true"
+# Dados públicos da empresa (preencher no .env de produção; sem valor inventado)
+COMPANY_LEGAL_NAME = os.getenv("COMPANY_LEGAL_NAME", "").strip()
+COMPANY_CNPJ = os.getenv("COMPANY_CNPJ", "").strip()
+COMPANY_ADDRESS = os.getenv("COMPANY_ADDRESS", "").strip()
+COMPANY_EMAIL = os.getenv("COMPANY_EMAIL", "").strip()
+CERTIFICATE_ISSUER = os.getenv("CERTIFICATE_ISSUER", "").strip()
 
 
 def validate_config():
