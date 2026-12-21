@@ -1,0 +1,17 @@
+[
+  {
+    "name": "opportunity-mail-sandbox-20261112230136",
+    "status": "stopped",
+    "data_preserved": true
+  },
+  {
+    "name": "opportunity-validation-20261112221717",
+    "status": "stopped",
+    "data_preserved": true
+  },
+  {
+    "name": "opportunity-validation-20261112230753",
+    "status": "stopped",
+    "data_preserved": true
+  }
+]

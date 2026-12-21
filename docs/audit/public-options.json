@@ -1,0 +1,20 @@
+{
+  "siteurl": "https://opportunityead.com",
+  "home": "https://opportunityead.com",
+  "blogname": "Opportunity",
+  "blogdescription": "",
+  "permalink_structure": "",
+  "blog_public": "1",
+  "show_on_front": "page",
+  "page_for_posts": "0",
+  "page_on_front": "22",
+  "wp_page_for_privacy_policy": "3",
+  "woocommerce_shop_page_id": "28",
+  "woocommerce_cart_page_id": "29",
+  "woocommerce_checkout_page_id": "30",
+  "woocommerce_myaccount_page_id": "31",
+  "woocommerce_permalinks": "a:5:{s:12:\"product_base\";s:7:\"produto\";s:13:\"category_base\";s:15:\"categoria-curso\";s:8:\"tag_base\";s:11:\"product-tag\";s:14:\"attribute_base\";s:0:\"\";s:22:\"use_verbose_page_rules\";b:0;}",
+  "active_plugins": "a:7:{i:1;s:66:\"all-in-one-wp-migration-unlimited-main/all-in-one-wp-migration.php\";i:2;s:33:\"escolaavancada/escolaavancada.php\";i:3;s:37:\"opportunity-core/opportunity-core.php\";i:4;s:45:\"widget-compat-helper/widget-compat-helper.php\";i:5;s:51:\"woocommerce-mercadopago/woocommerce-mercadopago.php\";i:6;s:27:\"woocommerce/woocommerce.php\";i:7;s:31:\"wp-cachepress/wp-cachepress.php\";}",
+  "template": "opportunity-ead",
+  "stylesheet": "opportunity-ead"
+}

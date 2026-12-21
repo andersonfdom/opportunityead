@@ -1,0 +1,206 @@
+[
+  {
+    "file": "plugins/opportunity-core/assets/js/testimonial-admin.js",
+    "exists": true,
+    "same_as_backup": true,
+    "backup_bytes": 1747
+  },
+  {
+    "file": "plugins/opportunity-core/includes/class-opportunity-core-content.php",
+    "exists": true,
+    "same_as_backup": true,
+    "backup_bytes": 41531
+  },
+  {
+    "file": "plugins/opportunity-core/includes/class-opportunity-core-leads.php",
+    "exists": true,
+    "same_as_backup": true,
+    "backup_bytes": 33814
+  },
+  {
+    "file": "plugins/opportunity-core/includes/class-opportunity-core-settings.php",
+    "exists": true,
+    "same_as_backup": true,
+    "backup_bytes": 15180
+  },
+  {
+    "file": "plugins/opportunity-core/includes/class-opportunity-core-course-importer.php",
+    "exists": true,
+    "same_as_backup": true,
+    "backup_bytes": 36725
+  },
+  {
+    "file": "plugins/opportunity-core/includes/class-opportunity-core-commerce.php",
+    "exists": true,
+    "same_as_backup": true,
+    "backup_bytes": 13434
+  },
+  {
+    "file": "plugins/opportunity-core/README.md",
+    "exists": true,
+    "same_as_backup": true,
+    "backup_bytes": 11342
+  },
+  {
+    "file": "plugins/opportunity-core/opportunity-core.php",
+    "exists": true,
+    "same_as_backup": true,
+    "backup_bytes": 1971
+  },
+  {
+    "file": "themes/opportunity-ead/index.php",
+    "exists": true,
+    "same_as_backup": true,
+    "backup_bytes": 1419
+  },
+  {
+    "file": "themes/opportunity-ead/front-page.php",
+    "exists": true,
+    "same_as_backup": true,
+    "backup_bytes": 33607
+  },
+  {
+    "file": "themes/opportunity-ead/style.css",
+    "exists": true,
+    "same_as_backup": true,
+    "backup_bytes": 397
+  },
+  {
+    "file": "themes/opportunity-ead/template-parts/content-card.php",
+    "exists": true,
+    "same_as_backup": true,
+    "backup_bytes": 1126
+  },
+  {
+    "file": "themes/opportunity-ead/template-parts/lead-form.php",
+    "exists": true,
+    "same_as_backup": true,
+    "backup_bytes": 5694
+  },
+  {
+    "file": "themes/opportunity-ead/template-parts/video-testimonials.php",
+    "exists": true,
+    "same_as_backup": true,
+    "backup_bytes": 7835
+  },
+  {
+    "file": "themes/opportunity-ead/page-institucional.php",
+    "exists": true,
+    "same_as_backup": true,
+    "backup_bytes": 1205
+  },
+  {
+    "file": "themes/opportunity-ead/404.php",
+    "exists": true,
+    "same_as_backup": true,
+    "backup_bytes": 830
+  },
+  {
+    "file": "themes/opportunity-ead/assets/css/main.css",
+    "exists": true,
+    "same_as_backup": true,
+    "backup_bytes": 59656
+  },
+  {
+    "file": "themes/opportunity-ead/assets/js/main.js",
+    "exists": true,
+    "same_as_backup": true,
+    "backup_bytes": 15765
+  },
+  {
+    "file": "themes/opportunity-ead/assets/images/.gitkeep",
+    "exists": true,
+    "same_as_backup": true,
+    "backup_bytes": 1
+  },
+  {
+    "file": "themes/opportunity-ead/assets/images/logo-opportunity.jpg",
+    "exists": true,
+    "same_as_backup": true,
+    "backup_bytes": 105663
+  },
+  {
+    "file": "themes/opportunity-ead/functions.php",
+    "exists": false,
+    "same_as_backup": false,
+    "backup_bytes": 19500
+  },
+  {
+    "file": "themes/opportunity-ead/page-seja-um-representante.php",
+    "exists": true,
+    "same_as_backup": true,
+    "backup_bytes": 5466
+  },
+  {
+    "file": "themes/opportunity-ead/page-produtos.php",
+    "exists": true,
+    "same_as_backup": true,
+    "backup_bytes": 9677
+  },
+  {
+    "file": "themes/opportunity-ead/page-institucional-topico.php",
+    "exists": true,
+    "same_as_backup": true,
+    "backup_bytes": 3730
+  },
+  {
+    "file": "themes/opportunity-ead/page-seja-um-franqueado.php",
+    "exists": true,
+    "same_as_backup": true,
+    "backup_bytes": 6791
+  },
+  {
+    "file": "themes/opportunity-ead/page.php",
+    "exists": true,
+    "same_as_backup": true,
+    "backup_bytes": 785
+  },
+  {
+    "file": "themes/opportunity-ead/footer.php",
+    "exists": true,
+    "same_as_backup": false,
+    "backup_bytes": 4093
+  },
+  {
+    "file": "themes/opportunity-ead/archive-opportunity_course.php",
+    "exists": true,
+    "same_as_backup": true,
+    "backup_bytes": 1253
+  },
+  {
+    "file": "themes/opportunity-ead/inc/woocommerce.php",
+    "exists": true,
+    "same_as_backup": true,
+    "backup_bytes": 9386
+  },
+  {
+    "file": "themes/opportunity-ead/inc/template-tags.php",
+    "exists": true,
+    "same_as_backup": true,
+    "backup_bytes": 22327
+  },
+  {
+    "file": "themes/opportunity-ead/page-diferenciais.php",
+    "exists": true,
+    "same_as_backup": true,
+    "backup_bytes": 4769
+  },
+  {
+    "file": "themes/opportunity-ead/taxonomy-opportunity_course_category.php",
+    "exists": true,
+    "same_as_backup": true,
+    "backup_bytes": 1738
+  },
+  {
+    "file": "themes/opportunity-ead/header.php",
+    "exists": true,
+    "same_as_backup": false,
+    "backup_bytes": 3780
+  },
+  {
+    "file": "themes/opportunity-ead/page-masteres-franqueados.php",
+    "exists": true,
+    "same_as_backup": true,
+    "backup_bytes": 4667
+  }
+]

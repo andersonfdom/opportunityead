@@ -1,0 +1,6 @@
+{
+  "verified_tables": 20,
+  "verified_schemas": 20,
+  "restoration_writes": 0,
+  "actual_restore_test": "pending_separate_empty_database"
+}

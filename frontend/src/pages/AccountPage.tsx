@@ -1,0 +1,191 @@
+import { useEffect, useState } from "react";
+import type { FormEvent } from "react";
+import { AccountDetails } from "../components/AccountDetails";
+import { api, money } from "../services/api";
+import type { Order, User } from "../types";
+export function AccountPage() {
+  const [session, setSession] = useState<{ user: User; csrf: string } | null>(
+    null,
+  );
+  const [orders, setOrders] = useState<Order[]>([]);
+  const [error, setError] = useState("");
+  const [message, setMessage] = useState("");
+  const [mode, setMode] = useState("login");
+  const [busy, setBusy] = useState(false);
+  useEffect(() => {
+    if (new URLSearchParams(location.search).get("action") === "lostpassword")
+      setMode("forgot");
+    if (new URLSearchParams(location.search).has("reset")) setMode("reset");
+    api<{ user: User; csrf: string }>("/auth/me")
+      .then(setSession)
+      .catch(() => {});
+  }, []);
+  useEffect(() => {
+    if (session)
+      api<Order[]>("/account/orders")
+        .then(setOrders)
+        .catch((e) => setError(e.message));
+  }, [session]);
+  async function submit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    setError("");
+    setMessage("");
+    setBusy(true);
+    const data = Object.fromEntries(new FormData(event.currentTarget));
+    try {
+      if (mode === "login")
+        setSession(
+          await api("/auth/login", {
+            method: "POST",
+            body: JSON.stringify(data),
+          }),
+        );
+      else if (mode === "forgot") {
+        const r = await api<{ message: string }>("/auth/forgot-password", {
+          method: "POST",
+          body: JSON.stringify(data),
+        });
+        setMessage(r.message);
+      } else {
+        const r = await api<{ message: string }>("/auth/reset-password", {
+          method: "POST",
+          body: JSON.stringify({
+            password: data.password,
+            token: new URLSearchParams(location.search).get("reset"),
+          }),
+        });
+        setMessage(r.message);
+        setMode("login");
+      }
+    } catch (e) {
+      setError((e as Error).message);
+    } finally {
+      setBusy(false);
+    }
+  }
+  return (
+    <main id="conteudo" className="site-main page-main">
+      <header className="page-hero">
+        <div className="container container--narrow">
+          <p className="eyebrow">Opportunity EAD</p>
+          <h1>Minha conta</h1>
+        </div>
+      </header>
+      <div className="container container--narrow entry-content woocommerce">
+        {error && (
+          <p role="alert" className="woocommerce-error">
+            {error}
+          </p>
+        )}
+        {message && (
+          <p role="status" className="woocommerce-message">
+            {message}
+          </p>
+        )}
+        {session ? (
+          <>
+            <p>
+              Olá, {session.user.name}.{" "}
+              <button
+                type="button"
+                onClick={async () => {
+                  await api("/auth/logout", {
+                    method: "POST",
+                    headers: { "X-CSRF-Token": session.csrf },
+                  });
+                  setSession(null);
+                }}
+              >
+                Sair
+              </button>
+            </p>
+            {session.user.role === "admin" && (
+              <p>
+                <a className="button" href="/administracao/">
+                  Administrar Opportunity EAD
+                </a>
+              </p>
+            )}
+            <AccountDetails
+              user={session.user}
+              csrf={session.csrf}
+              onChange={(user) => setSession({ ...session, user })}
+            />
+            <h2>Pedidos</h2>
+            {orders.length ? (
+              <table className="shop_table">
+                <thead>
+                  <tr>
+                    <th>Pedido</th>
+                    <th>Status</th>
+                    <th>Total</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {orders.map((order) => (
+                    <tr key={order.id}>
+                      <td>#{order.id}</td>
+                      <td>{order.status}</td>
+                      <td>{money(order.total)}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            ) : (
+              <p>Nenhum pedido encontrado.</p>
+            )}
+          </>
+        ) : (
+          <form className="woocommerce-form login lead-form" onSubmit={submit}>
+            <h2>
+              {mode === "login"
+                ? "Entrar"
+                : mode === "forgot"
+                  ? "Recuperar senha"
+                  : "Definir nova senha"}
+            </h2>
+            {mode !== "reset" && (
+              <div className="form-field">
+                <label htmlFor="account-email">E-mail *</label>
+                <input
+                  id="account-email"
+                  type="email"
+                  name="email"
+                  autoComplete="username"
+                  required
+                />
+              </div>
+            )}
+            {mode !== "forgot" && (
+              <div className="form-field">
+                <label htmlFor="account-password">Senha *</label>
+                <input
+                  id="account-password"
+                  name="password"
+                  type="password"
+                  required
+                  minLength={mode === "reset" ? 12 : 1}
+                  autoComplete={
+                    mode === "reset" ? "new-password" : "current-password"
+                  }
+                />
+              </div>
+            )}
+            <button className="button" type="submit" disabled={busy}>
+              {busy ? "Aguarde…" : mode === "login" ? "Entrar" : "Continuar"}
+            </button>
+            <p>
+              <button
+                type="button"
+                className="oe-text-button"
+                onClick={() => setMode(mode === "forgot" ? "login" : "forgot")}
+              >
+                {mode === "forgot" ? "Voltar ao login" : "Perdeu sua senha?"}
+              </button>
+            </p>
+          </form>
+        )}
+      </div>
+    </main>
+  );
+}

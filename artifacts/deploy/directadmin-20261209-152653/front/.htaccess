@@ -1,0 +1,47 @@
+# BEGIN LiteSpeed
+<IfModule Litespeed>
+SetEnv noabort 1
+</IfModule>
+# END LiteSpeed
+
+DirectoryIndex index.html
+Options -Indexes -MultiViews
+
+# Site React publicado como build estático: arquivos existentes são servidos
+# direto, /api segue para o Passenger/FastAPI e o restante cai no index.html,
+# onde o React resolve a rota no cliente.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+RewriteBase /
+
+# A API nunca entra no fallback da SPA.
+RewriteRule ^api(/|$) - [L]
+
+# SEO servido pelo FastAPI (mesmo comportamento do server.mjs).
+RewriteRule ^robots\.txt$ /api/robots.txt [L]
+RewriteRule ^sitemap\.xml$ /api/sitemap.xml [L]
+
+# URLs antigas continuam levando para as telas atuais.
+RewriteRule ^curso/([^/]+)/?$ /produto/$1/ [R=301,L]
+RewriteRule ^wp-admin(/.*)?$ /administracao/ [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)action=lostpassword(&|$)
+RewriteRule ^wp-login\.php$ /minha-conta/?action=lostpassword [R=301,L]
+RewriteRule ^wp-login\.php$ /minha-conta/ [R=301,L,QSD]
+
+# Assets, mídia, tema, index.html e demais arquivos reais.
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Um arquivo ausente precisa ser 404, não HTML com status 200.
+RewriteRule ^(assets|media|theme)/ - [R=404,L]
+
+# As rotas do app usam barra final; sem ela o React não encontra o conteúdo.
+RewriteCond %{REQUEST_URI} !/$
+RewriteCond %{REQUEST_URI} !\.[A-Za-z0-9]+$
+RewriteRule ^ %{REQUEST_URI}/ [R=301,L]
+
+RewriteRule ^index\.html$ - [L]
+RewriteRule . /index.html [L]
+</IfModule>

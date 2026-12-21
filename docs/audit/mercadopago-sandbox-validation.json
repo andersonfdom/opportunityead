@@ -1,0 +1,47 @@
+{
+  "sandbox_only": true,
+  "application_orders_created": 0,
+  "webhook_tested": false,
+  "steps": [
+    {
+      "step": "card_token",
+      "http_status": 201,
+      "status": "active",
+      "live_mode": false
+    },
+    {
+      "step": "card_payment",
+      "http_status": 201,
+      "status": "approved",
+      "status_detail": "accredited",
+      "live_mode": false
+    },
+    {
+      "step": "card_lookup",
+      "http_status": 200,
+      "status": "approved",
+      "status_detail": "accredited",
+      "live_mode": false
+    },
+    {
+      "step": "card_refund",
+      "http_status": 201,
+      "status": "approved"
+    },
+    {
+      "step": "pix_payment",
+      "http_status": 201,
+      "status": "pending",
+      "status_detail": "pending_waiting_transfer",
+      "live_mode": false
+    },
+    {
+      "step": "pix_cancel",
+      "http_status": 200,
+      "status": "cancelled",
+      "status_detail": "by_collector",
+      "live_mode": false
+    }
+  ],
+  "verified_at": "2026-11-27T20:13:20.051638+00:00"
+}

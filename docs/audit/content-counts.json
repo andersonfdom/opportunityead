@@ -1,0 +1,67 @@
+[
+  {
+    "type": "post",
+    "status": "publish",
+    "count": 1
+  },
+  {
+    "type": "page",
+    "status": "publish",
+    "count": 16
+  },
+  {
+    "type": "page",
+    "status": "draft",
+    "count": 2
+  },
+  {
+    "type": "wp_navigation",
+    "status": "publish",
+    "count": 1
+  },
+  {
+    "type": "nav_menu_item",
+    "status": "publish",
+    "count": 10
+  },
+  {
+    "type": "revision",
+    "status": "inherit",
+    "count": 5
+  },
+  {
+    "type": "product",
+    "status": "publish",
+    "count": 193
+  },
+  {
+    "type": "attachment",
+    "status": "inherit",
+    "count": 84
+  },
+  {
+    "type": "opportunity_lead",
+    "status": "private",
+    "count": 1
+  },
+  {
+    "type": "customize_changeset",
+    "status": "publish",
+    "count": 1
+  },
+  {
+    "type": "oembed_cache",
+    "status": "publish",
+    "count": 1
+  },
+  {
+    "type": "request",
+    "status": "parse",
+    "count": 1
+  },
+  {
+    "type": "post",
+    "status": "draft",
+    "count": 1
+  }
+]

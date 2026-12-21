@@ -1,0 +1,13 @@
+{
+  "package": "D:\\Projetos\\opportunityead\\artifacts\\deploy\\directadmin-inicializacao-20261126-095150\\correcao-inicializacao.zip",
+  "sha256": "613a2a2dd9adcf3c9081a0e3575887f1a555174459ec0750caf279934db7bc4f",
+  "files": [
+    "app_entry.py",
+    "passenger_wsgi.py",
+    "check_deploy.py",
+    "RECUPERAR_DIRECTADMIN.md"
+  ],
+  "startup_file": "app_entry.py",
+  "entry_point": "application",
+  "uploaded": false
+}

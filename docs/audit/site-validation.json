@@ -1,0 +1,1745 @@
+{
+  "pages": [
+    {
+      "path": "/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/carrinho/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/categoria-curso/analise-de-perfil-comportamental/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/categoria-curso/eja/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/categoria-curso/idiomas/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/categoria-curso/industria/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/categoria-curso/preparatorios/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/categoria-curso/profissionalizantes/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/categoria-curso/uncategorized/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/category/sem-categoria/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/cursos/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/diferenciais/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/finalizar-compra/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/institucional/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/institucional/missao/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/institucional/nossa-historia/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/institucional/valores/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/institucional/visao/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/masteres-franqueados/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/minha-conta/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/ola-mundo/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/pagina-exemplo/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/3d-studio-max-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/access/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/administracao/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/after-effects-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/agente-de-portaria-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/almoxarifado-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/atendente-de-farmacia-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/autocad-2d-e-3d/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/auxiliar-de-necropsia-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/auxiliar-de-radiologia/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/auxiliar-de-veterinaria/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/barbeiro-profissional/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/biologia-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/bitcoin/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/blender-3d-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/canva-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/contabilidade-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/corel-draw-x8/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/criacao-de-app-android-e-ios-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/criacao-de-app-android/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/criacao-de-games/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/criacao-de-loja-virtual/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/cuidador-de-idosos-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/departamento-pessoal-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/designer-de-cilios-sobrancelhas/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/digitacao/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/dropshipping-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/edicao-de-video-premiere-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/elaboracao-de-curriculo/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/eletrica/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/empreendedorismo-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/energia-solar-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/english/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/espanhol-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/excel-essencial-e-avancado/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/fiscal-de-loja-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/fisica-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/frentista-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/geografia-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/google-adwords/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/google-drive/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/historia-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/illustrator/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/indesign-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/instagram/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/java/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/libras-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/linux/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/logica-de-programacao-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/logistica/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/manicure-e-pedicure-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/manutencao-de-celular-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/maquiagem-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/marketing-digital-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/massagem-modeladora-3/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/matematica-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/mediador-escolar-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/midias-sociais/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/montagem-e-manutencao-de-computadores/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/nr-10-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/operador-de-caixa-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/operador-de-empilhadeira-3/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/operador-de-telemarketing/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/photoshop/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/plano-total-racco/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/ponte-rolante-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/portugues-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/power-bi-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/power-point-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/quimica-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/recursos-humanos/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/seguranca-na-internet-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/sketchup-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/socorrista-aph-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/supervisao-pedagogica-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/tecnicas-de-redacao-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/tecnicas-de-vendas-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/windows-10-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/word-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/wordpress-2/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produto/youtuber/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/produtos/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/seja-um-franqueado/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    },
+    {
+      "path": "/seja-um-representante/",
+      "http": 200,
+      "h1": 1,
+      "canonical": 1,
+      "title": true,
+      "ssr": true
+    }
+  ],
+  "images": [
+    {
+      "path": "/media/escola/101ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/16ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/205ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/207ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/209ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/210ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/212ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/217ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/218ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/220ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/221ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/222ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/223ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/224ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/225ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/226ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/227ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/228ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/229ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/232ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/24ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/25ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/26ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/27ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/28ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/29ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/30ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/31ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/32ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/33ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/34ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/35ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/36ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/37ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/38ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/39ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/40ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/41ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/42ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/43ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/45ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/46ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/47ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/48ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/49ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/50ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/51ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/60ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/61ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/62ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/63ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/64ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/65ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/66ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/68ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/69ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/71ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/72ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/73ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/74ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/75ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/77ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/78ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/79ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/80ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/81ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/82ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/83ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/84ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/85ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/86ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/87ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/88ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/89ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/90ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/91ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/92ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/95ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/96ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/97ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/media/escola/98ea.jpg",
+      "http": 200
+    },
+    {
+      "path": "/theme/assets/images/logo-opportunity.jpg",
+      "http": 200
+    }
+  ],
+  "redirects": [
+    {
+      "id": 1,
+      "http": 301,
+      "location": "/ola-mundo/"
+    },
+    {
+      "id": 31,
+      "http": 301,
+      "location": "/minha-conta/"
+    },
+    {
+      "id": 280,
+      "http": 301,
+      "location": "/produto/3d-studio-max-2/"
+    },
+    {
+      "id": 247,
+      "http": 301,
+      "location": "/produto/youtuber/"
+    }
+  ],
+  "unresolved_links": [
+    {
+      "page": "/carrinho/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/categoria-curso/analise-de-perfil-comportamental/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/categoria-curso/eja/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/categoria-curso/idiomas/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/categoria-curso/preparatorios/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/categoria-curso/industria/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/categoria-curso/profissionalizantes/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/category/sem-categoria/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/diferenciais/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/finalizar-compra/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/categoria-curso/uncategorized/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/institucional/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/cursos/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/institucional/missao/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/institucional/nossa-historia/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/institucional/valores/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/institucional/visao/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/masteres-franqueados/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/minha-conta/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/ola-mundo/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/pagina-exemplo/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/3d-studio-max-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/access/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/administracao/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/after-effects-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/agente-de-portaria-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/almoxarifado-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/atendente-de-farmacia-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/autocad-2d-e-3d/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/auxiliar-de-necropsia-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/auxiliar-de-radiologia/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/auxiliar-de-veterinaria/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/barbeiro-profissional/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/biologia-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/bitcoin/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/blender-3d-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/canva-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/contabilidade-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/corel-draw-x8/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/criacao-de-app-android-e-ios-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/criacao-de-app-android/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/criacao-de-games/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/criacao-de-loja-virtual/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/cuidador-de-idosos-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/departamento-pessoal-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/designer-de-cilios-sobrancelhas/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/digitacao/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/dropshipping-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/edicao-de-video-premiere-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/elaboracao-de-curriculo/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/eletrica/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/empreendedorismo-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/energia-solar-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/english/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/espanhol-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/excel-essencial-e-avancado/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/fiscal-de-loja-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/fisica-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/frentista-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/geografia-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/google-adwords/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/google-drive/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/historia-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/indesign-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/instagram/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/java/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/illustrator/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/libras-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/linux/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/logica-de-programacao-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/logistica/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/manicure-e-pedicure-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/maquiagem-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/manutencao-de-celular-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/marketing-digital-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/massagem-modeladora-3/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/matematica-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/mediador-escolar-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/midias-sociais/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/montagem-e-manutencao-de-computadores/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/nr-10-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/operador-de-caixa-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/operador-de-empilhadeira-3/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/operador-de-telemarketing/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/photoshop/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/plano-total-racco/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/ponte-rolante-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/portugues-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/power-bi-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/power-point-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/quimica-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/recursos-humanos/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/seguranca-na-internet-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/sketchup-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/socorrista-aph-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/supervisao-pedagogica-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/tecnicas-de-redacao-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/tecnicas-de-vendas-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/windows-10-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/word-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/wordpress-2/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produto/youtuber/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/produtos/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/seja-um-franqueado/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    },
+    {
+      "page": "/seja-um-representante/",
+      "href": "/politica-de-privacidade/",
+      "reason": "not_public_route"
+    }
+  ],
+  "unknown_route_http": 404,
+  "draft_http": 404,
+  "summary": {
+    "routes": 106,
+    "route_failures": 0,
+    "images": 82,
+    "image_failures": 0,
+    "unresolved_links": 106
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "test_credentials_configured": true,
+  "provider_http": 200,
+  "provider_country": "MLB",
+  "account_identifiers_logged": false,
+  "payments_created": 0
+}

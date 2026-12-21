@@ -1,0 +1,5 @@
+# DO NOT REMOVE. CLOUDLINUX PASSENGER CONFIGURATION BEGIN
+PassengerAppRoot "/home/anderson/domains/opportunityead.com/public_html/api"
+PassengerBaseURI "/api"
+PassengerPython "/home/anderson/virtualenv/domains/opportunityead.com/public_html/api/3.13/bin/python"
+# DO NOT REMOVE. CLOUDLINUX PASSENGER CONFIGURATION END

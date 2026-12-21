@@ -1,0 +1,62 @@
+[
+  {
+    "directory": "akismet",
+    "file": "akismet.php",
+    "name": "Akismet Anti-spam: Spam Protection",
+    "version": "5.7"
+  },
+  {
+    "directory": "all-in-one-wp-migration-unlimited-main",
+    "file": "all-in-one-wp-migration.php",
+    "name": "All-in-One WP Migration",
+    "version": "6.77"
+  },
+  {
+    "directory": "click-to-chat-for-whatsapp",
+    "file": "click-to-chat.php",
+    "name": "Click to Chat",
+    "version": "4.40"
+  },
+  {
+    "directory": "escolaavancada",
+    "file": "escolaavancada.php",
+    "name": "Escola Avançada",
+    "version": "1.0"
+  },
+  {
+    "directory": "fluent-booking",
+    "file": "fluent-booking.php",
+    "name": "FluentBooking - Appointment Scheduling & Booking Solution",
+    "version": "2.2.0"
+  },
+  {
+    "directory": "fluentform",
+    "file": "fluentform.php",
+    "name": "Fluent Forms",
+    "version": "6.2.9"
+  },
+  {
+    "directory": "opportunity-core",
+    "file": "opportunity-core.php",
+    "name": "Opportunity Core",
+    "version": "1.2.1"
+  },
+  {
+    "directory": "woocommerce",
+    "file": "woocommerce.php",
+    "name": "WooCommerce",
+    "version": "10.9.4"
+  },
+  {
+    "directory": "woocommerce-mercadopago",
+    "file": "woocommerce-mercadopago.php",
+    "name": "Mercado Pago",
+    "version": "8.8.1"
+  },
+  {
+    "directory": "wp-cachepress",
+    "file": "wp-cachepress.php",
+    "name": "WP CachePress",
+    "version": "1.2.0"
+  }
+]

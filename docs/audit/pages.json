@@ -1,0 +1,3297 @@
+[
+  {
+    "ID": 1,
+    "post_title": "Olá, mundo!",
+    "post_name": "ola-mundo",
+    "post_type": "post",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/?p=1",
+    "menu_order": 0,
+    "meta": {}
+  },
+  {
+    "ID": 2,
+    "post_title": "Página de exemplo",
+    "post_name": "pagina-exemplo",
+    "post_type": "page",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/?page_id=2",
+    "menu_order": 0,
+    "meta": {
+      "_wp_page_template": "default"
+    }
+  },
+  {
+    "ID": 3,
+    "post_title": "Política de privacidade",
+    "post_name": "politica-de-privacidade",
+    "post_type": "page",
+    "post_status": "draft",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/?page_id=3",
+    "menu_order": 0,
+    "meta": {
+      "_wp_page_template": "default"
+    }
+  },
+  {
+    "ID": 6,
+    "post_title": "Institucional",
+    "post_name": "institucional",
+    "post_type": "page",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/?page_id=6",
+    "menu_order": 0,
+    "meta": {}
+  },
+  {
+    "ID": 7,
+    "post_title": "Seja um(a) Representante Opportunity",
+    "post_name": "seja-um-representante",
+    "post_type": "page",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/?page_id=7",
+    "menu_order": 0,
+    "meta": {}
+  },
+  {
+    "ID": 8,
+    "post_title": "Seja um(a) Franqueado(a) Opportunity",
+    "post_name": "seja-um-franqueado",
+    "post_type": "page",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/?page_id=8",
+    "menu_order": 0,
+    "meta": {}
+  },
+  {
+    "ID": 9,
+    "post_title": "Másteres Franqueados(as) Brasil",
+    "post_name": "masteres-franqueados",
+    "post_type": "page",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/?page_id=9",
+    "menu_order": 0,
+    "meta": {}
+  },
+  {
+    "ID": 10,
+    "post_title": "Nossos Produtos",
+    "post_name": "produtos",
+    "post_type": "page",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/?page_id=10",
+    "menu_order": 0,
+    "meta": {}
+  },
+  {
+    "ID": 11,
+    "post_title": "Nossos Diferenciais",
+    "post_name": "diferenciais",
+    "post_type": "page",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/?page_id=11",
+    "menu_order": 0,
+    "meta": {}
+  },
+  {
+    "ID": 22,
+    "post_title": "Início",
+    "post_name": "inicio",
+    "post_type": "page",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/inicio/",
+    "menu_order": 0,
+    "meta": {}
+  },
+  {
+    "ID": 23,
+    "post_title": "Nossa História",
+    "post_name": "nossa-historia",
+    "post_type": "page",
+    "post_status": "publish",
+    "post_parent": 6,
+    "guid": "https://opportunityead.com/institucional/nossa-historia/",
+    "menu_order": 0,
+    "meta": {
+      "_wp_page_template": "page-institucional-topico.php"
+    }
+  },
+  {
+    "ID": 24,
+    "post_title": "Missão",
+    "post_name": "missao",
+    "post_type": "page",
+    "post_status": "publish",
+    "post_parent": 6,
+    "guid": "https://opportunityead.com/institucional/missao/",
+    "menu_order": 0,
+    "meta": {
+      "_wp_page_template": "page-institucional-topico.php"
+    }
+  },
+  {
+    "ID": 25,
+    "post_title": "Visão",
+    "post_name": "visao",
+    "post_type": "page",
+    "post_status": "publish",
+    "post_parent": 6,
+    "guid": "https://opportunityead.com/institucional/visao/",
+    "menu_order": 0,
+    "meta": {
+      "_wp_page_template": "page-institucional-topico.php"
+    }
+  },
+  {
+    "ID": 26,
+    "post_title": "Valores",
+    "post_name": "valores",
+    "post_type": "page",
+    "post_status": "publish",
+    "post_parent": 6,
+    "guid": "https://opportunityead.com/institucional/valores/",
+    "menu_order": 0,
+    "meta": {
+      "_wp_page_template": "page-institucional-topico.php"
+    }
+  },
+  {
+    "ID": 28,
+    "post_title": "Cursos",
+    "post_name": "cursos",
+    "post_type": "page",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/shop/",
+    "menu_order": 0,
+    "meta": {}
+  },
+  {
+    "ID": 29,
+    "post_title": "Carrinho",
+    "post_name": "carrinho",
+    "post_type": "page",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/cart/",
+    "menu_order": 0,
+    "meta": {}
+  },
+  {
+    "ID": 30,
+    "post_title": "Finalização da compra",
+    "post_name": "finalizar-compra",
+    "post_type": "page",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/checkout/",
+    "menu_order": 0,
+    "meta": {}
+  },
+  {
+    "ID": 31,
+    "post_title": "Minha conta",
+    "post_name": "minha-conta",
+    "post_type": "page",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/my-account/",
+    "menu_order": 0,
+    "meta": {}
+  },
+  {
+    "ID": 32,
+    "post_title": "Refund and Returns Policy",
+    "post_name": "refund_returns",
+    "post_type": "page",
+    "post_status": "draft",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/?page_id=32",
+    "menu_order": 0,
+    "meta": {}
+  },
+  {
+    "ID": 38,
+    "post_title": "ACSSES",
+    "post_name": "acsses",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/acsses/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-B97D3254527F",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "21"
+    }
+  },
+  {
+    "ID": 39,
+    "post_title": "INGLÊS",
+    "post_name": "ingles",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/ingles/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-FEA05C84E105",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "100"
+    }
+  },
+  {
+    "ID": 40,
+    "post_title": "ARTES",
+    "post_name": "artes",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/artes/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-D22AB700AD6F",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "30"
+    }
+  },
+  {
+    "ID": 41,
+    "post_title": "ANÁLISE DE PERFIL COMPORTAMENTAL",
+    "post_name": "analise-de-perfil-comportamental",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/analise-de-perfil-comportamental/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-E7434D5FC6B6",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "3"
+    }
+  },
+  {
+    "ID": 42,
+    "post_title": "ENSINO FUNDAMENTAL E MÉDIO",
+    "post_name": "ensino-fundamental-e-medio",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/ensino-fundamental-e-medio/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-0FF756E37B97",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "60"
+    }
+  },
+  {
+    "ID": 43,
+    "post_title": "ALMOXARIFADO",
+    "post_name": "almoxarifado",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/almoxarifado/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-6C2A03B52246",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "20"
+    }
+  },
+  {
+    "ID": 44,
+    "post_title": "AFTER EFFECTS",
+    "post_name": "after-effects",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/after-effects/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-0136A38BFBF2",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "15"
+    }
+  },
+  {
+    "ID": 45,
+    "post_title": "ESPANHOL",
+    "post_name": "espanhol",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/espanhol/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-C954DF1A914C",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "110"
+    }
+  },
+  {
+    "ID": 46,
+    "post_title": "BIOLOGIA",
+    "post_name": "biologia",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/biologia/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-8E4E8C35D533",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "40"
+    }
+  },
+  {
+    "ID": 47,
+    "post_title": "DEPARTAMENTO PESSOAL",
+    "post_name": "departamento-pessoal",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/departamento-pessoal/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-B77A4CD14137",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "100"
+    }
+  },
+  {
+    "ID": 48,
+    "post_title": "AUTO CAD 2D e 3D",
+    "post_name": "auto-cad-2d-e-3d",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/auto-cad-2d-e-3d/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-6D35FB3BE681",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "50"
+    }
+  },
+  {
+    "ID": 49,
+    "post_title": "LIBRAS",
+    "post_name": "libras",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/libras/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-3EED14BF1349",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "50"
+    }
+  },
+  {
+    "ID": 50,
+    "post_title": "EDUCAÇÃO FÍSICA",
+    "post_name": "educacao-fisica",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/educacao-fisica/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-08A5D0665B72",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "25"
+    }
+  },
+  {
+    "ID": 51,
+    "post_title": "LOGÍSTICA 4.0",
+    "post_name": "logistica-4-0",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/logistica-4-0/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-EE07CA977AF7",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "50"
+    }
+  },
+  {
+    "ID": 52,
+    "post_title": "AUTOMAÇÃO COM ALEXA",
+    "post_name": "automacao-com-alexa",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/automacao-com-alexa/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-A519702F21CA",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "80"
+    }
+  },
+  {
+    "ID": 53,
+    "post_title": "GEOGRAFIA",
+    "post_name": "geografia",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/geografia/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-34DE1BCAD2E0",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "70"
+    }
+  },
+  {
+    "ID": 54,
+    "post_title": "ENERGIA SOLAR",
+    "post_name": "energia-solar",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/energia-solar/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-F17C5190D9C9",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "80"
+    }
+  },
+  {
+    "ID": 55,
+    "post_title": "BLENDER 3D",
+    "post_name": "blender-3d",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/blender-3d/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-8A92DCA1FC7A",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "22"
+    }
+  },
+  {
+    "ID": 56,
+    "post_title": "HISTÓRIA",
+    "post_name": "historia",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/historia/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-E7AFF3CE0383",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "80"
+    }
+  },
+  {
+    "ID": 57,
+    "post_title": "NR-10",
+    "post_name": "nr-10",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/nr-10/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-7F553424E923",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "40"
+    }
+  },
+  {
+    "ID": 58,
+    "post_title": "CANVA",
+    "post_name": "canva",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/canva/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-D5AB8184E491",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "30"
+    }
+  },
+  {
+    "ID": 59,
+    "post_title": "MATEMÁTICA",
+    "post_name": "matematica",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/matematica/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-34A52531F217",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "110"
+    }
+  },
+  {
+    "ID": 60,
+    "post_title": "NR-33",
+    "post_name": "nr-33",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/nr-33/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-30729E8FEDE0",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "16"
+    }
+  },
+  {
+    "ID": 61,
+    "post_title": "CELULAR PARA IDOSOS",
+    "post_name": "celular-para-idosos",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/celular-para-idosos/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-EB92DE7006A8",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "20"
+    }
+  },
+  {
+    "ID": 62,
+    "post_title": "MATEMÁTICA PARA O ENEM",
+    "post_name": "matematica-para-o-enem",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/matematica-para-o-enem/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-77A4B371A8E1",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "45"
+    }
+  },
+  {
+    "ID": 63,
+    "post_title": "NR-34",
+    "post_name": "nr-34",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/nr-34/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-B9F03E893D86",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "16"
+    }
+  },
+  {
+    "ID": 64,
+    "post_title": "COREL DRAWL X8",
+    "post_name": "corel-drawl-x8",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/corel-drawl-x8/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-9094A779FBA7",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "6"
+    }
+  },
+  {
+    "ID": 65,
+    "post_title": "PORTUGUÊS",
+    "post_name": "portugues",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/portugues/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-1B8F91B722DC",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "40"
+    }
+  },
+  {
+    "ID": 66,
+    "post_title": "NR-35",
+    "post_name": "nr-35",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/nr-35/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-A801C972C77B",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "16"
+    }
+  },
+  {
+    "ID": 67,
+    "post_title": "CRIAÇÃO DE APP ANDROID E IOS",
+    "post_name": "criacao-de-app-android-e-ios",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/criacao-de-app-android-e-ios/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-C19AC69EA49F",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "80"
+    }
+  },
+  {
+    "ID": 68,
+    "post_title": "QUÍMICA",
+    "post_name": "quimica",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/quimica/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-857F77FEEDF7",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "55"
+    }
+  },
+  {
+    "ID": 69,
+    "post_title": "OPERADOR DE EMPILHADEIRA",
+    "post_name": "operador-de-empilhadeira",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/operador-de-empilhadeira/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-E72E13C27F96",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "30"
+    }
+  },
+  {
+    "ID": 70,
+    "post_title": "CRIAÇÃO DE GAME PROFISSIONAL",
+    "post_name": "criacao-de-game-profissional",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/criacao-de-game-profissional/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-2D94A4122CFE",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "100"
+    }
+  },
+  {
+    "ID": 71,
+    "post_title": "SOCIOLOGIA",
+    "post_name": "sociologia",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/sociologia/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-F6B4A5CE877E",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "20"
+    }
+  },
+  {
+    "ID": 72,
+    "post_title": "PÁ CARREGADEIRA",
+    "post_name": "pa-carregadeira",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/pa-carregadeira/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-F5A638FE77CB",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "25"
+    }
+  },
+  {
+    "ID": 73,
+    "post_title": "DROPSHIPPING",
+    "post_name": "dropshipping",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/dropshipping/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-C8012FD74C86",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "40"
+    }
+  },
+  {
+    "ID": 74,
+    "post_title": "TÉCNICAS DE REDAÇÃO",
+    "post_name": "tecnicas-de-redacao",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/tecnicas-de-redacao/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-8F195F1479BF",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "30"
+    }
+  },
+  {
+    "ID": 75,
+    "post_title": "PONTE ROLANTE",
+    "post_name": "ponte-rolante",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/ponte-rolante/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-BB7ACEEFD798",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "80"
+    }
+  },
+  {
+    "ID": 76,
+    "post_title": "EDIÇÃO DE VÍDEO PREMIERE",
+    "post_name": "edicao-de-video-premiere",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/edicao-de-video-premiere/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-5CFCAC366186",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "13"
+    }
+  },
+  {
+    "ID": 77,
+    "post_title": "LITERATURA",
+    "post_name": "literatura",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/literatura/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-E57A9F8332E2",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "35"
+    }
+  },
+  {
+    "ID": 78,
+    "post_title": "RETROESCAVADEIRA",
+    "post_name": "retroescavadeira",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/retroescavadeira/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-BA964A9318B1",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "25"
+    }
+  },
+  {
+    "ID": 79,
+    "post_title": "EXCEL BÁSICO E AVANÇADO",
+    "post_name": "excel-basico-e-avancado",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/excel-basico-e-avancado/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-A98B2BCDECFB",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "26"
+    }
+  },
+  {
+    "ID": 80,
+    "post_title": "FILOSOFIA",
+    "post_name": "filosofia",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/filosofia/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-A541032F66FA",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "15"
+    }
+  },
+  {
+    "ID": 81,
+    "post_title": "SOLDA MIG/MAG",
+    "post_name": "solda-mig-mag",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/solda-mig-mag/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-C48F77EE0AEA",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "32"
+    }
+  },
+  {
+    "ID": 82,
+    "post_title": "EXCEL KIDS",
+    "post_name": "excel-kids",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/excel-kids/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-7B65A0E3120D",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "60"
+    }
+  },
+  {
+    "ID": 83,
+    "post_title": "FÍSICA",
+    "post_name": "fisica",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/fisica/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-5291B44EA763",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "45"
+    }
+  },
+  {
+    "ID": 84,
+    "post_title": "SOLDA TIG",
+    "post_name": "solda-tig",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/solda-tig/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-FF4F4C5C3763",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "30"
+    }
+  },
+  {
+    "ID": 85,
+    "post_title": "HTML e CSS",
+    "post_name": "html-e-css",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/html-e-css/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-C513F7BEC530",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "120"
+    }
+  },
+  {
+    "ID": 86,
+    "post_title": "ELETRICISTA",
+    "post_name": "eletricista",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/eletricista/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-521A5AA8C840",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "60"
+    }
+  },
+  {
+    "ID": 87,
+    "post_title": "ILLUSTRATOR 2022",
+    "post_name": "illustrator-2022",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/illustrator-2022/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-05B30D141FBF",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "6"
+    }
+  },
+  {
+    "ID": 88,
+    "post_title": "TBO - TREINAMENTO BÁSICO OPERACIONAL",
+    "post_name": "tbo-treinamento-basico-operacional",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/tbo-treinamento-basico-operacional/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-79946493C2A4",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "35"
+    }
+  },
+  {
+    "ID": 89,
+    "post_title": "INDESIGN",
+    "post_name": "indesign",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/indesign/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-200775AFB94B",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "20"
+    }
+  },
+  {
+    "ID": 90,
+    "post_title": "INTELIGÊNCIA ARTIFICIAL",
+    "post_name": "inteligencia-artificial",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/inteligencia-artificial/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-99748CFD760D",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "180"
+    }
+  },
+  {
+    "ID": 91,
+    "post_title": "INTRODUÇÃO A INFORMÁTICA",
+    "post_name": "introducao-a-informatica",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/introducao-a-informatica/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-D9A0525D1087",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "10"
+    }
+  },
+  {
+    "ID": 92,
+    "post_title": "JAVA SCRIPT",
+    "post_name": "java-script",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/java-script/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-A4EF5623A7DC",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "30"
+    }
+  },
+  {
+    "ID": 93,
+    "post_title": "LÓGICA DE PROGRAMAÇÃO",
+    "post_name": "logica-de-programacao",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/logica-de-programacao/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-5CFFA5EB6799",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "10"
+    }
+  },
+  {
+    "ID": 94,
+    "post_title": "MANUTENÇÃO DE CELULAR",
+    "post_name": "manutencao-de-celular",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/manutencao-de-celular/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-1C4C2336C12D",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "50"
+    }
+  },
+  {
+    "ID": 95,
+    "post_title": "MONTAGEM E MANUTENÇÃO DE PC",
+    "post_name": "montagem-e-manutencao-de-pc",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/montagem-e-manutencao-de-pc/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-3F3C6182150B",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "19"
+    }
+  },
+  {
+    "ID": 96,
+    "post_title": "OPERADOR DE PODCAST",
+    "post_name": "operador-de-podcast",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/operador-de-podcast/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-C3EED82B8921",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "10"
+    }
+  },
+  {
+    "ID": 97,
+    "post_title": "PHOTSHOP CC",
+    "post_name": "photshop-cc",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/photshop-cc/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-1663B6F90EA6",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "22"
+    }
+  },
+  {
+    "ID": 98,
+    "post_title": "POWER BI",
+    "post_name": "power-bi",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/power-bi/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-2D37FA6B9042",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "30"
+    }
+  },
+  {
+    "ID": 99,
+    "post_title": "POWER POINT",
+    "post_name": "power-point",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/power-point/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-B5F59830E298",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "20"
+    }
+  },
+  {
+    "ID": 100,
+    "post_title": "PHP",
+    "post_name": "php",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/php/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-7B569413952E",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "180"
+    }
+  },
+  {
+    "ID": 101,
+    "post_title": "ROBÓTICA",
+    "post_name": "robotica",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/robotica/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-29B27C810C7A",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "70"
+    }
+  },
+  {
+    "ID": 102,
+    "post_title": "SEGURANÇA NA INTERNET",
+    "post_name": "seguranca-na-internet",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/seguranca-na-internet/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-6A6BD21314AE",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "20"
+    }
+  },
+  {
+    "ID": 103,
+    "post_title": "SKETCHUP",
+    "post_name": "sketchup",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/sketchup/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-A3E4A5B5FAAD",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "12"
+    }
+  },
+  {
+    "ID": 104,
+    "post_title": "WORD",
+    "post_name": "word",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/word/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-8BDF41252641",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "18"
+    }
+  },
+  {
+    "ID": 105,
+    "post_title": "WINDOWS 10",
+    "post_name": "windows-10",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/windows-10/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-99363917CED7",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "22"
+    }
+  },
+  {
+    "ID": 106,
+    "post_title": "WINDOWS 11 KIDS",
+    "post_name": "windows-11-kids",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/windows-11-kids/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-EE4FF48FB38F",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "15"
+    }
+  },
+  {
+    "ID": 107,
+    "post_title": "WINDOWS 11",
+    "post_name": "windows-11",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/windows-11/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-7E3436144B28",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "20"
+    }
+  },
+  {
+    "ID": 108,
+    "post_title": "WORD KIDS",
+    "post_name": "word-kids",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/word-kids/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-5CDA5D68D929",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "40"
+    }
+  },
+  {
+    "ID": 109,
+    "post_title": "WORDPRESS",
+    "post_name": "wordpress",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/wordpress/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-CEE55E79AEEC",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "120"
+    }
+  },
+  {
+    "ID": 110,
+    "post_title": "3D STUDIO MAX BÁSICO",
+    "post_name": "3d-studio-max-basico",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/3d-studio-max-basico/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-C5674F9A0026",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "21"
+    }
+  },
+  {
+    "ID": 111,
+    "post_title": "ADMINISTRAÇÃO DE EMPRESAS",
+    "post_name": "administracao-de-empresas",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/administracao-de-empresas/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-2D11564BF2C8",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "20"
+    }
+  },
+  {
+    "ID": 112,
+    "post_title": "AGENTE DE PORTARIA",
+    "post_name": "agente-de-portaria",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/agente-de-portaria/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-8DCB2B3B0E69",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "15"
+    }
+  },
+  {
+    "ID": 113,
+    "post_title": "ATENDENTE DE FARMÁCIA",
+    "post_name": "atendente-de-farmacia",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/atendente-de-farmacia/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-291A481A65E4",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "20"
+    }
+  },
+  {
+    "ID": 114,
+    "post_title": "CONHECIMENTOS BANCÁRIOS",
+    "post_name": "conhecimentos-bancarios",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/conhecimentos-bancarios/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-4769BBCD6A12",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "20"
+    }
+  },
+  {
+    "ID": 115,
+    "post_title": "CONTABILIDADE",
+    "post_name": "contabilidade",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/contabilidade/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-7CCB14DEA81A",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "20"
+    }
+  },
+  {
+    "ID": 116,
+    "post_title": "EMPREENDEDORISMO",
+    "post_name": "empreendedorismo",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/empreendedorismo/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-EDB09CD3E994",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "100"
+    }
+  },
+  {
+    "ID": 117,
+    "post_title": "GESTÃO EM RH",
+    "post_name": "gestao-em-rh",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/gestao-em-rh/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-35F6CDEA4CC4",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "20"
+    }
+  },
+  {
+    "ID": 118,
+    "post_title": "HOTELARIA E TURISMO",
+    "post_name": "hotelaria-e-turismo",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/hotelaria-e-turismo/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-D0991B6F7A4D",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "30"
+    }
+  },
+  {
+    "ID": 119,
+    "post_title": "INVESTIMENTO MERCADO FINANCEIRO",
+    "post_name": "investimento-mercado-financeiro",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/investimento-mercado-financeiro/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-6EC9B29F920E",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "20"
+    }
+  },
+  {
+    "ID": 120,
+    "post_title": "MARKETING DIGITAL",
+    "post_name": "marketing-digital",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/marketing-digital/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-257A10ACE084",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "20"
+    }
+  },
+  {
+    "ID": 121,
+    "post_title": "MATEMÁTICA FINANCEIRA",
+    "post_name": "matematica-financeira",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/matematica-financeira/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-A400C4440730",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "20"
+    }
+  },
+  {
+    "ID": 122,
+    "post_title": "OPERADOR DE CAIXA",
+    "post_name": "operador-de-caixa",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/operador-de-caixa/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-C24D724CA2ED",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "30"
+    }
+  },
+  {
+    "ID": 123,
+    "post_title": "SUPERVISÃO PEDAGÓGICA",
+    "post_name": "supervisao-pedagogica",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/supervisao-pedagogica/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-7FBF2FB43684",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "60"
+    }
+  },
+  {
+    "ID": 124,
+    "post_title": "TÉCNICAS DE VENDAS",
+    "post_name": "tecnicas-de-vendas",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/tecnicas-de-vendas/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-86579DE2C010",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "20"
+    }
+  },
+  {
+    "ID": 125,
+    "post_title": "TELEMARKETING",
+    "post_name": "telemarketing",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/telemarketing/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-10381C782CAB",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "18"
+    }
+  },
+  {
+    "ID": 126,
+    "post_title": "ORATÓRIA",
+    "post_name": "oratoria",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/oratoria/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-D97C400360C4",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "30"
+    }
+  },
+  {
+    "ID": 127,
+    "post_title": "JORNALISMO",
+    "post_name": "jornalismo",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/jornalismo/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-5BF504060029",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "70"
+    }
+  },
+  {
+    "ID": 128,
+    "post_title": "CORRETOR DE IMÓVEIS",
+    "post_name": "corretor-de-imoveis",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/corretor-de-imoveis/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-493252F27A12",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "60"
+    }
+  },
+  {
+    "ID": 129,
+    "post_title": "ESTOQUE E FATURAMENTO",
+    "post_name": "estoque-e-faturamento",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/estoque-e-faturamento/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-947678B03F7B",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "40"
+    }
+  },
+  {
+    "ID": 130,
+    "post_title": "ATUALIZAÇÃO EM RADIOLOGIA",
+    "post_name": "atualizacao-em-radiologia",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/atualizacao-em-radiologia/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-DD7DDC515ABB",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "40"
+    }
+  },
+  {
+    "ID": 131,
+    "post_title": "AUXILIAR DE CRECHE",
+    "post_name": "auxiliar-de-creche",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/auxiliar-de-creche/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-BEA86A3C8684",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "20"
+    }
+  },
+  {
+    "ID": 132,
+    "post_title": "AUXILIAR DE NECRÓPSIA",
+    "post_name": "auxiliar-de-necropsia",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/auxiliar-de-necropsia/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-D1A458055CB8",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "20"
+    }
+  },
+  {
+    "ID": 133,
+    "post_title": "AUXILIAR DE VETERINÁRIO",
+    "post_name": "auxiliar-de-veterinario",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/auxiliar-de-veterinario/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-D43D76BA40AE",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "130"
+    }
+  },
+  {
+    "ID": 134,
+    "post_title": "BARBEIRO",
+    "post_name": "barbeiro",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/barbeiro/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-5D70B03E21D9",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "80"
+    }
+  },
+  {
+    "ID": 135,
+    "post_title": "CUIDADOR DE IDOSOS",
+    "post_name": "cuidador-de-idosos",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/cuidador-de-idosos/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-CDD3D96B9217",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "20"
+    }
+  },
+  {
+    "ID": 136,
+    "post_title": "DESIGNER DE CÍLIOS e SOBRANCELHA",
+    "post_name": "designer-de-cilios-e-sobrancelha",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/designer-de-cilios-e-sobrancelha/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-769D16B02E5A",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "15"
+    }
+  },
+  {
+    "ID": 137,
+    "post_title": "ANÁLISES CLÍNICAS",
+    "post_name": "analises-clinicas",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/analises-clinicas/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-EE529FB45684",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "60"
+    }
+  },
+  {
+    "ID": 138,
+    "post_title": "AGENTE COMUNITÁRIO DE SAÚDE",
+    "post_name": "agente-comunitario-de-saude",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/agente-comunitario-de-saude/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-9F0092396CBF",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "80"
+    }
+  },
+  {
+    "ID": 139,
+    "post_title": "TEOLOGIA HISTÓRICA",
+    "post_name": "teologia-historica",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/teologia-historica/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-BF8C7CF3A279",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "100"
+    }
+  },
+  {
+    "ID": 140,
+    "post_title": "FISCAL DE LOJA",
+    "post_name": "fiscal-de-loja",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/fiscal-de-loja/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-FDA3B34B49FC",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "10"
+    }
+  },
+  {
+    "ID": 141,
+    "post_title": "FRENTISTA",
+    "post_name": "frentista",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/frentista/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-77FAF7742EA2",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "40"
+    }
+  },
+  {
+    "ID": 142,
+    "post_title": "MANICURE E PEDICURE",
+    "post_name": "manicure-e-pedicure",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/manicure-e-pedicure/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-6524D8683C42",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "50"
+    }
+  },
+  {
+    "ID": 143,
+    "post_title": "MAQUIAGEM",
+    "post_name": "maquiagem",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/maquiagem/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-BDF152BB3636",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "15"
+    }
+  },
+  {
+    "ID": 144,
+    "post_title": "MASSAGEM MODELADORA",
+    "post_name": "massagem-modeladora",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/massagem-modeladora/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-84C00E9BEC71",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "40"
+    }
+  },
+  {
+    "ID": 145,
+    "post_title": "MEDIADOR ESCOLAR",
+    "post_name": "mediador-escolar",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/mediador-escolar/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-2A7BBFB45490",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "10"
+    }
+  },
+  {
+    "ID": 146,
+    "post_title": "SOCORRISTA APH",
+    "post_name": "socorrista-aph",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/socorrista-aph/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "OPP-F3832218F8C1",
+      "_virtual": "yes",
+      "_opportunity_course_hours": "24"
+    }
+  },
+  {
+    "ID": 148,
+    "post_title": "Administração",
+    "post_name": "administracao",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/administracao/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "16ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "147",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 150,
+    "post_title": "Elaboração de Currículo",
+    "post_name": "elaboracao-de-curriculo",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/elaboracao-de-curriculo/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "24ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "149",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 152,
+    "post_title": "PhotoShop",
+    "post_name": "photoshop",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/photoshop/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "25ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "151",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 154,
+    "post_title": "Atendente de Farmácia",
+    "post_name": "atendente-de-farmacia-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/atendente-de-farmacia-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "26ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "153",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 156,
+    "post_title": "Illustrator",
+    "post_name": "illustrator",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/illustrator/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "27ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "155",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 158,
+    "post_title": "Criação de App Android",
+    "post_name": "criacao-de-app-android",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/criacao-de-app-android/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "28ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "157",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 160,
+    "post_title": "Montagem e Manutenção de Computadores",
+    "post_name": "montagem-e-manutencao-de-computadores",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/montagem-e-manutencao-de-computadores/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "29ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "159",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 163,
+    "post_title": "Segurança na Internet",
+    "post_name": "seguranca-na-internet-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/seguranca-na-internet-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "30ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "161",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 167,
+    "post_title": "Técnicas de Vendas",
+    "post_name": "tecnicas-de-vendas-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/tecnicas-de-vendas-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "31ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "165",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 171,
+    "post_title": "Linux",
+    "post_name": "linux",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/linux/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "32ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "169",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 175,
+    "post_title": "Contabilidade",
+    "post_name": "contabilidade-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/contabilidade-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "33ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "173",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 179,
+    "post_title": "Empreendedorismo",
+    "post_name": "empreendedorismo-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/empreendedorismo-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "34ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "178",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 183,
+    "post_title": "Departamento Pessoal",
+    "post_name": "departamento-pessoal-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/departamento-pessoal-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "35ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "182",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 187,
+    "post_title": "Marketing Digital",
+    "post_name": "marketing-digital-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/marketing-digital-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "36ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "185",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 191,
+    "post_title": "Cuidador de Idosos",
+    "post_name": "cuidador-de-idosos-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/cuidador-de-idosos-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "37ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "190",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 195,
+    "post_title": "Recursos Humanos",
+    "post_name": "recursos-humanos",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/recursos-humanos/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "38ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "194",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 199,
+    "post_title": "Edição de Vìdeo Premiere",
+    "post_name": "edicao-de-video-premiere-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/edicao-de-video-premiere-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "39ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "198",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 203,
+    "post_title": "Instagram",
+    "post_name": "instagram",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/instagram/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "40ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "202",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 208,
+    "post_title": "Massagem Modeladora",
+    "post_name": "massagem-modeladora-3",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/massagem-modeladora-3/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "41ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "205",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 211,
+    "post_title": "Excel Essencial e Avançado",
+    "post_name": "excel-essencial-e-avancado",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/excel-essencial-e-avancado/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "42ea",
+      "_regular_price": "620.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "210",
+      "_price": "620.00"
+    }
+  },
+  {
+    "ID": 215,
+    "post_title": "Java",
+    "post_name": "java",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/java/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "43ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "213",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 219,
+    "post_title": "Google Drive",
+    "post_name": "google-drive",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/google-drive/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "45ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "217",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 223,
+    "post_title": "Windows 10",
+    "post_name": "windows-10-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/windows-10-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "46ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "221",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 227,
+    "post_title": "Word",
+    "post_name": "word-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/word-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "47ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "225",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 231,
+    "post_title": "Power Point",
+    "post_name": "power-point-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/power-point-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "48ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "229",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 235,
+    "post_title": "Corel Draw X8",
+    "post_name": "corel-draw-x8",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/corel-draw-x8/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "49ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "233",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 239,
+    "post_title": "Operador de Telemarketing",
+    "post_name": "operador-de-telemarketing",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/operador-de-telemarketing/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "50ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "237",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 243,
+    "post_title": "Criação de Games",
+    "post_name": "criacao-de-games",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/criacao-de-games/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "51ea",
+      "_regular_price": "1000.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "242",
+      "_price": "1000.00"
+    }
+  },
+  {
+    "ID": 247,
+    "post_title": "Youtuber",
+    "post_name": "youtuber",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/youtuber/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "60ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "245",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 251,
+    "post_title": "Access",
+    "post_name": "access",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/access/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "61ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "249",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 255,
+    "post_title": "Mídias Sociais",
+    "post_name": "midias-sociais",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/midias-sociais/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "62ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "253",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 259,
+    "post_title": "Blender 3D",
+    "post_name": "blender-3d-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/blender-3d-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "63ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "257",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 263,
+    "post_title": "Wordpress",
+    "post_name": "wordpress-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/wordpress-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "64ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "261",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 267,
+    "post_title": "Bitcoin",
+    "post_name": "bitcoin",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/bitcoin/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "65ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "265",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 271,
+    "post_title": "InDesign",
+    "post_name": "indesign-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/indesign-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "66ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "270",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 275,
+    "post_title": "Introdução a Informática",
+    "post_name": "introducao-a-informatica-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/introducao-a-informatica-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "67ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "273",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 280,
+    "post_title": "3D Studio Max",
+    "post_name": "3d-studio-max-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/3d-studio-max-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "68ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "277",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 283,
+    "post_title": "After Effects",
+    "post_name": "after-effects-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/after-effects-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "69ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "281",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 287,
+    "post_title": "Lógica de Programação",
+    "post_name": "logica-de-programacao-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/logica-de-programacao-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "71ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "285",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 291,
+    "post_title": "Google Adwords",
+    "post_name": "google-adwords",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/google-adwords/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "72ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "289",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 295,
+    "post_title": "Criação de Loja Virtual",
+    "post_name": "criacao-de-loja-virtual",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/criacao-de-loja-virtual/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "73ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "293",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 299,
+    "post_title": "SketchUp",
+    "post_name": "sketchup-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/sketchup-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "74ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "297",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 303,
+    "post_title": "AutoCad 2D e 3D",
+    "post_name": "autocad-2d-e-3d",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/autocad-2d-e-3d/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "75ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "302",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 307,
+    "post_title": "Inglês",
+    "post_name": "ingles-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/ingles-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "76ea",
+      "_regular_price": "620.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "305",
+      "_price": "620.00"
+    }
+  },
+  {
+    "ID": 310,
+    "post_title": "Operador de Caixa",
+    "post_name": "operador-de-caixa-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/operador-de-caixa-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "77ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "309",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 313,
+    "post_title": "Técnicas de Redação",
+    "post_name": "tecnicas-de-redacao-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/tecnicas-de-redacao-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "78ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "311",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 317,
+    "post_title": "Matemática",
+    "post_name": "matematica-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/matematica-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "79ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "316",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 321,
+    "post_title": "Manutenção de Celular",
+    "post_name": "manutencao-de-celular-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/manutencao-de-celular-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "80ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "320",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 325,
+    "post_title": "Agente de Portaria",
+    "post_name": "agente-de-portaria-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/agente-de-portaria-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "81ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "324",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 329,
+    "post_title": "Designer de Cílios &amp; Sobrancelhas",
+    "post_name": "designer-de-cilios-sobrancelhas",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/designer-de-cilios-sobrancelhas/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "82ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "327",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 333,
+    "post_title": "História",
+    "post_name": "historia-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/historia-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "83ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "331",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 337,
+    "post_title": "Geografia",
+    "post_name": "geografia-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/geografia-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "84ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "335",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 341,
+    "post_title": "Auxiliar de necrópsia",
+    "post_name": "auxiliar-de-necropsia-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/auxiliar-de-necropsia-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "85ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "339",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 345,
+    "post_title": "Socorrista APH",
+    "post_name": "socorrista-aph-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/socorrista-aph-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "86ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "343",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 349,
+    "post_title": "Biologia",
+    "post_name": "biologia-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/biologia-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "87ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "347",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 353,
+    "post_title": "Física",
+    "post_name": "fisica-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/fisica-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "88ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "351",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 357,
+    "post_title": "Português",
+    "post_name": "portugues-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/portugues-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "89ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "355",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 361,
+    "post_title": "Química",
+    "post_name": "quimica-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/quimica-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "90ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "359",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 365,
+    "post_title": "Libras",
+    "post_name": "libras-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/libras-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "91ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "363",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 369,
+    "post_title": "Almoxarifado",
+    "post_name": "almoxarifado-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/almoxarifado-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "92ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "367",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 373,
+    "post_title": "Maquiagem",
+    "post_name": "maquiagem-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/maquiagem-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "95ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "371",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 377,
+    "post_title": "Logística",
+    "post_name": "logistica",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/logistica/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "96ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "375",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 381,
+    "post_title": "Auxiliar de Radiologia",
+    "post_name": "auxiliar-de-radiologia",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/auxiliar-de-radiologia/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "97ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "379",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 385,
+    "post_title": "Supervisão Pedagógica",
+    "post_name": "supervisao-pedagogica-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/supervisao-pedagogica-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "98ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "384",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 389,
+    "post_title": "Frentista",
+    "post_name": "frentista-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/frentista-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "101ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "388",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 394,
+    "post_title": "Operador de Empilhadeira",
+    "post_name": "operador-de-empilhadeira-3",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/operador-de-empilhadeira-3/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "205ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "392",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 397,
+    "post_title": "Auxiliar de Veterinária",
+    "post_name": "auxiliar-de-veterinaria",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/auxiliar-de-veterinaria/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "207ea",
+      "_regular_price": "620.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "396",
+      "_price": "620.00"
+    }
+  },
+  {
+    "ID": 401,
+    "post_title": "Elétrica",
+    "post_name": "eletrica",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/eletrica/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "209ea",
+      "_regular_price": "620.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "399",
+      "_price": "620.00"
+    }
+  },
+  {
+    "ID": 405,
+    "post_title": "NR-10",
+    "post_name": "nr-10-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/nr-10-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "210ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "403",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 409,
+    "post_title": "Power Bi",
+    "post_name": "power-bi-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/power-bi-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "212ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "407",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 413,
+    "post_title": "Digitação",
+    "post_name": "digitacao",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/digitacao/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "217ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "411",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 417,
+    "post_title": "Fiscal de Loja",
+    "post_name": "fiscal-de-loja-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/fiscal-de-loja-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "218ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "416",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 421,
+    "post_title": "Dropshipping",
+    "post_name": "dropshipping-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/dropshipping-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "220ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "419",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 425,
+    "post_title": "Manicure e Pedicure",
+    "post_name": "manicure-e-pedicure-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/manicure-e-pedicure-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "221ea",
+      "_regular_price": "700.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "423",
+      "_price": "700.00"
+    }
+  },
+  {
+    "ID": 429,
+    "post_title": "English",
+    "post_name": "english",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/english/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "222ea",
+      "_regular_price": "1200.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "427",
+      "_price": "1200.00"
+    }
+  },
+  {
+    "ID": 433,
+    "post_title": "Criação de App Android e iOS",
+    "post_name": "criacao-de-app-android-e-ios-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/criacao-de-app-android-e-ios-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "223ea",
+      "_regular_price": "2000.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "432",
+      "_price": "2000.00"
+    }
+  },
+  {
+    "ID": 437,
+    "post_title": "Energia Solar",
+    "post_name": "energia-solar-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/energia-solar-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "224ea",
+      "_regular_price": "780.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "435",
+      "_price": "780.00"
+    }
+  },
+  {
+    "ID": 441,
+    "post_title": "Barbeiro Profissional",
+    "post_name": "barbeiro-profissional",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/barbeiro-profissional/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "225ea",
+      "_regular_price": "800.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "439",
+      "_price": "800.00"
+    }
+  },
+  {
+    "ID": 445,
+    "post_title": "Ponte Rolante",
+    "post_name": "ponte-rolante-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/ponte-rolante-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "226ea",
+      "_regular_price": "500.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "443",
+      "_price": "500.00"
+    }
+  },
+  {
+    "ID": 449,
+    "post_title": "Mediador Escolar",
+    "post_name": "mediador-escolar-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/mediador-escolar-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "227ea",
+      "_regular_price": "200.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "447",
+      "_price": "200.00"
+    }
+  },
+  {
+    "ID": 453,
+    "post_title": "Canva",
+    "post_name": "canva-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/canva-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "228ea",
+      "_regular_price": "420.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "451",
+      "_price": "420.00"
+    }
+  },
+  {
+    "ID": 457,
+    "post_title": "Espanhol",
+    "post_name": "espanhol-2",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/espanhol-2/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "229ea",
+      "_regular_price": "765.00",
+      "_virtual": "yes",
+      "_thumbnail_id": "456",
+      "_price": "765.00"
+    }
+  },
+  {
+    "ID": 461,
+    "post_title": "Mentoria - Condição Especial Racco CL",
+    "post_name": "mentoria-condicao-especial-racco-cl",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/mentoria-condicao-especial-racco-cl/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "231ea",
+      "_regular_price": "1449.90",
+      "_virtual": "yes",
+      "_thumbnail_id": "459",
+      "_price": "1449.90"
+    }
+  },
+  {
+    "ID": 465,
+    "post_title": "Plano TOTAL (RACCO)",
+    "post_name": "plano-total-racco",
+    "post_type": "product",
+    "post_status": "publish",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/curso/plano-total-racco/",
+    "menu_order": 0,
+    "meta": {
+      "_sku": "232ea",
+      "_regular_price": "179.90",
+      "_virtual": "yes",
+      "_thumbnail_id": "463",
+      "_price": "179.90"
+    }
+  },
+  {
+    "ID": 475,
+    "post_title": "Cache compatibility notes",
+    "post_name": "sync-d5e2ca8385",
+    "post_type": "post",
+    "post_status": "draft",
+    "post_parent": 0,
+    "guid": "https://opportunityead.com/?p=475",
+    "menu_order": 0,
+    "meta": {}
+  }
+]

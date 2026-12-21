@@ -1,0 +1,12 @@
+{
+  "validated_on": "2026-11-13",
+  "forms": 5,
+  "events": 1,
+  "enabled": false,
+  "weekday_start": "11:00",
+  "weekday_end": "21:00",
+  "weekends_disabled": true,
+  "save_confirmation": "Agenda atualizada.",
+  "console_errors": 0,
+  "screenshot": "artifacts/screenshots/admin-agenda-final.png"
+}

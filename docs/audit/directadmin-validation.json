@@ -1,0 +1,51 @@
+{
+  "checked_at": "2026-11-26T08:43:30.082591-03:00",
+  "target": "https://opportunityead.com/api",
+  "production_deployed": false,
+  "local_python": "3.13.17",
+  "panel_python_to_validate": "3.13.18",
+  "backend_tests_passed": 54,
+  "frontend_http_https_tests_passed": 2,
+  "frontend_build": "passed",
+  "standalone_backend_payload": "passed WSGI startup/docs/schema/robots with production config; no DB access",
+  "configured_database": {
+    "tables": 25,
+    "published_courses": 81,
+    "published_home": 1,
+    "active_administrator": 1,
+    "checked_read_only": true
+  },
+  "site": {
+    "routes": 106,
+    "route_failures": 0,
+    "images": 82,
+    "image_failures": 0,
+    "unresolved_links": 106
+  },
+  "browser": {
+    "ssr_home_catalog_search_product": "passed",
+    "static_catalog_search": "passed",
+    "console_errors": 0
+  },
+  "packages": [
+    {
+      "file": "backend-directadmin.zip",
+      "files": 49,
+      "bytes": 73310,
+      "sha256": "0c3024fb5e547cd1be28e2bb31c8bc5bae5386e4a35203edd61b6f3f61850253"
+    },
+    {
+      "file": "frontend-public-html.zip",
+      "files": 1202,
+      "bytes": 80861881,
+      "sha256": "3a5f2aba6c6f37adce6991612d62a8b5e17d61a86239d00e6a4cc2daff82fbe6"
+    }
+  ],
+  "package_folder": "artifacts\\deploy\\directadmin-20261126-084203",
+  "remaining": [
+    "Validate Passenger/Apache, Python 3.13.18, TLS, cookies and MySQL on actual hosting after upload.",
+    "Review and publish the privacy policy, currently a draft referenced by 106 pages.",
+    "Validate real checkout/webhook, Escola enrollment, SMTP and scheduled worker before enabling production sales.",
+    "Static deployment does not retain SSR HTML/meta/HTTP page status; Node hosting is needed for SSR."
+  ]
+}

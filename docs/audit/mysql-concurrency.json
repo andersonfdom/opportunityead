@@ -1,0 +1,11 @@
+{
+  "parallel_requests": 2,
+  "statuses": [
+    201,
+    409
+  ],
+  "reservations": 1,
+  "capacity": 1,
+  "protected_database_writes": 0,
+  "passed": true
+}

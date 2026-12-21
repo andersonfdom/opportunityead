@@ -1,0 +1,88 @@
+{
+  "login": true,
+  "readOnlyChecks": [
+    {
+      "section": "Páginas",
+      "alerts": 0,
+      "headings": [
+        "Páginas"
+      ],
+      "overflow": 0
+    },
+    {
+      "section": "Cursos",
+      "alerts": 0,
+      "headings": [
+        "Cursos"
+      ],
+      "overflow": 0
+    },
+    {
+      "section": "Pedidos",
+      "alerts": 0,
+      "headings": [
+        "Pedidos"
+      ],
+      "overflow": 0
+    },
+    {
+      "section": "Depoimentos",
+      "alerts": 0,
+      "headings": [
+        "Depoimentos"
+      ],
+      "overflow": 0
+    },
+    {
+      "section": "Másteres",
+      "alerts": 0,
+      "headings": [
+        "Másteres"
+      ],
+      "overflow": 0
+    },
+    {
+      "section": "Importar cursos",
+      "alerts": 0,
+      "headings": [
+        "Importar cursos"
+      ],
+      "overflow": 0
+    },
+    {
+      "section": "Envios e matrículas",
+      "alerts": 0,
+      "headings": [
+        "Envios e matrículas"
+      ],
+      "overflow": 0
+    },
+    {
+      "section": "Conteúdo e configurações",
+      "alerts": 0,
+      "headings": [
+        "Conteúdo e configurações"
+      ],
+      "overflow": 0
+    },
+    {
+      "section": "Cupons",
+      "alerts": 0,
+      "headings": [
+        "Cupons",
+        "Cupons"
+      ],
+      "overflow": 0
+    }
+  ],
+  "integrationsDisabled": true,
+  "contentWrites": 0,
+  "rapidNavigation": {
+    "alerts": 0,
+    "headings": [
+      "Páginas"
+    ],
+    "rows": 19
+  },
+  "courseRows": 50
+}

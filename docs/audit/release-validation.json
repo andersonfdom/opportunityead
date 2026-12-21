@@ -1,0 +1,20 @@
+{
+  "package_sha256": "3ff36618a04305a44f6bf3fa0fc83b143ca1751acc9dfbb730594b354b90cf3d",
+  "standalone_extracted_release": true,
+  "python": "3.13.17",
+  "node": "v24.20.0",
+  "checks": {
+    "/": 200,
+    "/cursos/": 200,
+    "/institucional/": 200,
+    "/api/health": 200,
+    "/theme/fluent-forms-public.css": 200,
+    "/theme/fluent-booking-public.css": 200,
+    "catalog_image": 200
+  },
+  "catalog_total": 193,
+  "database_writes": 0,
+  "wordpress_runtime_used": false,
+  "integrations_enabled": false,
+  "passed": true
+}

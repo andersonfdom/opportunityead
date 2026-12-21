@@ -1,0 +1,452 @@
+[
+  {
+    "method": "GET",
+    "path": "/api/archives/{kind}/{slug}",
+    "summary": "Archive"
+  },
+  {
+    "method": "GET",
+    "path": "/api/search",
+    "summary": "Search"
+  },
+  {
+    "method": "GET",
+    "path": "/api/site",
+    "summary": "Site"
+  },
+  {
+    "method": "GET",
+    "path": "/api/pages",
+    "summary": "Pages"
+  },
+  {
+    "method": "GET",
+    "path": "/api/pages/resolve",
+    "summary": "Page"
+  },
+  {
+    "method": "GET",
+    "path": "/api/courses",
+    "summary": "Courses"
+  },
+  {
+    "method": "GET",
+    "path": "/api/courses/{slug}",
+    "summary": "Course"
+  },
+  {
+    "method": "GET",
+    "path": "/api/categories",
+    "summary": "Categories"
+  },
+  {
+    "method": "GET",
+    "path": "/api/resolve",
+    "summary": "Resolve"
+  },
+  {
+    "method": "GET",
+    "path": "/api/testimonials",
+    "summary": "Testimonials"
+  },
+  {
+    "method": "GET",
+    "path": "/api/masters",
+    "summary": "Masters"
+  },
+  {
+    "method": "GET",
+    "path": "/api/forms/{kind}",
+    "summary": "Form"
+  },
+  {
+    "method": "POST",
+    "path": "/api/leads/{kind}",
+    "summary": "Create Lead"
+  },
+  {
+    "method": "POST",
+    "path": "/api/auth/login",
+    "summary": "Login"
+  },
+  {
+    "method": "GET",
+    "path": "/api/auth/me",
+    "summary": "Me"
+  },
+  {
+    "method": "POST",
+    "path": "/api/auth/logout",
+    "summary": "Logout"
+  },
+  {
+    "method": "POST",
+    "path": "/api/auth/forgot-password",
+    "summary": "Forgot"
+  },
+  {
+    "method": "POST",
+    "path": "/api/auth/reset-password",
+    "summary": "Reset"
+  },
+  {
+    "method": "GET",
+    "path": "/api/account",
+    "summary": "Account"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/account",
+    "summary": "Edit Account"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/account/address",
+    "summary": "Edit Address"
+  },
+  {
+    "method": "GET",
+    "path": "/api/cart",
+    "summary": "Cart"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/cart/items",
+    "summary": "Change"
+  },
+  {
+    "method": "GET",
+    "path": "/api/checkout/config",
+    "summary": "Config"
+  },
+  {
+    "method": "POST",
+    "path": "/api/orders",
+    "summary": "Checkout"
+  },
+  {
+    "method": "GET",
+    "path": "/api/orders/{order_id}",
+    "summary": "Order"
+  },
+  {
+    "method": "POST",
+    "path": "/api/orders/{order_id}/payment",
+    "summary": "Payment"
+  },
+  {
+    "method": "GET",
+    "path": "/api/account/orders",
+    "summary": "Account Orders"
+  },
+  {
+    "method": "POST",
+    "path": "/api/admin/imports/courses",
+    "summary": "Import Courses"
+  },
+  {
+    "method": "GET",
+    "path": "/api/admin/summary",
+    "summary": "Summary"
+  },
+  {
+    "method": "GET",
+    "path": "/api/admin/pages",
+    "summary": "Pages"
+  },
+  {
+    "method": "POST",
+    "path": "/api/admin/pages",
+    "summary": "Add Page"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/admin/pages/{id}",
+    "summary": "Edit Page"
+  },
+  {
+    "method": "GET",
+    "path": "/api/admin/courses",
+    "summary": "Courses"
+  },
+  {
+    "method": "POST",
+    "path": "/api/admin/courses",
+    "summary": "Add Course"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/admin/courses/{id}",
+    "summary": "Edit Course"
+  },
+  {
+    "method": "GET",
+    "path": "/api/admin/leads",
+    "summary": "Leads"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/admin/leads/{id}",
+    "summary": "Lead Status"
+  },
+  {
+    "method": "GET",
+    "path": "/api/admin/testimonials",
+    "summary": "Testimonials"
+  },
+  {
+    "method": "POST",
+    "path": "/api/admin/testimonials",
+    "summary": "Add Testimonial"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/admin/testimonials/{id}",
+    "summary": "Edit Testimonial"
+  },
+  {
+    "method": "GET",
+    "path": "/api/admin/masters",
+    "summary": "Masters"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/admin/masters/{uf}",
+    "summary": "Master"
+  },
+  {
+    "method": "GET",
+    "path": "/api/admin/legacy-definitions",
+    "summary": "Legacy"
+  },
+  {
+    "method": "GET",
+    "path": "/api/admin/jobs",
+    "summary": "Jobs"
+  },
+  {
+    "method": "GET",
+    "path": "/api/admin/orders",
+    "summary": "Orders"
+  },
+  {
+    "method": "GET",
+    "path": "/api/admin/courses/{id}/metadata",
+    "summary": "Get Course Metadata"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/admin/courses/{id}/metadata",
+    "summary": "Course Metadata"
+  },
+  {
+    "method": "GET",
+    "path": "/api/admin/pages/{id}/metadata",
+    "summary": "Get Page Metadata"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/admin/pages/{id}/metadata",
+    "summary": "Page Metadata"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/admin/seo/{kind}/{id}",
+    "summary": "Seo"
+  },
+  {
+    "method": "GET",
+    "path": "/api/admin/categories",
+    "summary": "Categories"
+  },
+  {
+    "method": "POST",
+    "path": "/api/admin/categories",
+    "summary": "Add Category"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/admin/categories/{id}",
+    "summary": "Edit Category"
+  },
+  {
+    "method": "GET",
+    "path": "/api/admin/menus",
+    "summary": "Menu"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/admin/menus",
+    "summary": "Edit Menu"
+  },
+  {
+    "method": "GET",
+    "path": "/api/admin/settings",
+    "summary": "Settings"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/admin/settings",
+    "summary": "Edit Settings"
+  },
+  {
+    "method": "GET",
+    "path": "/api/admin/media",
+    "summary": "Media"
+  },
+  {
+    "method": "POST",
+    "path": "/api/admin/media",
+    "summary": "Upload"
+  },
+  {
+    "method": "GET",
+    "path": "/api/admin/comments",
+    "summary": "Comments"
+  },
+  {
+    "method": "POST",
+    "path": "/api/admin/comments/{id}/check-spam",
+    "summary": "Check Spam"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/admin/comments/{id}",
+    "summary": "Moderate Comment"
+  },
+  {
+    "method": "POST",
+    "path": "/api/cart/coupons",
+    "summary": "Apply Coupon"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/cart/coupons/{code}",
+    "summary": "Remove Coupon"
+  },
+  {
+    "method": "GET",
+    "path": "/api/admin/coupons",
+    "summary": "List Coupons"
+  },
+  {
+    "method": "POST",
+    "path": "/api/admin/coupons",
+    "summary": "Create"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/admin/coupons/{id}",
+    "summary": "Edit"
+  },
+  {
+    "method": "GET",
+    "path": "/api/admin/integrations",
+    "summary": "Configuration"
+  },
+  {
+    "method": "POST",
+    "path": "/api/admin/integrations/escola/sync",
+    "summary": "Sync"
+  },
+  {
+    "method": "POST",
+    "path": "/api/admin/orders/{id}/action",
+    "summary": "Action"
+  },
+  {
+    "method": "POST",
+    "path": "/api/admin/jobs/{id}/resolve",
+    "summary": "Resolve Job"
+  },
+  {
+    "method": "GET",
+    "path": "/api/admin/jobs/{id}/history",
+    "summary": "Job History"
+  },
+  {
+    "method": "GET",
+    "path": "/api/native-forms/{id}",
+    "summary": "Public Form"
+  },
+  {
+    "method": "POST",
+    "path": "/api/native-forms/{id}/submissions",
+    "summary": "Submit Form"
+  },
+  {
+    "method": "GET",
+    "path": "/api/admin/native-forms",
+    "summary": "Forms"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/admin/native-forms/{id}",
+    "summary": "Configure Form"
+  },
+  {
+    "method": "GET",
+    "path": "/api/admin/native-forms/{id}/submissions",
+    "summary": "Submissions"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/admin/native-form-submissions/{id}",
+    "summary": "Submission Status"
+  },
+  {
+    "method": "GET",
+    "path": "/api/booking/events",
+    "summary": "Booking Events"
+  },
+  {
+    "method": "GET",
+    "path": "/api/booking/events/{id}/slots",
+    "summary": "Available Slots"
+  },
+  {
+    "method": "POST",
+    "path": "/api/booking/events/{id}/bookings",
+    "summary": "Create Booking"
+  },
+  {
+    "method": "GET",
+    "path": "/api/booking/bookings/{id}",
+    "summary": "Get Booking"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/booking/bookings/{id}",
+    "summary": "Update Booking"
+  },
+  {
+    "method": "GET",
+    "path": "/api/booking/bookings/{id}/calendar",
+    "summary": "Booking Calendar"
+  },
+  {
+    "method": "GET",
+    "path": "/api/admin/booking/events",
+    "summary": "Admin Events"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/admin/booking/events/{id}",
+    "summary": "Configure Event"
+  },
+  {
+    "method": "GET",
+    "path": "/api/admin/booking/bookings",
+    "summary": "List Bookings"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/admin/booking/bookings/{id}",
+    "summary": "Admin Change Booking"
+  },
+  {
+    "method": "GET",
+    "path": "/api/health",
+    "summary": "Health"
+  }
+]

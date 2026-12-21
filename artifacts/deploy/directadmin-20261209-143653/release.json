@@ -1,0 +1,18 @@
+{
+  "api_url": "https://opportunityead.com/api",
+  "packages": [
+    {
+      "file": "backend-directadmin.zip",
+      "files": 52,
+      "bytes": 79758,
+      "sha256": "2773f7ff73e78efdb1984aa851b59c7cd2e737922034144ff3f1a96c7eb16718"
+    },
+    {
+      "file": "frontend-public-html.zip",
+      "files": 1202,
+      "bytes": 80863082,
+      "sha256": "eff4b7465f41371805c50514d2388f274409973bce38bbf3dff6096f0d9de1c4"
+    }
+  ],
+  "published": false
+}

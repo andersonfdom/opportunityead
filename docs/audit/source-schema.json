@@ -1,0 +1,5401 @@
+[
+  {
+    "TABLE_NAME": "wp_actionscheduler_actions",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "action_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "hook",
+        "COLUMN_TYPE": "varchar(191)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "status",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "scheduled_date_gmt",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "scheduled_date_local",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "priority",
+        "COLUMN_TYPE": "tinyint(3) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "args",
+        "COLUMN_TYPE": "varchar(191)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "schedule",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "group_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "attempts",
+        "COLUMN_TYPE": "int(11)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "last_attempt_gmt",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "last_attempt_local",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "claim_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "extended_args",
+        "COLUMN_TYPE": "varchar(8000)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "action_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 493
+  },
+  {
+    "TABLE_NAME": "wp_actionscheduler_claims",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "claim_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "date_created_gmt",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "claim_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_actionscheduler_groups",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "group_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "slug",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "group_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 6
+  },
+  {
+    "TABLE_NAME": "wp_actionscheduler_logs",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "log_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "action_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "message",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "log_date_gmt",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "log_date_local",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "log_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 1455
+  },
+  {
+    "TABLE_NAME": "wp_commentmeta",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "meta_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "comment_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "meta_key",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "meta_value",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "meta_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_comments",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "comment_ID",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "comment_post_ID",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "comment_author",
+        "COLUMN_TYPE": "tinytext",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "comment_author_email",
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "comment_author_url",
+        "COLUMN_TYPE": "varchar(200)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "comment_author_IP",
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "comment_date",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "comment_date_gmt",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "comment_content",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "comment_karma",
+        "COLUMN_TYPE": "int(11)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "comment_approved",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "comment_agent",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "comment_type",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "comment_parent",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "user_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "comment_ID",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 1
+  },
+  {
+    "TABLE_NAME": "wp_fcal_bookings",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "hash",
+        "COLUMN_TYPE": "varchar(192)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "calendar_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "event_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "group_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "fcrm_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "parent_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "host_user_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "person_user_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "person_contact_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "person_time_zone",
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "start_time",
+        "COLUMN_TYPE": "timestamp",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "end_time",
+        "COLUMN_TYPE": "timestamp",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "slot_minutes",
+        "COLUMN_TYPE": "int(11) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "first_name",
+        "COLUMN_TYPE": "varchar(192)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "last_name",
+        "COLUMN_TYPE": "varchar(192)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "email",
+        "COLUMN_TYPE": "varchar(192)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "message",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "internal_note",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "phone",
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "country",
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "ip_address",
+        "COLUMN_TYPE": "varchar(192)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "browser",
+        "COLUMN_TYPE": "varchar(192)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "device",
+        "COLUMN_TYPE": "varchar(192)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "other_info",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "location_details",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "cancelled_by",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "status",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "source",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "booking_type",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "event_type",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "payment_status",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "payment_method",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "source_url",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "source_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "utm_source",
+        "COLUMN_TYPE": "varchar(192)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "utm_medium",
+        "COLUMN_TYPE": "varchar(192)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "utm_campaign",
+        "COLUMN_TYPE": "varchar(192)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "utm_term",
+        "COLUMN_TYPE": "varchar(192)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "utm_content",
+        "COLUMN_TYPE": "varchar(192)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "created_at",
+        "COLUMN_TYPE": "timestamp",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "updated_at",
+        "COLUMN_TYPE": "timestamp",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_fcal_booking_activity",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "booking_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "parent_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "created_by",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "status",
+        "COLUMN_TYPE": "varchar(50)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "type",
+        "COLUMN_TYPE": "varchar(50)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "title",
+        "COLUMN_TYPE": "varchar(192)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "description",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "created_at",
+        "COLUMN_TYPE": "timestamp",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "updated_at",
+        "COLUMN_TYPE": "timestamp",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_fcal_booking_hosts",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "booking_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "user_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "status",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "created_at",
+        "COLUMN_TYPE": "timestamp",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "updated_at",
+        "COLUMN_TYPE": "timestamp",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_fcal_booking_meta",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "booking_id",
+        "COLUMN_TYPE": "bigint(20)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "meta_key",
+        "COLUMN_TYPE": "varchar(192)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "value",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "created_at",
+        "COLUMN_TYPE": "timestamp",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "updated_at",
+        "COLUMN_TYPE": "timestamp",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_fcal_calendars",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "hash",
+        "COLUMN_TYPE": "varchar(192)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "user_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "account_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "parent_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "title",
+        "COLUMN_TYPE": "varchar(192)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "slug",
+        "COLUMN_TYPE": "varchar(192)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "media_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "description",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "settings",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "status",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "type",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "event_type",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "account_type",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "visibility",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "author_timezone",
+        "COLUMN_TYPE": "varchar(192)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "max_book_per_slot",
+        "COLUMN_TYPE": "int(10) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "created_at",
+        "COLUMN_TYPE": "timestamp",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "updated_at",
+        "COLUMN_TYPE": "timestamp",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 1
+  },
+  {
+    "TABLE_NAME": "wp_fcal_calendar_events",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "hash",
+        "COLUMN_TYPE": "varchar(192)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "user_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "calendar_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "duration",
+        "COLUMN_TYPE": "int(11) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "title",
+        "COLUMN_TYPE": "varchar(192)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "slug",
+        "COLUMN_TYPE": "varchar(192)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "media_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "description",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "settings",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "availability_type",
+        "COLUMN_TYPE": "varchar(192)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "availability_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "status",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "type",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "color_schema",
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "location_type",
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "location_heading",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "location_settings",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "event_type",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "is_display_spots",
+        "COLUMN_TYPE": "tinyint(1)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "max_book_per_slot",
+        "COLUMN_TYPE": "int(10) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "created_at",
+        "COLUMN_TYPE": "timestamp",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "updated_at",
+        "COLUMN_TYPE": "timestamp",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 1
+  },
+  {
+    "TABLE_NAME": "wp_fcal_meta",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "object_type",
+        "COLUMN_TYPE": "varchar(50)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "object_id",
+        "COLUMN_TYPE": "bigint(20)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "key",
+        "COLUMN_TYPE": "varchar(192)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "value",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "created_at",
+        "COLUMN_TYPE": "timestamp",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "updated_at",
+        "COLUMN_TYPE": "timestamp",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 1
+  },
+  {
+    "TABLE_NAME": "wp_ff_scheduled_actions",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "action",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "form_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "origin_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "feed_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "type",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "status",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "data",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "note",
+        "COLUMN_TYPE": "tinytext",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "retry_count",
+        "COLUMN_TYPE": "int(10) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "created_at",
+        "COLUMN_TYPE": "timestamp",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "updated_at",
+        "COLUMN_TYPE": "timestamp",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_fluentform_entry_details",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "form_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "submission_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "field_name",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "sub_field_name",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "field_value",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_fluentform_forms",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "id",
+        "COLUMN_TYPE": "int(10) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "title",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "status",
+        "COLUMN_TYPE": "varchar(45)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "appearance_settings",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "form_fields",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "has_payment",
+        "COLUMN_TYPE": "tinyint(1)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "type",
+        "COLUMN_TYPE": "varchar(45)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "conditions",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "created_by",
+        "COLUMN_TYPE": "int(11)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "created_at",
+        "COLUMN_TYPE": "timestamp",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "updated_at",
+        "COLUMN_TYPE": "timestamp",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 5
+  },
+  {
+    "TABLE_NAME": "wp_fluentform_form_analytics",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "id",
+        "COLUMN_TYPE": "int(10) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "form_id",
+        "COLUMN_TYPE": "int(10) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "user_id",
+        "COLUMN_TYPE": "int(10) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "source_url",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "platform",
+        "COLUMN_TYPE": "char(30)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "browser",
+        "COLUMN_TYPE": "char(30)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "city",
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "country",
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "ip",
+        "COLUMN_TYPE": "char(15)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "count",
+        "COLUMN_TYPE": "int(11)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "created_at",
+        "COLUMN_TYPE": "timestamp",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_fluentform_form_meta",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "id",
+        "COLUMN_TYPE": "int(10) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "form_id",
+        "COLUMN_TYPE": "int(10) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "meta_key",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "value",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 35
+  },
+  {
+    "TABLE_NAME": "wp_fluentform_logs",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "id",
+        "COLUMN_TYPE": "int(10) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "parent_source_id",
+        "COLUMN_TYPE": "int(10) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "source_type",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "source_id",
+        "COLUMN_TYPE": "int(10) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "component",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "status",
+        "COLUMN_TYPE": "char(30)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "title",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "description",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "created_at",
+        "COLUMN_TYPE": "timestamp",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_fluentform_submissions",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "form_id",
+        "COLUMN_TYPE": "int(10) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "serial_number",
+        "COLUMN_TYPE": "int(10) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "response",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "source_url",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "user_id",
+        "COLUMN_TYPE": "int(10) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "status",
+        "COLUMN_TYPE": "varchar(45)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "is_favourite",
+        "COLUMN_TYPE": "tinyint(1)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "browser",
+        "COLUMN_TYPE": "varchar(45)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "device",
+        "COLUMN_TYPE": "varchar(45)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "ip",
+        "COLUMN_TYPE": "varchar(45)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "city",
+        "COLUMN_TYPE": "varchar(45)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "country",
+        "COLUMN_TYPE": "varchar(45)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "payment_status",
+        "COLUMN_TYPE": "varchar(45)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "payment_method",
+        "COLUMN_TYPE": "varchar(45)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "payment_type",
+        "COLUMN_TYPE": "varchar(45)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "currency",
+        "COLUMN_TYPE": "varchar(45)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "payment_total",
+        "COLUMN_TYPE": "float",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "total_paid",
+        "COLUMN_TYPE": "float",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "created_at",
+        "COLUMN_TYPE": "timestamp",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "updated_at",
+        "COLUMN_TYPE": "timestamp",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_fluentform_submission_meta",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "response_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "form_id",
+        "COLUMN_TYPE": "int(10) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "meta_key",
+        "COLUMN_TYPE": "varchar(45)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "value",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "status",
+        "COLUMN_TYPE": "varchar(45)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "user_id",
+        "COLUMN_TYPE": "int(10) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "name",
+        "COLUMN_TYPE": "varchar(45)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "created_at",
+        "COLUMN_TYPE": "timestamp",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "updated_at",
+        "COLUMN_TYPE": "timestamp",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_hostinger_reach_carts",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "hash",
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "customer_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "customer_email",
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "items",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "totals",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "currency",
+        "COLUMN_TYPE": "varchar(3)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "status",
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "updated_at",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": "on update current_timestamp()"
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "hash",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      },
+      {
+        "CONSTRAINT_NAME": "hash",
+        "COLUMN_NAME": "hash",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_hostinger_reach_contact_lists",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "id",
+        "COLUMN_TYPE": "mediumint(9)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "name",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "UNI",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      },
+      {
+        "CONSTRAINT_NAME": "name",
+        "COLUMN_NAME": "name",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_hostinger_reach_forms",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "id",
+        "COLUMN_TYPE": "mediumint(9)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "form_id",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "UNI",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "form_title",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "post_id",
+        "COLUMN_TYPE": "int(11)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "contact_list_id",
+        "COLUMN_TYPE": "int(11)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "type",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "is_active",
+        "COLUMN_TYPE": "tinyint(1)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "submissions",
+        "COLUMN_TYPE": "int(10) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      },
+      {
+        "CONSTRAINT_NAME": "form_id",
+        "COLUMN_NAME": "form_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_links",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "link_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "link_url",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "link_name",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "link_image",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "link_target",
+        "COLUMN_TYPE": "varchar(25)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "link_description",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "link_visible",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "link_owner",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "link_rating",
+        "COLUMN_TYPE": "int(11)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "link_updated",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "link_rel",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "link_notes",
+        "COLUMN_TYPE": "mediumtext",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "link_rss",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "link_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_options",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "option_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "option_name",
+        "COLUMN_TYPE": "varchar(191)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "UNI",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "option_value",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "autoload",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "option_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      },
+      {
+        "CONSTRAINT_NAME": "option_name",
+        "COLUMN_NAME": "option_name",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 490
+  },
+  {
+    "TABLE_NAME": "wp_postmeta",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "meta_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "post_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "meta_key",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "meta_value",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "meta_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 4360
+  },
+  {
+    "TABLE_NAME": "wp_posts",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "ID",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "post_author",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "post_date",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "post_date_gmt",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "post_content",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "post_title",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "post_excerpt",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "post_status",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "comment_status",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "ping_status",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "post_password",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "post_name",
+        "COLUMN_TYPE": "varchar(200)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "to_ping",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "pinged",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "post_modified",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "post_modified_gmt",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "post_content_filtered",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "post_parent",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "guid",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "menu_order",
+        "COLUMN_TYPE": "int(11)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "post_type",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "post_mime_type",
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "comment_count",
+        "COLUMN_TYPE": "bigint(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "ID",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 317
+  },
+  {
+    "TABLE_NAME": "wp_termmeta",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "meta_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "term_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "meta_key",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "meta_value",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "meta_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 7
+  },
+  {
+    "TABLE_NAME": "wp_terms",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "term_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "name",
+        "COLUMN_TYPE": "varchar(200)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "slug",
+        "COLUMN_TYPE": "varchar(200)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "term_group",
+        "COLUMN_TYPE": "bigint(10)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "term_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 22
+  },
+  {
+    "TABLE_NAME": "wp_term_relationships",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "object_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "term_taxonomy_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "term_order",
+        "COLUMN_TYPE": "int(11)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "object_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      },
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "term_taxonomy_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 398
+  },
+  {
+    "TABLE_NAME": "wp_term_taxonomy",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "term_taxonomy_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "term_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "taxonomy",
+        "COLUMN_TYPE": "varchar(32)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "description",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "parent",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "count",
+        "COLUMN_TYPE": "bigint(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "term_taxonomy_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      },
+      {
+        "CONSTRAINT_NAME": "term_id_taxonomy",
+        "COLUMN_NAME": "term_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      },
+      {
+        "CONSTRAINT_NAME": "term_id_taxonomy",
+        "COLUMN_NAME": "taxonomy",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 22
+  },
+  {
+    "TABLE_NAME": "wp_usermeta",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "umeta_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "user_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "meta_key",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "meta_value",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "umeta_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 80
+  },
+  {
+    "TABLE_NAME": "wp_users",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "ID",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "user_login",
+        "COLUMN_TYPE": "varchar(60)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "user_pass",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "user_nicename",
+        "COLUMN_TYPE": "varchar(50)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "user_email",
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "user_url",
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "user_registered",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "user_activation_key",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "user_status",
+        "COLUMN_TYPE": "int(11)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "display_name",
+        "COLUMN_TYPE": "varchar(250)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "ID",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 5
+  },
+  {
+    "TABLE_NAME": "wp_wc_admin_notes",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "note_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "name",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "type",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "locale",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "title",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "content",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "content_data",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "status",
+        "COLUMN_TYPE": "varchar(200)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "source",
+        "COLUMN_TYPE": "varchar(200)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "date_created",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "date_reminder",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "is_snoozable",
+        "COLUMN_TYPE": "tinyint(1)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "layout",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "image",
+        "COLUMN_TYPE": "varchar(200)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "is_deleted",
+        "COLUMN_TYPE": "tinyint(1)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "is_read",
+        "COLUMN_TYPE": "tinyint(1)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "icon",
+        "COLUMN_TYPE": "varchar(200)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "note_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 82
+  },
+  {
+    "TABLE_NAME": "wp_wc_admin_note_actions",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "action_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "note_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "name",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "label",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "query",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "status",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "actioned_text",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "nonce_action",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "nonce_name",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "action_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 110
+  },
+  {
+    "TABLE_NAME": "wp_wc_category_lookup",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "category_tree_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "category_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "category_tree_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      },
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "category_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 7
+  },
+  {
+    "TABLE_NAME": "wp_wc_customer_lookup",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "customer_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "user_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "UNI",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "username",
+        "COLUMN_TYPE": "varchar(60)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "first_name",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "last_name",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "email",
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "date_last_active",
+        "COLUMN_TYPE": "timestamp",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "date_registered",
+        "COLUMN_TYPE": "timestamp",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "country",
+        "COLUMN_TYPE": "char(2)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "postcode",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "city",
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "state",
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "customer_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      },
+      {
+        "CONSTRAINT_NAME": "user_id",
+        "COLUMN_NAME": "user_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_wc_download_log",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "download_log_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "timestamp",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "permission_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "user_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "user_ip_address",
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "download_log_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_wc_orders",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "status",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "currency",
+        "COLUMN_TYPE": "varchar(10)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "type",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "tax_amount",
+        "COLUMN_TYPE": "decimal(26,8)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "total_amount",
+        "COLUMN_TYPE": "decimal(26,8)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "customer_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "billing_email",
+        "COLUMN_TYPE": "varchar(320)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "date_created_gmt",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "date_updated_gmt",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "parent_order_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "payment_method",
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "payment_method_title",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "transaction_id",
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "ip_address",
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "user_agent",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "customer_note",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_wc_orders_meta",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "order_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "meta_key",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "meta_value",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_wc_order_addresses",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "order_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "address_type",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "first_name",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "last_name",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "company",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "address_1",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "address_2",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "city",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "state",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "postcode",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "country",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "email",
+        "COLUMN_TYPE": "varchar(320)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "phone",
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      },
+      {
+        "CONSTRAINT_NAME": "address_type_order_id",
+        "COLUMN_NAME": "address_type",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      },
+      {
+        "CONSTRAINT_NAME": "address_type_order_id",
+        "COLUMN_NAME": "order_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_wc_order_coupon_lookup",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "order_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "coupon_id",
+        "COLUMN_TYPE": "bigint(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "date_created",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "discount_amount",
+        "COLUMN_TYPE": "double",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "order_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      },
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "coupon_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_wc_order_operational_data",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "order_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "UNI",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "created_via",
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "woocommerce_version",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "prices_include_tax",
+        "COLUMN_TYPE": "tinyint(1)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "coupon_usages_are_counted",
+        "COLUMN_TYPE": "tinyint(1)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "download_permission_granted",
+        "COLUMN_TYPE": "tinyint(1)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "cart_hash",
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "new_order_email_sent",
+        "COLUMN_TYPE": "tinyint(1)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "order_key",
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "order_stock_reduced",
+        "COLUMN_TYPE": "tinyint(1)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "date_paid_gmt",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "date_completed_gmt",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "shipping_tax_amount",
+        "COLUMN_TYPE": "decimal(26,8)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "shipping_total_amount",
+        "COLUMN_TYPE": "decimal(26,8)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "discount_tax_amount",
+        "COLUMN_TYPE": "decimal(26,8)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "discount_total_amount",
+        "COLUMN_TYPE": "decimal(26,8)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "recorded_sales",
+        "COLUMN_TYPE": "tinyint(1)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      },
+      {
+        "CONSTRAINT_NAME": "order_id",
+        "COLUMN_NAME": "order_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_wc_order_product_lookup",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "order_item_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "order_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "product_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "variation_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "customer_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "date_created",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "product_qty",
+        "COLUMN_TYPE": "int(11)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "product_net_revenue",
+        "COLUMN_TYPE": "double",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "product_gross_revenue",
+        "COLUMN_TYPE": "double",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "coupon_amount",
+        "COLUMN_TYPE": "double",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "tax_amount",
+        "COLUMN_TYPE": "double",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "shipping_amount",
+        "COLUMN_TYPE": "double",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "shipping_tax_amount",
+        "COLUMN_TYPE": "double",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "order_item_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      },
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "order_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_wc_order_stats",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "order_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "parent_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "date_created",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "date_created_gmt",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "date_paid",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "date_completed",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "num_items_sold",
+        "COLUMN_TYPE": "int(11)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "total_sales",
+        "COLUMN_TYPE": "double",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "tax_total",
+        "COLUMN_TYPE": "double",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "shipping_total",
+        "COLUMN_TYPE": "double",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "net_total",
+        "COLUMN_TYPE": "double",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "returning_customer",
+        "COLUMN_TYPE": "tinyint(1)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "status",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "customer_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "order_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_wc_order_tax_lookup",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "order_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "tax_rate_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "date_created",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "shipping_tax",
+        "COLUMN_TYPE": "double",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "order_tax",
+        "COLUMN_TYPE": "double",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "total_tax",
+        "COLUMN_TYPE": "double",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "order_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      },
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "tax_rate_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_wc_product_attributes_lookup",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "product_id",
+        "COLUMN_TYPE": "bigint(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "product_or_parent_id",
+        "COLUMN_TYPE": "bigint(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "taxonomy",
+        "COLUMN_TYPE": "varchar(32)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "term_id",
+        "COLUMN_TYPE": "bigint(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "is_variation_attribute",
+        "COLUMN_TYPE": "tinyint(1)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "in_stock",
+        "COLUMN_TYPE": "tinyint(1)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "product_or_parent_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      },
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "term_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      },
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "product_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      },
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "taxonomy",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_wc_product_download_directories",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "url_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "url",
+        "COLUMN_TYPE": "varchar(256)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "enabled",
+        "COLUMN_TYPE": "tinyint(1)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "url_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 2
+  },
+  {
+    "TABLE_NAME": "wp_wc_product_meta_lookup",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "product_id",
+        "COLUMN_TYPE": "bigint(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "sku",
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "global_unique_id",
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "virtual",
+        "COLUMN_TYPE": "tinyint(1)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "downloadable",
+        "COLUMN_TYPE": "tinyint(1)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "min_price",
+        "COLUMN_TYPE": "decimal(19,4)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "max_price",
+        "COLUMN_TYPE": "decimal(19,4)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "onsale",
+        "COLUMN_TYPE": "tinyint(1)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "stock_quantity",
+        "COLUMN_TYPE": "double",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "stock_status",
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "rating_count",
+        "COLUMN_TYPE": "bigint(20)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "average_rating",
+        "COLUMN_TYPE": "decimal(3,2)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "total_sales",
+        "COLUMN_TYPE": "bigint(20)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "tax_status",
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "tax_class",
+        "COLUMN_TYPE": "varchar(100)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "product_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 193
+  },
+  {
+    "TABLE_NAME": "wp_wc_rate_limits",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "rate_limit_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "rate_limit_key",
+        "COLUMN_TYPE": "varchar(200)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "UNI",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "rate_limit_expiry",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "rate_limit_remaining",
+        "COLUMN_TYPE": "smallint(10)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "rate_limit_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      },
+      {
+        "CONSTRAINT_NAME": "rate_limit_key",
+        "COLUMN_NAME": "rate_limit_key",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_wc_reserved_stock",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "order_id",
+        "COLUMN_TYPE": "bigint(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "product_id",
+        "COLUMN_TYPE": "bigint(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "stock_quantity",
+        "COLUMN_TYPE": "double",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "timestamp",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "expires",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "order_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      },
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "product_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_wc_tax_rate_classes",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "tax_rate_class_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "name",
+        "COLUMN_TYPE": "varchar(200)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "slug",
+        "COLUMN_TYPE": "varchar(200)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "UNI",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "tax_rate_class_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      },
+      {
+        "CONSTRAINT_NAME": "slug",
+        "COLUMN_NAME": "slug",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 2
+  },
+  {
+    "TABLE_NAME": "wp_wc_webhooks",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "webhook_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "status",
+        "COLUMN_TYPE": "varchar(200)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "name",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "user_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "delivery_url",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "secret",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "topic",
+        "COLUMN_TYPE": "varchar(200)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "date_created",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "date_created_gmt",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "date_modified",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "date_modified_gmt",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "api_version",
+        "COLUMN_TYPE": "smallint(4)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "failure_count",
+        "COLUMN_TYPE": "smallint(10)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "pending_delivery",
+        "COLUMN_TYPE": "tinyint(1)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "webhook_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 1
+  },
+  {
+    "TABLE_NAME": "wp_woocommerce_api_keys",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "key_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "user_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "description",
+        "COLUMN_TYPE": "varchar(200)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "permissions",
+        "COLUMN_TYPE": "varchar(10)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "consumer_key",
+        "COLUMN_TYPE": "char(64)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "consumer_secret",
+        "COLUMN_TYPE": "char(43)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "nonces",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "truncated_key",
+        "COLUMN_TYPE": "char(7)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "last_access",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "key_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 1
+  },
+  {
+    "TABLE_NAME": "wp_woocommerce_attribute_taxonomies",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "attribute_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "attribute_name",
+        "COLUMN_TYPE": "varchar(200)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "attribute_label",
+        "COLUMN_TYPE": "varchar(200)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "attribute_type",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "attribute_orderby",
+        "COLUMN_TYPE": "varchar(20)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "attribute_public",
+        "COLUMN_TYPE": "int(1)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "attribute_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_woocommerce_downloadable_product_permissions",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "permission_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "download_id",
+        "COLUMN_TYPE": "varchar(36)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "product_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "order_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "order_key",
+        "COLUMN_TYPE": "varchar(200)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "user_email",
+        "COLUMN_TYPE": "varchar(200)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "user_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "downloads_remaining",
+        "COLUMN_TYPE": "varchar(9)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "access_granted",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "access_expires",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "download_count",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "permission_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_woocommerce_log",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "log_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "timestamp",
+        "COLUMN_TYPE": "datetime",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "level",
+        "COLUMN_TYPE": "smallint(4)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "source",
+        "COLUMN_TYPE": "varchar(200)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "message",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "context",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "log_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_woocommerce_order_itemmeta",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "meta_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "order_item_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "meta_key",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "meta_value",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "meta_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_woocommerce_order_items",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "order_item_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "order_item_name",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "order_item_type",
+        "COLUMN_TYPE": "varchar(200)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "order_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "order_item_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_woocommerce_payment_tokenmeta",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "meta_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "payment_token_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "meta_key",
+        "COLUMN_TYPE": "varchar(255)",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "meta_value",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "YES",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "meta_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_woocommerce_payment_tokens",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "token_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "gateway_id",
+        "COLUMN_TYPE": "varchar(200)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "token",
+        "COLUMN_TYPE": "text",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "user_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "type",
+        "COLUMN_TYPE": "varchar(200)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "is_default",
+        "COLUMN_TYPE": "tinyint(1)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "token_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_woocommerce_sessions",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "session_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "session_key",
+        "COLUMN_TYPE": "char(32)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "UNI",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "session_value",
+        "COLUMN_TYPE": "longtext",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "session_expiry",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "session_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      },
+      {
+        "CONSTRAINT_NAME": "session_key",
+        "COLUMN_NAME": "session_key",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 6
+  },
+  {
+    "TABLE_NAME": "wp_woocommerce_shipping_zones",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "zone_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "zone_name",
+        "COLUMN_TYPE": "varchar(200)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "zone_order",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "zone_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_woocommerce_shipping_zone_locations",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "location_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "zone_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "location_code",
+        "COLUMN_TYPE": "varchar(200)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "location_type",
+        "COLUMN_TYPE": "varchar(40)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "location_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_woocommerce_shipping_zone_methods",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "zone_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "instance_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "method_id",
+        "COLUMN_TYPE": "varchar(200)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "method_order",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "is_enabled",
+        "COLUMN_TYPE": "tinyint(1)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "instance_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_woocommerce_tax_rates",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "tax_rate_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "tax_rate_country",
+        "COLUMN_TYPE": "varchar(2)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "tax_rate_state",
+        "COLUMN_TYPE": "varchar(200)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "tax_rate",
+        "COLUMN_TYPE": "varchar(8)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "tax_rate_name",
+        "COLUMN_TYPE": "varchar(200)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "tax_rate_priority",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "tax_rate_compound",
+        "COLUMN_TYPE": "int(1)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "tax_rate_shipping",
+        "COLUMN_TYPE": "int(1)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "tax_rate_order",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "tax_rate_class",
+        "COLUMN_TYPE": "varchar(200)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "tax_rate_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  },
+  {
+    "TABLE_NAME": "wp_woocommerce_tax_rate_locations",
+    "ENGINE": "InnoDB",
+    "TABLE_COLLATION": "utf8mb4_unicode_520_ci",
+    "columns": [
+      {
+        "COLUMN_NAME": "location_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "PRI",
+        "EXTRA": "auto_increment"
+      },
+      {
+        "COLUMN_NAME": "location_code",
+        "COLUMN_TYPE": "varchar(200)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "tax_rate_id",
+        "COLUMN_TYPE": "bigint(20) unsigned",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      },
+      {
+        "COLUMN_NAME": "location_type",
+        "COLUMN_TYPE": "varchar(40)",
+        "IS_NULLABLE": "NO",
+        "COLUMN_KEY": "MUL",
+        "EXTRA": ""
+      }
+    ],
+    "relationships": [
+      {
+        "CONSTRAINT_NAME": "PRIMARY",
+        "COLUMN_NAME": "location_id",
+        "REFERENCED_TABLE_NAME": null,
+        "REFERENCED_COLUMN_NAME": null
+      }
+    ],
+    "records": 0
+  }
+]

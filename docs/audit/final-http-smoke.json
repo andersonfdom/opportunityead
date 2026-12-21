@@ -1,0 +1,26 @@
+[
+  {
+    "path": "/",
+    "status": 200
+  },
+  {
+    "path": "/cursos/",
+    "status": 200
+  },
+  {
+    "path": "/administracao/",
+    "status": 200
+  },
+  {
+    "path": "/api/health",
+    "status": 200
+  },
+  {
+    "path": "/?fluent-booking=calendar&host=admin-1783032105&event=30min",
+    "status": 404
+  },
+  {
+    "path": "/api/native-forms/3",
+    "status": 404
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "path": "artifacts\\releases\\opportunityead-review-20261113-114645.zip",
+  "files": 1276,
+  "bytes": 67670464,
+  "sha256": "3ff36618a04305a44f6bf3fa0fc83b143ca1751acc9dfbb730594b354b90cf3d",
+  "contains_credentials": false,
+  "contains_database_snapshot": false,
+  "status": "review-not-production-approved"
+}

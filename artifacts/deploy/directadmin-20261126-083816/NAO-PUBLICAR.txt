@@ -1,0 +1,1 @@
+Pacote de teste incompleto. Use ../directadmin-20261126-084203/ (inclui app/data/forms.json e validacao standalone).

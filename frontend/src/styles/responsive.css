@@ -1,0 +1,339 @@
+/* React layout corrections. Keep the audited WordPress stylesheet unchanged. */
+:where(.site-main, .site-footer)
+  :where(h1, h2, h3, h4, p, li, a, label, td, th) {
+  overflow-wrap: anywhere;
+}
+
+:where(
+    .category-grid,
+    .course-grid,
+    .content-grid,
+    .lead-form__grid,
+    .footer-grid
+  )
+  > *,
+.category-card__body,
+.form-field,
+.woocommerce .summary,
+.oe-admin-editor fieldset {
+  min-width: 0;
+}
+
+.site-main :where(input, select, textarea, fieldset) {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.site-main textarea {
+  width: 100%;
+  resize: vertical;
+}
+
+.site-main :where(.button, button, summary) {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.site-main .button {
+  max-width: 100%;
+  flex-shrink: 0;
+}
+
+/* WooCommerce columns-3 sets percentage widths intended for floats.
+   Grid items must fill their track, including the plugin's mobile selectors. */
+.woocommerce ul.products.oe-course-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: stretch;
+  gap: clamp(1rem, 2vw, 1.5rem);
+  margin: 0 0 2rem;
+}
+
+.woocommerce ul.products.oe-course-grid > li.product {
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  margin: 0;
+  float: none;
+  clear: none;
+  justify-self: stretch;
+  padding: clamp(1rem, 2vw, 1.25rem);
+}
+
+.oe-course-grid .woocommerce-loop-product__link {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+.woocommerce ul.products.oe-course-grid li.product a img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  flex-shrink: 0;
+  padding: 0.75rem;
+  background: var(--surface);
+}
+
+.woocommerce
+  ul.products.oe-course-grid
+  li.product
+  .woocommerce-loop-product__title {
+  margin: 0 0 0.25rem;
+  font-size: clamp(1.125rem, 1.5vw, 1.25rem);
+  line-height: 1.35;
+}
+
+.oe-course-grid .opportunity-product-category,
+.oe-course-grid .opportunity-product-hours {
+  line-height: 1.5;
+}
+
+.woocommerce ul.products.oe-course-grid li.product .price {
+  padding-top: 0.65rem;
+  margin-bottom: 0;
+}
+
+.woocommerce ul.products.oe-course-grid li.product > .button {
+  width: 100%;
+  margin-top: 1.25rem;
+  min-height: 2.875rem;
+  line-height: 1.4;
+}
+
+.oe-catalog-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.woocommerce
+  .oe-catalog-toolbar
+  :is(.woocommerce-result-count, .woocommerce-ordering) {
+  float: none;
+  margin: 0;
+}
+
+.woocommerce .oe-catalog-toolbar .woocommerce-ordering {
+  max-width: 100%;
+}
+
+.woocommerce .oe-catalog-toolbar select {
+  width: 100%;
+  max-width: 100%;
+  font-size: 1rem;
+}
+
+.course-catalog-filters {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.course-catalog-filters .button {
+  min-height: 3rem;
+}
+
+.woocommerce div.product .product_title {
+  font-size: clamp(1.8rem, 3.6vw, 3.25rem);
+  line-height: 1.15;
+}
+
+.woocommerce div.product .woocommerce-product-gallery img {
+  width: 100%;
+  max-height: 30rem;
+  object-fit: contain;
+}
+
+.woocommerce div.product .woocommerce-tabs ul.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0;
+}
+
+.woocommerce div.product .woocommerce-tabs ul.tabs li {
+  max-width: 100%;
+  margin: 0;
+}
+
+.woocommerce div.product .woocommerce-tabs ul.tabs li button {
+  min-height: 2.75rem;
+  text-align: start;
+}
+
+.woocommerce table.shop_table {
+  display: table;
+  table-layout: fixed;
+  width: 100%;
+}
+
+.woocommerce .oe-cart-table th:first-child {
+  width: 36%;
+}
+
+.woocommerce .oe-cart-table td > button {
+  display: inline-grid;
+  place-items: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--white);
+  color: var(--green-900);
+  cursor: pointer;
+}
+
+.woocommerce .coupon {
+  display: flex;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.5rem 0;
+}
+
+.woocommerce .coupon label {
+  width: 100%;
+  font-weight: 700;
+}
+
+.woocommerce .coupon input {
+  flex: 1 1 12rem;
+  min-height: 3rem;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+}
+
+.woocommerce .cart_totals {
+  padding: clamp(1rem, 3vw, 1.75rem);
+  margin-block: 1.5rem 3rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--white);
+}
+
+.woocommerce .cart_totals h2 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.woocommerce .checkout-button {
+  width: 100%;
+  line-height: 1.5;
+}
+
+.oe-admin-editor {
+  padding: clamp(0.875rem, 3vw, 1.5rem);
+}
+
+.oe-admin-table :is(td, th) {
+  overflow-wrap: anywhere;
+}
+
+.oe-admin-scroll {
+  max-width: 100%;
+  overscroll-behavior-x: contain;
+}
+
+.oe-admin-editor fieldset {
+  margin: 1rem 0;
+  padding: clamp(0.5rem, 2vw, 1rem);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+}
+
+.oe-admin-editor legend {
+  max-width: 100%;
+  padding-inline: 0.35rem;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 36rem) {
+  .woocommerce ul.products.oe-course-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .course-catalog-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 64rem) {
+  .woocommerce ul.products.oe-course-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .course-catalog-filters {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1.4fr) auto;
+  }
+
+  .course-catalog-filters:has(a) {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1.4fr) auto auto;
+  }
+}
+
+@media (max-width: 48rem) {
+  .woocommerce .oe-catalog-toolbar .woocommerce-ordering {
+    width: 100%;
+  }
+
+  .woocommerce .woocommerce-product-gallery {
+    float: none;
+    width: 100%;
+    margin-bottom: 1.5rem;
+  }
+
+  .woocommerce table.oe-cart-table,
+  .woocommerce table.oe-cart-table tbody,
+  .woocommerce table.oe-cart-table tr {
+    display: block;
+    width: 100%;
+  }
+
+  .woocommerce table.oe-cart-table thead {
+    display: block;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .woocommerce table.oe-cart-table tr {
+    padding: 0.5rem;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .woocommerce table.oe-cart-table td {
+    display: grid;
+    grid-template-columns: minmax(5.5rem, 32%) minmax(0, 1fr);
+    align-items: center;
+    gap: 0.75rem;
+    width: 100%;
+    padding: 0.75rem 0.5rem;
+    text-align: start !important; /* Overrides WooCommerce's mobile !important. */
+    border: 0;
+    background: transparent;
+  }
+
+  .woocommerce table.oe-cart-table td::before {
+    content: attr(data-title);
+    float: none;
+    font-weight: 700;
+  }
+
+  .woocommerce .oe-cart-table td > button {
+    justify-self: start;
+  }
+
+  .site-main
+    :where(input:not([type="checkbox"], [type="radio"]), select, textarea) {
+    font-size: 1rem;
+  }
+}

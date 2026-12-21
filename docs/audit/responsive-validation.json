@@ -1,0 +1,1177 @@
+{
+  "widths": [
+    360,
+    390,
+    768,
+    1024,
+    1366,
+    1920
+  ],
+  "routes": 27,
+  "checks": 162,
+  "results": [
+    {
+      "route": "/",
+      "width": 360,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0,
+      "title": "Início — Opportunity"
+    },
+    {
+      "route": "/carrinho/",
+      "width": 360,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0,
+      "title": "Carrinho — Opportunity"
+    },
+    {
+      "route": "/categoria-curso/analise-de-perfil-comportamental/",
+      "width": 360,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0,
+      "title": "Análise de Perfil Comportamental — Opportunity"
+    },
+    {
+      "route": "/categoria-curso/eja/",
+      "width": 360,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0,
+      "title": "EJA — Opportunity"
+    },
+    {
+      "route": "/categoria-curso/idiomas/",
+      "width": 360,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0,
+      "title": "Idiomas — Opportunity"
+    },
+    {
+      "route": "/categoria-curso/industria/",
+      "width": 360,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0,
+      "title": "Indústria — Opportunity"
+    },
+    {
+      "route": "/categoria-curso/preparatorios/",
+      "width": 360,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0,
+      "title": "Preparatórios — Opportunity"
+    },
+    {
+      "route": "/categoria-curso/profissionalizantes/",
+      "width": 360,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0,
+      "title": "Profissionalizantes — Opportunity"
+    },
+    {
+      "route": "/categoria-curso/uncategorized/",
+      "width": 360,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0,
+      "title": "Uncategorized — Opportunity"
+    },
+    {
+      "route": "/category/sem-categoria/",
+      "width": 360,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0,
+      "title": "Sem categoria — Opportunity"
+    },
+    {
+      "route": "/cursos/",
+      "width": 360,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0,
+      "title": "Cursos — Opportunity"
+    },
+    {
+      "route": "/diferenciais/",
+      "width": 360,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0,
+      "title": "Nossos Diferenciais — Opportunity"
+    },
+    {
+      "route": "/finalizar-compra/",
+      "width": 360,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0,
+      "title": "Finalização da compra — Opportunity"
+    },
+    {
+      "route": "/institucional/",
+      "width": 360,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0,
+      "title": "Institucional — Opportunity"
+    },
+    {
+      "route": "/institucional/missao/",
+      "width": 360,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0,
+      "title": "Missão — Opportunity"
+    },
+    {
+      "route": "/institucional/nossa-historia/",
+      "width": 360,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0,
+      "title": "Nossa História — Opportunity"
+    },
+    {
+      "route": "/institucional/valores/",
+      "width": 360,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0,
+      "title": "Valores — Opportunity"
+    },
+    {
+      "route": "/institucional/visao/",
+      "width": 360,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0,
+      "title": "Visão — Opportunity"
+    },
+    {
+      "route": "/masteres-franqueados/",
+      "width": 360,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0,
+      "title": "Másteres Franqueados(as) Brasil — Opportunity"
+    },
+    {
+      "route": "/minha-conta/",
+      "width": 360,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0,
+      "title": "Minha conta — Opportunity"
+    },
+    {
+      "route": "/ola-mundo/",
+      "width": 360,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0,
+      "title": "Olá, mundo! — Opportunity"
+    },
+    {
+      "route": "/pagina-exemplo/",
+      "width": 360,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0,
+      "title": "Página de exemplo — Opportunity"
+    },
+    {
+      "route": "/produtos/",
+      "width": 360,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0,
+      "title": "Nossos Produtos — Opportunity"
+    },
+    {
+      "route": "/seja-um-franqueado/",
+      "width": 360,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0,
+      "title": "Seja um(a) Franqueado(a) Opportunity — Opportunity"
+    },
+    {
+      "route": "/seja-um-representante/",
+      "width": 360,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0,
+      "title": "Seja um(a) Representante Opportunity — Opportunity"
+    },
+    {
+      "route": "/produto/plano-total-racco/",
+      "width": 360,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0,
+      "title": "Plano TOTAL (RACCO) — Opportunity"
+    },
+    {
+      "route": "/produto/espanhol-2/",
+      "width": 360,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0,
+      "title": "Espanhol — Opportunity"
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/carrinho/",
+      "width": 390,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/analise-de-perfil-comportamental/",
+      "width": 390,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/eja/",
+      "width": 390,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/idiomas/",
+      "width": 390,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/industria/",
+      "width": 390,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/preparatorios/",
+      "width": 390,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/profissionalizantes/",
+      "width": 390,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/uncategorized/",
+      "width": 390,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/category/sem-categoria/",
+      "width": 390,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/cursos/",
+      "width": 390,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/diferenciais/",
+      "width": 390,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/finalizar-compra/",
+      "width": 390,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/institucional/",
+      "width": 390,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/institucional/missao/",
+      "width": 390,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/institucional/nossa-historia/",
+      "width": 390,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/institucional/valores/",
+      "width": 390,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/institucional/visao/",
+      "width": 390,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/masteres-franqueados/",
+      "width": 390,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/minha-conta/",
+      "width": 390,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/ola-mundo/",
+      "width": 390,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/pagina-exemplo/",
+      "width": 390,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/produtos/",
+      "width": 390,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/seja-um-franqueado/",
+      "width": 390,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/seja-um-representante/",
+      "width": 390,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/produto/plano-total-racco/",
+      "width": 390,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/produto/espanhol-2/",
+      "width": 390,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/carrinho/",
+      "width": 768,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/analise-de-perfil-comportamental/",
+      "width": 768,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/eja/",
+      "width": 768,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/idiomas/",
+      "width": 768,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/industria/",
+      "width": 768,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/preparatorios/",
+      "width": 768,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/profissionalizantes/",
+      "width": 768,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/uncategorized/",
+      "width": 768,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/category/sem-categoria/",
+      "width": 768,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/cursos/",
+      "width": 768,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/diferenciais/",
+      "width": 768,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/finalizar-compra/",
+      "width": 768,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/institucional/",
+      "width": 768,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/institucional/missao/",
+      "width": 768,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/institucional/nossa-historia/",
+      "width": 768,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/institucional/valores/",
+      "width": 768,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/institucional/visao/",
+      "width": 768,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/masteres-franqueados/",
+      "width": 768,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/minha-conta/",
+      "width": 768,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/ola-mundo/",
+      "width": 768,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/pagina-exemplo/",
+      "width": 768,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/produtos/",
+      "width": 768,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/seja-um-franqueado/",
+      "width": 768,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/seja-um-representante/",
+      "width": 768,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/produto/plano-total-racco/",
+      "width": 768,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/produto/espanhol-2/",
+      "width": 768,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/",
+      "width": 1024,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/carrinho/",
+      "width": 1024,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/analise-de-perfil-comportamental/",
+      "width": 1024,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/eja/",
+      "width": 1024,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/idiomas/",
+      "width": 1024,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/industria/",
+      "width": 1024,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/preparatorios/",
+      "width": 1024,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/profissionalizantes/",
+      "width": 1024,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/uncategorized/",
+      "width": 1024,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/category/sem-categoria/",
+      "width": 1024,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/cursos/",
+      "width": 1024,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/diferenciais/",
+      "width": 1024,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/finalizar-compra/",
+      "width": 1024,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/institucional/",
+      "width": 1024,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/institucional/missao/",
+      "width": 1024,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/institucional/nossa-historia/",
+      "width": 1024,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/institucional/valores/",
+      "width": 1024,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/institucional/visao/",
+      "width": 1024,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/masteres-franqueados/",
+      "width": 1024,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/minha-conta/",
+      "width": 1024,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/ola-mundo/",
+      "width": 1024,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/pagina-exemplo/",
+      "width": 1024,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/produtos/",
+      "width": 1024,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/seja-um-franqueado/",
+      "width": 1024,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/seja-um-representante/",
+      "width": 1024,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/produto/plano-total-racco/",
+      "width": 1024,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/produto/espanhol-2/",
+      "width": 1024,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/",
+      "width": 1366,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/carrinho/",
+      "width": 1366,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/analise-de-perfil-comportamental/",
+      "width": 1366,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/eja/",
+      "width": 1366,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/idiomas/",
+      "width": 1366,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/industria/",
+      "width": 1366,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/preparatorios/",
+      "width": 1366,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/profissionalizantes/",
+      "width": 1366,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/uncategorized/",
+      "width": 1366,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/category/sem-categoria/",
+      "width": 1366,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/cursos/",
+      "width": 1366,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/diferenciais/",
+      "width": 1366,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/finalizar-compra/",
+      "width": 1366,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/institucional/",
+      "width": 1366,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/institucional/missao/",
+      "width": 1366,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/institucional/nossa-historia/",
+      "width": 1366,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/institucional/valores/",
+      "width": 1366,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/institucional/visao/",
+      "width": 1366,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/masteres-franqueados/",
+      "width": 1366,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/minha-conta/",
+      "width": 1366,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/ola-mundo/",
+      "width": 1366,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/pagina-exemplo/",
+      "width": 1366,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/produtos/",
+      "width": 1366,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/seja-um-franqueado/",
+      "width": 1366,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/seja-um-representante/",
+      "width": 1366,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/produto/plano-total-racco/",
+      "width": 1366,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/produto/espanhol-2/",
+      "width": 1366,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/",
+      "width": 1920,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/carrinho/",
+      "width": 1920,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/analise-de-perfil-comportamental/",
+      "width": 1920,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/eja/",
+      "width": 1920,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/idiomas/",
+      "width": 1920,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/industria/",
+      "width": 1920,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/preparatorios/",
+      "width": 1920,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/profissionalizantes/",
+      "width": 1920,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/categoria-curso/uncategorized/",
+      "width": 1920,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/category/sem-categoria/",
+      "width": 1920,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/cursos/",
+      "width": 1920,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/diferenciais/",
+      "width": 1920,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/finalizar-compra/",
+      "width": 1920,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/institucional/",
+      "width": 1920,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/institucional/missao/",
+      "width": 1920,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/institucional/nossa-historia/",
+      "width": 1920,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/institucional/valores/",
+      "width": 1920,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/institucional/visao/",
+      "width": 1920,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/masteres-franqueados/",
+      "width": 1920,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/minha-conta/",
+      "width": 1920,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/ola-mundo/",
+      "width": 1920,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/pagina-exemplo/",
+      "width": 1920,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/produtos/",
+      "width": 1920,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/seja-um-franqueado/",
+      "width": 1920,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/seja-um-representante/",
+      "width": 1920,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/produto/plano-total-racco/",
+      "width": 1920,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    },
+    {
+      "route": "/produto/espanhol-2/",
+      "width": 1920,
+      "broken": [],
+      "h1": 1,
+      "overflow": 0
+    }
+  ],
+  "failures": [],
+  "scope": "Geometria, H1 e imagens carregadas; não comprova equivalência visual com WordPress."
+}

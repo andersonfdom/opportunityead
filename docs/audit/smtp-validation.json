@@ -1,0 +1,8 @@
+{
+  "tls": true,
+  "captured_messages": 1,
+  "jobs_sent": 1,
+  "external_delivery": false,
+  "protected_database_writes": 0,
+  "passed": true
+}

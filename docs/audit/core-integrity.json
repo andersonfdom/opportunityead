@@ -1,0 +1,382 @@
+{
+  "version": "7.1.4",
+  "checked": 3782,
+  "mismatches": [
+    {
+      "file": "wp-content/plugins/hello.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/plugins/akismet/class.akismet.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/plugins/akismet/class.akismet-widget.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/plugins/akismet/akismet.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/plugins/akismet/class.akismet-admin.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/plugins/akismet/_inc/rtl/akismet-admin-rtl.css",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/plugins/akismet/_inc/rtl/akismet-rtl.css",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/plugins/akismet/_inc/akismet-admin.css",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/plugins/akismet/_inc/akismet.css",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/plugins/akismet/_inc/akismet-frontend.js",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/plugins/akismet/_inc/akismet.js",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/plugins/akismet/class-akismet-compatible-plugins.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/plugins/akismet/class.akismet-rest-api.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/plugins/akismet/views/setup.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/plugins/akismet/views/notice.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/plugins/akismet/views/config.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/plugins/akismet/views/compatible-plugins.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/plugins/akismet/views/get.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/plugins/akismet/views/setup-jetpack.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/plugins/akismet/readme.txt",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/plugins/akismet/abilities/class-akismet-ability-comment-check.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/plugins/akismet/abilities/class-akismet-ability-get-stats.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentythree/patterns/hidden-comments.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentythree/patterns/hidden-no-results.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentythree/patterns/call-to-action.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentythree/patterns/post-meta.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentythree/patterns/footer-default.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentythree/patterns/hidden-heading.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentythree/patterns/hidden-404.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentythree/style.css",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentythree/readme.txt",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfive/style.css",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfive/readme.txt",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/page-home-portfolio-gallery.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/page-newsletter-landing.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/template-home-portfolio.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/page-about-business.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/hidden-comments.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/text-title-left-image-right.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/hidden-sidebar.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/banner-hero.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/footer-colophon-3-col.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/cta-subscribe-centered.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/template-index-portfolio.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/page-portfolio-overview.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/text-alternating-images.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/text-faq.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/hidden-portfolio-hero.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/hidden-post-navigation.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/posts-list.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/hidden-no-results.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/text-centered-statement.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/text-feature-grid-3-col.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/posts-grid-2-col.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/page-rsvp-landing.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/gallery-project-layout.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/cta-services-image-left.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/posts-images-only-offset-4-col.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/posts-1-col.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/text-centered-statement-small.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/posts-images-only-3-col.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/template-search-blogging.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/template-single-portfolio.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/team-4-col.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/template-search-portfolio.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/banner-project-description.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/text-project-details.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/hidden-search.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/page-home-business.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/footer.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/hidden-posts-heading.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/template-archive-portfolio.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/gallery-offset-images-grid-3-col.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/cta-content-image-on-right.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/gallery-offset-images-grid-2-col.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/hidden-post-meta.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/posts-3-col.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/template-index-blogging.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/template-home-blogging.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/testimonial-centered.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/gallery-full-screen-image.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/cta-rsvp.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/page-home-portfolio.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/cta-pricing.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/gallery-offset-images-grid-4-col.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/footer-centered-logo-nav.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/template-archive-blogging.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/page-home-blogging.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/hidden-404.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/patterns/template-home-business.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/style.css",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/readme.txt",
+      "status": "modified"
+    },
+    {
+      "file": "wp-content/themes/twentytwentyfour/functions.php",
+      "status": "modified"
+    },
+    {
+      "file": "wp-config-sample.php",
+      "status": "modified"
+    }
+  ]
+}

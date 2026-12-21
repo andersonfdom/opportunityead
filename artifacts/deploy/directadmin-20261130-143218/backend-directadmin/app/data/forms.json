@@ -1,0 +1,477 @@
+{
+    "contact": {
+        "label": "Contato geral",
+        "fields": {
+            "name": {
+                "label": "Nome",
+                "type": "text",
+                "required": true,
+                "max": 120,
+                "autocomplete": "name"
+            },
+            "email": {
+                "label": "E-mail",
+                "type": "email",
+                "required": true,
+                "max": 190,
+                "autocomplete": "email"
+            },
+            "phone": {
+                "label": "Telefone \/ WhatsApp",
+                "type": "tel",
+                "required": true,
+                "max": 30,
+                "autocomplete": "tel"
+            },
+            "message": {
+                "label": "Mensagem",
+                "type": "textarea",
+                "required": true,
+                "max": 3000
+            }
+        }
+    },
+    "course_interest": {
+        "label": "Interesse em produto",
+        "fields": {
+            "name": {
+                "label": "Nome",
+                "type": "text",
+                "required": true,
+                "max": 120,
+                "autocomplete": "name"
+            },
+            "email": {
+                "label": "E-mail",
+                "type": "email",
+                "required": true,
+                "max": 190,
+                "autocomplete": "email"
+            },
+            "phone": {
+                "label": "Telefone \/ WhatsApp",
+                "type": "tel",
+                "required": true,
+                "max": 30,
+                "autocomplete": "tel"
+            },
+            "course": {
+                "label": "Produto de interesse",
+                "type": "text",
+                "required": true,
+                "max": 180
+            },
+            "message": {
+                "label": "Mensagem",
+                "type": "textarea",
+                "required": true,
+                "max": 3000
+            }
+        }
+    },
+    "representative": {
+        "label": "Representante Opportunity",
+        "fields": {
+            "name": {
+                "label": "Nome",
+                "type": "text",
+                "required": true,
+                "max": 120,
+                "autocomplete": "name"
+            },
+            "phone": {
+                "label": "Telefone \/ WhatsApp",
+                "type": "tel",
+                "required": true,
+                "max": 30,
+                "autocomplete": "tel"
+            },
+            "dream": {
+                "label": "Qual é o seu sonho?",
+                "type": "textarea",
+                "required": true,
+                "max": 2000
+            },
+            "age": {
+                "label": "Idade",
+                "type": "number",
+                "required": true,
+                "max": 3,
+                "min_value": 18,
+                "max_value": 120
+            },
+            "city": {
+                "label": "Cidade",
+                "type": "text",
+                "required": true,
+                "max": 120,
+                "autocomplete": "address-level2"
+            },
+            "state": {
+                "label": "Estado",
+                "type": "select",
+                "required": true,
+                "max": 60,
+                "autocomplete": "address-level1",
+                "options": {
+                    "AC": "Acre",
+                    "AL": "Alagoas",
+                    "AP": "Amapá",
+                    "AM": "Amazonas",
+                    "BA": "Bahia",
+                    "CE": "Ceará",
+                    "DF": "Distrito Federal",
+                    "ES": "Espírito Santo",
+                    "GO": "Goiás",
+                    "MA": "Maranhão",
+                    "MT": "Mato Grosso",
+                    "MS": "Mato Grosso do Sul",
+                    "MG": "Minas Gerais",
+                    "PA": "Pará",
+                    "PB": "Paraíba",
+                    "PR": "Paraná",
+                    "PE": "Pernambuco",
+                    "PI": "Piauí",
+                    "RJ": "Rio de Janeiro",
+                    "RN": "Rio Grande do Norte",
+                    "RS": "Rio Grande do Sul",
+                    "RO": "Rondônia",
+                    "RR": "Roraima",
+                    "SC": "Santa Catarina",
+                    "SP": "São Paulo",
+                    "SE": "Sergipe",
+                    "TO": "Tocantins"
+                }
+            },
+            "marital_status": {
+                "label": "Estado civil",
+                "type": "select",
+                "required": true,
+                "max": 40,
+                "options": {
+                    "single": "Solteiro(a)",
+                    "married": "Casado(a)",
+                    "stable_union": "União estável",
+                    "divorced": "Divorciado(a)",
+                    "widowed": "Viúvo(a)",
+                    "prefer_not_say": "Prefiro não informar"
+                }
+            },
+            "education_experience": {
+                "label": "Experiência na área da educação",
+                "type": "select",
+                "required": true,
+                "max": 3,
+                "options": {
+                    "yes": "Sim",
+                    "no": "Não"
+                }
+            },
+            "email": {
+                "label": "E-mail",
+                "type": "email",
+                "required": false,
+                "max": 190,
+                "autocomplete": "email"
+            }
+        }
+    },
+    "franchisee": {
+        "label": "Franqueado Opportunity",
+        "fields": {
+            "name": {
+                "label": "Nome",
+                "type": "text",
+                "required": true,
+                "max": 120,
+                "autocomplete": "name"
+            },
+            "phone": {
+                "label": "Telefone \/ WhatsApp",
+                "type": "tel",
+                "required": true,
+                "max": 30,
+                "autocomplete": "tel"
+            },
+            "age": {
+                "label": "Idade",
+                "type": "number",
+                "required": true,
+                "max": 3,
+                "min_value": 18,
+                "max_value": 120
+            },
+            "city": {
+                "label": "Cidade",
+                "type": "text",
+                "required": true,
+                "max": 120,
+                "autocomplete": "address-level2"
+            },
+            "state": {
+                "label": "Estado",
+                "type": "select",
+                "required": true,
+                "max": 60,
+                "autocomplete": "address-level1",
+                "options": {
+                    "AC": "Acre",
+                    "AL": "Alagoas",
+                    "AP": "Amapá",
+                    "AM": "Amazonas",
+                    "BA": "Bahia",
+                    "CE": "Ceará",
+                    "DF": "Distrito Federal",
+                    "ES": "Espírito Santo",
+                    "GO": "Goiás",
+                    "MA": "Maranhão",
+                    "MT": "Mato Grosso",
+                    "MS": "Mato Grosso do Sul",
+                    "MG": "Minas Gerais",
+                    "PA": "Pará",
+                    "PB": "Paraíba",
+                    "PR": "Paraná",
+                    "PE": "Pernambuco",
+                    "PI": "Piauí",
+                    "RJ": "Rio de Janeiro",
+                    "RN": "Rio Grande do Norte",
+                    "RS": "Rio Grande do Sul",
+                    "RO": "Rondônia",
+                    "RR": "Roraima",
+                    "SC": "Santa Catarina",
+                    "SP": "São Paulo",
+                    "SE": "Sergipe",
+                    "TO": "Tocantins"
+                }
+            },
+            "is_entrepreneur": {
+                "label": "Já é empreendedor(a)?",
+                "type": "select",
+                "required": true,
+                "max": 3,
+                "options": {
+                    "yes": "Sim",
+                    "no": "Não"
+                }
+            },
+            "marital_status": {
+                "label": "Estado civil",
+                "type": "select",
+                "required": true,
+                "max": 40,
+                "options": {
+                    "single": "Solteiro(a)",
+                    "married": "Casado(a)",
+                    "stable_union": "União estável",
+                    "divorced": "Divorciado(a)",
+                    "widowed": "Viúvo(a)",
+                    "prefer_not_say": "Prefiro não informar"
+                }
+            },
+            "education_experience": {
+                "label": "Experiência na área da educação",
+                "type": "select",
+                "required": true,
+                "max": 3,
+                "options": {
+                    "yes": "Sim",
+                    "no": "Não"
+                }
+            }
+        }
+    },
+    "master_franchisee": {
+        "label": "Máster franqueado Opportunity",
+        "fields": {
+            "name": {
+                "label": "Nome",
+                "type": "text",
+                "required": true,
+                "max": 120,
+                "autocomplete": "name"
+            },
+            "age": {
+                "label": "Idade",
+                "type": "number",
+                "required": true,
+                "max": 3,
+                "min_value": 18,
+                "max_value": 120
+            },
+            "city": {
+                "label": "Cidade",
+                "type": "text",
+                "required": true,
+                "max": 120,
+                "autocomplete": "address-level2"
+            },
+            "email": {
+                "label": "E-mail",
+                "type": "email",
+                "required": true,
+                "max": 190,
+                "autocomplete": "email"
+            },
+            "commercial_phone": {
+                "label": "Telefone comercial",
+                "type": "tel",
+                "required": true,
+                "max": 30,
+                "autocomplete": "tel"
+            }
+        }
+    },
+    "school": {
+        "label": "Escola",
+        "fields": {
+            "name": {
+                "label": "Nome",
+                "type": "text",
+                "required": true,
+                "max": 120,
+                "autocomplete": "name"
+            },
+            "role": {
+                "label": "Cargo \/ função",
+                "type": "text",
+                "required": true,
+                "max": 160,
+                "autocomplete": "organization-title"
+            },
+            "student_count": {
+                "label": "Quantidade de alunos",
+                "type": "number",
+                "required": true,
+                "max": 8,
+                "min_value": 1,
+                "max_value": 10000000
+            },
+            "phone": {
+                "label": "Telefone \/ WhatsApp",
+                "type": "tel",
+                "required": true,
+                "max": 30,
+                "autocomplete": "tel"
+            },
+            "email": {
+                "label": "E-mail",
+                "type": "email",
+                "required": true,
+                "max": 190,
+                "autocomplete": "email"
+            }
+        }
+    },
+    "city_hall": {
+        "label": "Prefeitura",
+        "fields": {
+            "name": {
+                "label": "Nome",
+                "type": "text",
+                "required": true,
+                "max": 120,
+                "autocomplete": "name"
+            },
+            "role": {
+                "label": "Cargo \/ função",
+                "type": "text",
+                "required": true,
+                "max": 160,
+                "autocomplete": "organization-title"
+            },
+            "phone": {
+                "label": "Telefone \/ WhatsApp",
+                "type": "tel",
+                "required": true,
+                "max": 30,
+                "autocomplete": "tel"
+            },
+            "email": {
+                "label": "E-mail",
+                "type": "email",
+                "required": true,
+                "max": 190,
+                "autocomplete": "email"
+            }
+        }
+    },
+    "company": {
+        "label": "Empresa",
+        "fields": {
+            "name": {
+                "label": "Nome",
+                "type": "text",
+                "required": true,
+                "max": 120,
+                "autocomplete": "name"
+            },
+            "role": {
+                "label": "Cargo \/ função",
+                "type": "text",
+                "required": true,
+                "max": 160,
+                "autocomplete": "organization-title"
+            },
+            "business_sector": {
+                "label": "Ramo de atuação",
+                "type": "text",
+                "required": true,
+                "max": 180
+            },
+            "employee_count": {
+                "label": "Quantidade de funcionários",
+                "type": "number",
+                "required": true,
+                "max": 8,
+                "min_value": 1,
+                "max_value": 10000000
+            },
+            "phone": {
+                "label": "Telefone \/ WhatsApp",
+                "type": "tel",
+                "required": true,
+                "max": 30,
+                "autocomplete": "tel"
+            },
+            "email": {
+                "label": "E-mail",
+                "type": "email",
+                "required": true,
+                "max": 190,
+                "autocomplete": "email"
+            }
+        }
+    },
+    "plan_interest": {
+        "label": "Interesse em plano",
+        "fields": {
+            "name": {
+                "label": "Nome",
+                "type": "text",
+                "required": true,
+                "max": 120,
+                "autocomplete": "name"
+            },
+            "email": {
+                "label": "E-mail",
+                "type": "email",
+                "required": true,
+                "max": 190,
+                "autocomplete": "email"
+            },
+            "phone": {
+                "label": "Telefone \/ WhatsApp",
+                "type": "tel",
+                "required": true,
+                "max": 30,
+                "autocomplete": "tel"
+            },
+            "plan": {
+                "label": "Plano de interesse",
+                "type": "text",
+                "required": true,
+                "max": 180
+            }
+        }
+    }
+}

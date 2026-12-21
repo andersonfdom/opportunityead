@@ -1,0 +1,62 @@
+[
+  {
+    "member": "plugins/opportunity-core/includes/class-opportunity-core-leads.php",
+    "sha256": "983fca9495fa81ae659b30b6ba37c2a214ebd25b0262617d4199b39cdc23ecd7"
+  },
+  {
+    "member": "themes/opportunity-ead/front-page.php",
+    "sha256": "522a68528007b331eee52026a77d97eff1ba19aab68770136ea54cc911e07517"
+  },
+  {
+    "member": "themes/opportunity-ead/page-institucional.php",
+    "sha256": "4b374273a05a450e3926d93c156f7d2936991b2de5c5eda3888ac4c03b5e7392"
+  },
+  {
+    "member": "themes/opportunity-ead/assets/css/main.css",
+    "sha256": "b9317f2d5334967320fbc8f560d5e39630f331f43a7069e189b5e6152a3beec0"
+  },
+  {
+    "member": "themes/opportunity-ead/assets/images/logo-opportunity.jpg",
+    "sha256": "4dd924e7c7f2ba58d037180edb273c4a2319694447e905f4124c1e804effcd52"
+  },
+  {
+    "member": "themes/opportunity-ead/page-seja-um-representante.php",
+    "sha256": "28e20643be2f223427dfe2ae0207e0d447bbc9ff6f547fc0eb9494be895314e5"
+  },
+  {
+    "member": "themes/opportunity-ead/page-produtos.php",
+    "sha256": "9bb5c0a4a14165c4d6d113749831340589693fe611f1d9c2afa538e0c75438f3"
+  },
+  {
+    "member": "themes/opportunity-ead/page-institucional-topico.php",
+    "sha256": "1e26e4b1a459db8b913ca035675975a6450a7d3124d8aca9186d30a248f8a802"
+  },
+  {
+    "member": "themes/opportunity-ead/page-seja-um-franqueado.php",
+    "sha256": "bda1b58468a52c68db50a0db5937fc5e511de16bf558b2de0874dcd531e51da6"
+  },
+  {
+    "member": "themes/opportunity-ead/page.php",
+    "sha256": "fdef07a8384afbc03191a629333cfbf04f272a77ace0a8ae86beaa6ba4d86473"
+  },
+  {
+    "member": "themes/opportunity-ead/footer.php",
+    "sha256": "de69d801e82bbcd721cda7ad7e9dbdb126526e2d587d88e6546b01732da51568"
+  },
+  {
+    "member": "themes/opportunity-ead/inc/template-tags.php",
+    "sha256": "690e1c1c4725fceda4434e9de47e2dfab2be9fd319101b49e5dbf6d46e9e52e1"
+  },
+  {
+    "member": "themes/opportunity-ead/page-diferenciais.php",
+    "sha256": "817e01a0904d3a2c3787b9f24847776569e13c2d16e3a8c7d5bb274b0255faa5"
+  },
+  {
+    "member": "themes/opportunity-ead/header.php",
+    "sha256": "4af8ab24e1a6edb7309ada6f3d5f4681e20b97cab7b25a15e0ec61118b2c2d4c"
+  },
+  {
+    "member": "themes/opportunity-ead/page-masteres-franqueados.php",
+    "sha256": "83d2e0a3cd7ccc483aeaf910980106bd4688786bf1a26f69f8f29ab48a36bd2b"
+  }
+]
