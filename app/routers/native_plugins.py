@@ -8,7 +8,7 @@ from pydantic import BaseModel, ConfigDict, Field, EmailStr, field_validator
 from sqlalchemy import select
 from sqlalchemy.exc import IntegrityError
 from app.database import get_db
-from app.models import NativeForm, FormSubmission, BookingEvent, Booking, now
+from app.models import NativeForm, FormSubmission, BookingEvent, Booking, Outbox, now
 from app.services import native_forms, booking
 from app.schemas.native_forms import FormDefinition
 from app.services.security import (
@@ -71,11 +71,14 @@ def submit_form(id: int, payload: FormInput, request: Request, db=Depends(get_db
     if previous:
         if previous.form_id != id:
             raise HTTPException(409, "Solicitação já utilizada.")
-        return result
+        return {**result,"protocol":previous.id,"title":row.title}
     rate_limit(db, f"native-form:{id}:" + fingerprint(request))
     data = native_forms.validate(row.definition, payload.fields)
-    db.add(FormSubmission(form_id=id, request_id=str(payload.request_id), fields=data))
+    submission=FormSubmission(form_id=id, request_id=str(payload.request_id), fields=data)
+    db.add(submission)
     try:
+        db.flush()
+        db.add(Outbox(event_key=f"native-form:{submission.id}",kind="native_form_notification",payload={"submission_id":submission.id}))
         db.commit()
     except IntegrityError:
         db.rollback()
@@ -86,7 +89,8 @@ def submit_form(id: int, payload: FormInput, request: Request, db=Depends(get_db
         )
         if not previous or previous.form_id != id:
             raise HTTPException(409, "Solicitação já utilizada.")
-    return result
+        return {**result,"protocol":previous.id,"title":row.title}
+    return {**result,"protocol":submission.id,"title":row.title}
 
 
 @router.get("/admin/native-forms", dependencies=[Depends(require_admin)])

@@ -13,8 +13,8 @@ from app.integrations import escola
 
 
 def send_mail(to, subject, body):
-    host = os.getenv("SMTP_HOST", "")
-    sender = os.getenv("SMTP_FROM", "")
+    host = os.getenv("SMTP_HOST", "mail.opportunityead.com")
+    sender = os.getenv("SMTP_FROM", "contato@opportunityead.com")
     if not host or not sender or not to:
         raise escola.IntegrationUnavailable("SMTP configuration missing")
     message = EmailMessage()
@@ -28,11 +28,26 @@ def send_mail(to, subject, body):
             context=ssl.create_default_context(cafile=os.getenv("SMTP_CA_FILE") or None)
         )
         smtp.ehlo()
-        username = os.getenv("SMTP_USERNAME", "")
+        username = os.getenv("SMTP_USERNAME", "contato@opportunityead.com")
         if username:
             smtp.login(username, os.getenv("SMTP_PASSWORD", ""))
         smtp.send_message(message)
 
+
+TEAM_EMAIL = "contato@opportunityead.com"
+SENSITIVE = {"password","current_password","new_password","token","cpf","card","card_number","security_code"}
+def _lines(data, labels=None):
+    labels=labels or {}
+    return "\n".join(f"- {labels.get(k,k)}: {v}" for k,v in (data or {}).items() if v not in (None,"") and k.lower() not in SENSITIVE)
+def _both(visitor, subject, visitor_body, team_body):
+    sent=set()
+    for to,body in [(visitor,visitor_body),(TEAM_EMAIL,team_body)]:
+        if to and to.lower() not in sent:
+            send_mail(to,subject,body); sent.add(to.lower())
+def _visitor(name,title,protocol,data,labels=None,next_step="Nossa equipe analisará sua solicitação e entrará em contato para confirmar o próximo passo."):
+    return f"Olá, {name or 'tudo bem'}!\n\nRecebemos sua solicitação de {title} pelo site da Opportunity EAD. Obrigado pela confiança.\n\nProtocolo: {protocol}\n\nDados enviados:\n{_lines(data,labels)}\n\nPróximo passo: {next_step}\n\nGuarde este e-mail como confirmação. Se precisar falar agora, chame no WhatsApp (11) 93876-9218 ou responda para contato@opportunityead.com.\n\nOpportunity EAD — Conhecimento que transforma!"
+def _team(title,protocol,source,created,data,labels=None):
+    return f"Olá, equipe Opportunity!\n\nNova solicitação recebida pelo site.\n\nTipo: {title}\nProtocolo: {protocol}\nOrigem: {source or 'site'}\nData/hora do registro: {created}\n\nDados informados:\n{_lines(data,labels)}\n\nPróximo passo: entrar em contato, confirmar as informações e registrar o retorno. Atendimento rápido e encantador faz a diferença."
 
 def process(db, event):
     if event.kind == "booking_notification":
@@ -66,7 +81,9 @@ def process(db, event):
             + "\nGerenciar agendamento: "
             + link
         )
-        send_mail(row.email, "Agendamento — Opportunity EAD", body)
+        data={"name":row.name,"email":row.email,"phone":row.phone,"event":agenda.title,"start_at":local.strftime("%d/%m/%Y %H:%M"),"timezone":agenda.timezone,"status":row.status,"manage_url":link}
+        labels={"name":"Nome","email":"E-mail","phone":"Telefone / WhatsApp","event":"Atendimento","start_at":"Data e horário","timezone":"Fuso horário","status":"Status","manage_url":"Gerenciar agendamento"}
+        _both(row.email,"Agendamento — Opportunity EAD",_visitor(row.name,agenda.title,row.id,data,labels,"compareça no horário reservado; para remarcar ou cancelar, use o link de gerenciamento."),_team(agenda.title,row.id,"formulário de agendamento do site",row.created_at,data,labels))
     elif event.kind == "catalog_sync":
         from app.services.escola_catalog import sync
 
@@ -89,8 +106,12 @@ def process(db, event):
             + "\n\nPróximo passo: confirmar com a pessoa o melhor dia e horário e registrar o retorno.\n"
             "WhatsApp da equipe: (11) 93876-9218\nE-mail: contato@opportunityead.com"
         )
-        recipient = os.getenv("LEAD_EMAIL", "") or COMPANY_EMAIL or "contato@opportunityead.com"
-        send_mail(recipient, f"Nova solicitação pelo site — {title} — Opportunity EAD", body)
+        from app.services.leads import FORMS
+        form=FORMS.get(lead.form_type,{})
+        title=form.get("label",title)
+        labels={k:v.get("label",k) for k,v in form.get("fields",{}).items()}
+        visitor=lead.data.get("email","")
+        _both(visitor,f"Solicitação recebida — {title} — Opportunity EAD",_visitor(lead.data.get("name"),title,lead.id,lead.data,labels),_team(title,lead.id,lead.source,lead.created_at,lead.data,labels))
         lead.notification_status = "sent"
     elif event.kind == "password_reset":
         user = db.get(User, event.payload["user_id"])
@@ -101,6 +122,7 @@ def process(db, event):
                 "Recuperação de acesso — Opportunity EAD",
                 "Use este link em até 30 minutos para alterar sua senha:\n" + url,
             )
+            send_mail(TEAM_EMAIL,"Recuperação de senha solicitada — Opportunity EAD",f"Uma recuperação de senha foi solicitada pelo site para {user.email}. Por segurança, o link foi enviado somente ao visitante.")
         event.payload = {"user_id": event.payload["user_id"]}
     elif event.kind in {"enrollment", "enrollment_cancel"}:
         order = db.get(Order, event.payload["order_id"])
@@ -163,6 +185,27 @@ def process(db, event):
             "ou pelo e-mail contato@opportunityead.com.\n\n"
             "Seja bem-vindo(a) à Opportunity EAD. Conhecimento que transforma!",
         )
+        safe={k:billing.get(k) for k in ("first_name","last_name","email","phone","city","state")}
+        safe.update({"order_id":order.id,"status":order.status,"total":str(order.total),"items":", ".join(str(i.get("title","")) for i in order.items)})
+        send_mail(TEAM_EMAIL,f"Pagamento confirmado — pedido {order.id} — Opportunity EAD",_team("Compra confirmada / pós-Pix",order.id,"checkout do site",order.created_at,safe))
+    elif event.kind == "native_form_notification":
+        from app.models import FormSubmission, NativeForm
+        from app.services.native_forms import leaves
+        row=db.get(FormSubmission,event.payload["submission_id"]); form=db.get(NativeForm,row.form_id) if row else None
+        if not row or not form: return
+        labels={f["name"]:f.get("label") or f["name"] for f in leaves(form.definition["fields"])}
+        visitor=next((v for k,v in row.fields.items() if "email" in k.lower() or "e-mail" in labels.get(k,"").lower()),"")
+        name=next((v for k,v in row.fields.items() if "name" in k.lower() or "nome" in labels.get(k,"").lower()),"")
+        _both(visitor,f"Solicitação recebida — {form.title} — Opportunity EAD",_visitor(name,form.title,row.id,row.fields,labels),_team(form.title,row.id,"formulário do site",row.created_at,row.fields,labels))
+    elif event.kind == "account_notification":
+        data=event.payload.get("data",{}); title=event.payload.get("title","Atualização de conta")
+        _both(data.get("email",""),f"{title} — Opportunity EAD",_visitor(data.get("name"),title,event.payload.get("protocol",event.id),data,next_step="se você não reconhece esta alteração, fale imediatamente com nossa equipe."),_team(title,event.payload.get("protocol",event.id),"formulário de conta do site",event.created_at,data))
+    elif event.kind == "order_notification":
+        order=db.get(Order,event.payload["order_id"])
+        if not order: return
+        billing=order.billing; safe={k:billing.get(k) for k in ("first_name","last_name","email","phone","address_1","number","city","state","postcode")}
+        safe.update({"order_id":order.id,"status":order.status,"total":str(order.total),"items":", ".join(str(i.get("title","")) for i in order.items)})
+        _both(billing.get("email",""),f"Pedido recebido #{order.id} — Opportunity EAD",_visitor(billing.get("first_name"),"compra",order.id,safe,next_step="conclua o pagamento escolhido; após a confirmação, enviaremos por e-mail as orientações para começar a estudar."),_team("Novo pedido",order.id,"checkout do site",order.created_at,safe))
     else:
         raise escola.IntegrationUnavailable("Unknown event type")
 

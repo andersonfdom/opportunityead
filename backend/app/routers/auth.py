@@ -135,6 +135,7 @@ def reset(payload: Reset, request: Request, db=Depends(get_db)):
         raise HTTPException(400, "Link inválido ou expirado.")
     user.password_hash = hash_password(payload.password)
     token.used = True
+    db.add(Outbox(event_key=f"account:password-reset:{user.id}:{digest(payload.token)}",kind="account_notification",payload={"title":"Senha alterada","protocol":user.id,"data":{"name":user.name,"email":user.email,"action":"Senha alterada pelo link de recuperação"}}))
     for session in db.scalars(select(Session).where(Session.user_id == user.id)):
         session.expires_at = now()
     db.commit()
@@ -180,6 +181,7 @@ def edit_account(
             )
         ):
             session.expires_at = now()
+    db.add(Outbox(event_key=f"account:profile:{user.id}:{now().isoformat()}",kind="account_notification",payload={"title":"Dados da conta atualizados","protocol":user.id,"data":{"name":user.name,"email":user.email,"password_changed":"sim" if payload.new_password else "não"}}))
     try:
         db.commit()
     except IntegrityError:
@@ -205,5 +207,6 @@ class AddressEdit(BaseModel):
 @router.put("/account/address")
 def edit_address(payload: AddressEdit, user=Depends(current_user), db=Depends(get_db)):
     user.billing = payload.model_dump(mode="json")
+    db.add(Outbox(event_key=f"account:address:{user.id}:{now().isoformat()}",kind="account_notification",payload={"title":"Endereço de faturamento atualizado","protocol":user.id,"data":{"name":f"{payload.first_name} {payload.last_name}","email":str(payload.email),"phone":payload.phone,"address_1":payload.address_1,"number":payload.number,"city":payload.city,"state":payload.state,"postcode":payload.postcode}}))
     db.commit()
     return {"billing": user.billing}

@@ -17,7 +17,7 @@
                 "autocomplete": "email"
             },
             "phone": {
-                "label": "Telefone \/ WhatsApp",
+                "label": "Telefone / WhatsApp",
                 "type": "tel",
                 "required": true,
                 "max": 30,
@@ -49,7 +49,7 @@
                 "autocomplete": "email"
             },
             "phone": {
-                "label": "Telefone \/ WhatsApp",
+                "label": "Telefone / WhatsApp",
                 "type": "tel",
                 "required": true,
                 "max": 30,
@@ -80,7 +80,7 @@
                 "autocomplete": "name"
             },
             "phone": {
-                "label": "Telefone \/ WhatsApp",
+                "label": "Telefone / WhatsApp",
                 "type": "tel",
                 "required": true,
                 "max": 30,
@@ -170,7 +170,7 @@
             "email": {
                 "label": "E-mail",
                 "type": "email",
-                "required": false,
+                "required": true,
                 "max": 190,
                 "autocomplete": "email"
             }
@@ -187,7 +187,7 @@
                 "autocomplete": "name"
             },
             "phone": {
-                "label": "Telefone \/ WhatsApp",
+                "label": "Telefone / WhatsApp",
                 "type": "tel",
                 "required": true,
                 "max": 30,
@@ -277,6 +277,13 @@
                     "yes": "Sim",
                     "no": "Não"
                 }
+            },
+            "email": {
+                "label": "E-mail",
+                "type": "email",
+                "required": true,
+                "max": 190,
+                "autocomplete": "email"
             }
         }
     },
@@ -332,7 +339,7 @@
                 "autocomplete": "name"
             },
             "role": {
-                "label": "Cargo \/ função",
+                "label": "Cargo / função",
                 "type": "text",
                 "required": true,
                 "max": 160,
@@ -347,7 +354,7 @@
                 "max_value": 10000000
             },
             "phone": {
-                "label": "Telefone \/ WhatsApp",
+                "label": "Telefone / WhatsApp",
                 "type": "tel",
                 "required": true,
                 "max": 30,
@@ -373,14 +380,14 @@
                 "autocomplete": "name"
             },
             "role": {
-                "label": "Cargo \/ função",
+                "label": "Cargo / função",
                 "type": "text",
                 "required": true,
                 "max": 160,
                 "autocomplete": "organization-title"
             },
             "phone": {
-                "label": "Telefone \/ WhatsApp",
+                "label": "Telefone / WhatsApp",
                 "type": "tel",
                 "required": true,
                 "max": 30,
@@ -406,7 +413,7 @@
                 "autocomplete": "name"
             },
             "role": {
-                "label": "Cargo \/ função",
+                "label": "Cargo / função",
                 "type": "text",
                 "required": true,
                 "max": 160,
@@ -427,7 +434,7 @@
                 "max_value": 10000000
             },
             "phone": {
-                "label": "Telefone \/ WhatsApp",
+                "label": "Telefone / WhatsApp",
                 "type": "tel",
                 "required": true,
                 "max": 30,
@@ -460,7 +467,7 @@
                 "autocomplete": "email"
             },
             "phone": {
-                "label": "Telefone \/ WhatsApp",
+                "label": "Telefone / WhatsApp",
                 "type": "tel",
                 "required": true,
                 "max": 30,

@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import type { FormEvent } from "react";
 import { AccountDetails } from "../components/AccountDetails";
 import { api, money } from "../services/api";
+import { whatsappUrl, WHATSAPP_NOTE } from "../services/whatsapp";
 import type { Order, User } from "../types";
 export function AccountPage() {
   const [session, setSession] = useState<{ user: User; csrf: string } | null>(
@@ -11,7 +12,7 @@ export function AccountPage() {
   const [error, setError] = useState("");
   const [message, setMessage] = useState("");
   const [mode, setMode] = useState("login");
-  const [busy, setBusy] = useState(false);
+  const [busy, setBusy] = useState(false); const [whatsapp,setWhatsapp]=useState("");
   useEffect(() => {
     if (new URLSearchParams(location.search).get("action") === "lostpassword")
       setMode("forgot");
@@ -46,6 +47,8 @@ export function AccountPage() {
           body: JSON.stringify(data),
         });
         setMessage(r.message);
+        const url=whatsappUrl("recuperação de senha",{"E-mail informado":String(data.email||"")});
+        setWhatsapp(url); window.open(url,"_blank","noopener,noreferrer");
       } else {
         const r = await api<{ message: string }>("/auth/reset-password", {
           method: "POST",
@@ -54,7 +57,9 @@ export function AccountPage() {
             token: new URLSearchParams(location.search).get("reset"),
           }),
         });
-        setMessage(r.message);
+        setMessage(r.message + " Enviamos a confirmação para o seu e-mail e o registro para contato@opportunityead.com.");
+        const url=whatsappUrl("alteração de senha",{Ação:"Senha alterada pelo site"});
+        setWhatsapp(url); window.open(url,"_blank","noopener,noreferrer");
         setMode("login");
       }
     } catch (e) {
@@ -79,7 +84,7 @@ export function AccountPage() {
         )}
         {message && (
           <p role="status" className="woocommerce-message">
-            {message}
+            {message}{whatsapp && <><br /><a className="button" href={whatsapp} target="_blank" rel="noopener noreferrer">Confirmar no WhatsApp da equipe</a><br /><small>{WHATSAPP_NOTE}</small></>}
           </p>
         )}
         {session ? (

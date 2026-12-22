@@ -128,6 +128,8 @@ def booking_data(db, row):
         "end_at": row.end_at.isoformat() + "Z",
         "status": row.status,
         "name": row.name,
+        "email": row.email,
+        "phone": row.phone,
         "access_token": token(row),
     }
 

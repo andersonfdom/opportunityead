@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import type { FormEvent } from "react";
 import { api } from "../services/api";
+import { whatsappUrl, WHATSAPP_NOTE } from "../services/whatsapp";
 export interface NativeField {
   type: string;
   name?: string;
@@ -40,7 +41,7 @@ export function NativeForm({
   const [form, setForm] = useState(preview),
     [error, setError] = useState(""),
     [message, setMessage] = useState(""),
-    [busy, setBusy] = useState(false);
+    [busy, setBusy] = useState(false), [whatsapp, setWhatsapp] = useState("");
   const request = useRef("");
   useEffect(() => {
     if (preview) {
@@ -139,7 +140,7 @@ export function NativeForm({
     delete raw.company_website;
     request.current ||= crypto.randomUUID();
     try {
-      const result = await api<{ message: string }>(
+      const result = await api<{ message: string; protocol?: number; title?: string }>(
         "/native-forms/" + id + "/submissions",
         {
           method: "POST",
@@ -151,7 +152,12 @@ export function NativeForm({
           }),
         },
       );
-      setMessage(result.message);
+      setMessage(result.message + " Enviamos a confirmação para o seu e-mail e os dados para contato@opportunityead.com.");
+      const labels: Record<string,string> = {};
+      const collect=(items:NativeField[])=>items.forEach(f=>{if(f.columns)f.columns.forEach(collect);else if(f.name)labels[f.name]=f.label||f.name;});
+      collect(form.definition.fields);
+      const url=whatsappUrl(result.title||form.title, raw as Record<string,unknown>, result.protocol, labels);
+      setWhatsapp(url); window.open(url,"_blank","noopener,noreferrer");
     } catch (e) {
       setError((e as Error).message);
     } finally {
@@ -164,7 +170,7 @@ export function NativeForm({
       {error && <p role="alert">{error}</p>}
       {message && (
         <p role="status" className="ff-message-success">
-          {message}
+          {message}{whatsapp && <><br /><a className="button button--primary" href={whatsapp} target="_blank" rel="noopener noreferrer">Confirmar no WhatsApp da equipe</a><br /><small>{WHATSAPP_NOTE}</small></>}
         </p>
       )}
       {form && !(message && form.definition.hide_form) && (

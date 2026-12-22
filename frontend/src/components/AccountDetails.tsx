@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import type { FormEvent } from "react";
 import type { User } from "../types";
 import { api } from "../services/api";
+import { whatsappUrl, WHATSAPP_NOTE } from "../services/whatsapp";
 
 export function AccountDetails({
   user,
@@ -16,7 +17,7 @@ export function AccountDetails({
   const [section, setSection] = useState("");
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
-  const [busy, setBusy] = useState(false);
+  const [busy, setBusy] = useState(false); const [whatsapp,setWhatsapp]=useState("");
   useEffect(() => {
     api<{ billing: Record<string, string> }>("/account")
       .then((v) => setBilling(v.billing))
@@ -39,7 +40,10 @@ export function AccountDetails({
       );
       if (section === "profile") onChange(value);
       else setBilling(value.billing);
-      setMessage("Alterações salvas.");
+      setMessage("Alterações salvas. Enviamos a confirmação para o seu e-mail e os dados para contato@opportunityead.com.");
+      const safe=Object.fromEntries(Object.entries(payload).filter(([k])=>!k.includes("password")));
+      const url=whatsappUrl(section==="profile"?"atualização de dados da conta":"atualização de endereço de faturamento",safe,user.id);
+      setWhatsapp(url); window.open(url,"_blank","noopener,noreferrer");
     } catch (e) {
       setError((e as Error).message);
     } finally {
@@ -63,7 +67,7 @@ export function AccountDetails({
         </button>
       </nav>
       {error && <p role="alert">{error}</p>}
-      {message && <p role="status">{message}</p>}
+      {message && <p role="status">{message}{whatsapp && <><br /><a className="button" href={whatsapp} target="_blank" rel="noopener noreferrer">Confirmar no WhatsApp da equipe</a><br /><small>{WHATSAPP_NOTE}</small></>}</p>}
       {section && (
         <form
           className="oe-admin-editor lead-form"

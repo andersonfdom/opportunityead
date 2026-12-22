@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { api, money } from "../services/api";
 import { commercialContact } from "../services/contact";
+import { whatsappUrl, WHATSAPP_NOTE } from "../services/whatsapp";
 import type { Cart, Order, Site } from "../types";
 
 interface PaymentConfig {
@@ -339,7 +340,7 @@ export function CheckoutPage({ site }: { site: Site }) {
   const [method, setMethod] = useState<"pix" | "card">("pix");
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
-  const [cardReady, setCardReady] = useState(false);
+  const [cardReady, setCardReady] = useState(false); const [whatsapp,setWhatsapp]=useState("");
   const checkoutForm = useRef<HTMLFormElement>(null);
   const submitting = useRef(false);
   const requestId = useRef("");
@@ -521,6 +522,9 @@ export function CheckoutPage({ site }: { site: Site }) {
           });
       }
       setOrder(result);
+      const safe={Nome:`${billing.first_name} ${billing.last_name}`,"E-mail":billing.email,"Telefone / WhatsApp":billing.phone,Endereço:`${billing.address_1}, ${billing.number}`,Cidade:billing.city,Estado:billing.state,CEP:billing.postcode,Pedido:result.id,Status:result.status,Total:money(result.total),Itens:result.items.map(i=>i.title).join(", ")};
+      const url=whatsappUrl("compra / pedido",safe,result.id);
+      setWhatsapp(url); window.open(url,"_blank","noopener,noreferrer");
     } catch (e) {
       if (created) {
         setOrder(created);
@@ -570,6 +574,7 @@ export function CheckoutPage({ site }: { site: Site }) {
             {error}
           </p>
         )}
+        {whatsapp && order && <p role="status">Enviamos a confirmação do pedido para o seu e-mail e os dados para contato@opportunityead.com. <a className="button" href={whatsapp} target="_blank" rel="noopener noreferrer">Confirmar no WhatsApp da equipe</a><br /><small>{WHATSAPP_NOTE}</small></p>}
         {!cart || !config ? (
           <p role="status">Carregando…</p>
         ) : !order && !cart.items.length ? (

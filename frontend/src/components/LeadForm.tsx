@@ -3,8 +3,7 @@ import type { FormEvent } from "react";
 import { api, ApiError } from "../services/api";
 import type { FormContract, FormProps, Site } from "../types";
 
-const WHATSAPP_NUMBER = "5511938769218";
-const WHATSAPP_TYPES = new Set(["scheduling_request", "video_call"]);
+import { whatsappUrl as buildWhatsappUrl, WHATSAPP_NOTE } from "../services/whatsapp";
 
 export function LeadForm({ config, site }: { config: FormProps; site: Site }) {
   const id = useId();
@@ -47,26 +46,10 @@ export function LeadForm({ config, site }: { config: FormProps; site: Site }) {
         }),
       });
       setSuccess(result.message);
-      if (WHATSAPP_TYPES.has(config.type)) {
-        const title = config.type === "video_call" ? "Chamada de vídeo" : "Agendamento de atendimento";
-        const lines = Object.entries(contract.fields)
-          .filter(([key]) => fields[key])
-          .map(([key, rule]) => `${rule.label}: ${fields[key]}`);
-        const message = [
-          `Olá, equipe Opportunity! Acabei de preencher o formulário de ${title.toLowerCase()} no site e gostaria de confirmar meu atendimento.`,
-          "",
-          ...lines,
-          "",
-          `Origem: formulário do site (${location.pathname})`,
-          `Data/hora do envio: ${new Date().toLocaleString("pt-BR")}`,
-          result.protocol ? `Protocolo: ${result.protocol}` : "",
-          "",
-          "Próximo passo: por favor, confirmem o melhor dia e horário para falarmos. Obrigado(a)!",
-        ].filter(Boolean).join("\n");
-        const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
-        setWhatsappUrl(url);
-        window.open(url, "_blank", "noopener,noreferrer");
-      }
+      const labels = Object.fromEntries(Object.entries(contract.fields).map(([k,v])=>[k,v.label]));
+      const url = buildWhatsappUrl(config.title || config.type.replaceAll("_"," "), fields, result.protocol, labels);
+      setWhatsappUrl(url);
+      window.open(url, "_blank", "noopener,noreferrer");
       form.reset(); requestId.current = "";
     } catch (e) {
       if (e instanceof ApiError) {
@@ -110,7 +93,7 @@ export function LeadForm({ config, site }: { config: FormProps; site: Site }) {
       <div ref={notice} tabIndex={-1} role={error ? "alert" : "status"}>
         {error && <p className="lead-notice lead-notice--error">{error}</p>}
         {success && <p className="lead-notice lead-notice--success">{success}</p>}
-        {whatsappUrl && <p><a className="button button--primary" href={whatsappUrl} target="_blank" rel="noopener noreferrer">Confirmar no WhatsApp da equipe</a></p>}
+        {whatsappUrl && <p><a className="button button--primary" href={whatsappUrl} target="_blank" rel="noopener noreferrer">Confirmar no WhatsApp da equipe</a><br /><small>{WHATSAPP_NOTE}</small></p>}
         {success && ["representative", "franchisee", "master_franchisee"].includes(config.type) && (
           <p><a className="button button--primary" href="/agendar-atendimento/">Agendar atendimento</a></p>
         )}
