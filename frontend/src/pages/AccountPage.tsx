@@ -68,7 +68,7 @@ export function AccountPage() {
       <header className="page-hero">
         <div className="container container--narrow">
           <p className="eyebrow">Opportunity EAD</p>
-          <h1>Minha conta</h1>
+          <h1>Minha conta</h1><p>Entre com o e-mail usado na compra para acompanhar pedidos. O acesso às aulas é enviado para esse e-mail após a confirmação do pagamento.</p>
         </div>
       </header>
       <div className="container container--narrow entry-content woocommerce">
@@ -171,7 +171,7 @@ export function AccountPage() {
                 />
               </div>
             )}
-            <button className="button" type="submit" disabled={busy}>
+            {mode === "forgot" && <p>Informe o e-mail cadastrado. Enviaremos as instruções de recuperação para esse endereço; confira também spam e lixo eletrônico.</p>}<button className="button" type="submit" disabled={busy}>
               {busy ? "Aguarde…" : mode === "login" ? "Entrar" : "Continuar"}
             </button>
             <p>
@@ -180,7 +180,7 @@ export function AccountPage() {
                 className="oe-text-button"
                 onClick={() => setMode(mode === "forgot" ? "login" : "forgot")}
               >
-                {mode === "forgot" ? "Voltar ao login" : "Perdeu sua senha?"}
+                {mode === "forgot" ? "Voltar ao login" : "Esqueci minha senha"}
               </button>
             </p>
           </form>

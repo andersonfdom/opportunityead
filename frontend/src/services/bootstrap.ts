@@ -95,7 +95,7 @@ export async function loadBootstrap(
         "/courses/" + encodeURIComponent(path.split("/")[2]),
       );
     else if (path === "/administracao/") return data;
-    else if (["/contato/","/privacidade/","/politica-de-privacidade/","/termos/","/termos-de-uso/","/cancelamento-e-reembolso/","/certificado/"].includes(path)) return data;
+    else if (["/contato/","/privacidade/","/politica-de-privacidade/","/termos/","/termos-de-uso/","/cancelamento-e-reembolso/","/certificado/","/agendar-atendimento/","/chamada-de-video/"].includes(path)) return data;
     else if (!taxonomy)
       data.page = await get<Page>(
         "/pages/resolve?path=" + encodeURIComponent(path),

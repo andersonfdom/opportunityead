@@ -115,7 +115,7 @@ def forgot(payload: Forgot, request: Request, db=Depends(get_db)):
         )
         db.commit()
     return {
-        "message": "Se houver uma conta habilitada, enviaremos as instruções de recuperação."
+        "message": "Pedido recebido. Confira a caixa de entrada do e-mail informado: as instruções de recuperação foram encaminhadas para a conta cadastrada com esse endereço. Verifique também spam e lixo eletrônico."
     }
 
 

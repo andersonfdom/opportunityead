@@ -186,3 +186,8 @@
     font-size: 14px;
   }
 }
+
+html { scroll-behavior: smooth; }
+.oe-client-correction { scroll-margin-top: 120px; }
+.oe-client-correction li { margin-bottom: .5rem; }
+.category-card__body span { display: block; margin-top: .35rem; }
