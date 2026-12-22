@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import type { FormEvent } from "react";
 import { api, apiBase } from "../services/api";
+import { whatsappUrl, WHATSAPP_NOTE } from "../services/whatsapp";
 export interface AgendaEvent {
   id: number;
   title: string;
@@ -16,6 +17,8 @@ interface Reservation {
   id: number;
   status: string;
   name: string;
+  email?: string;
+  phone?: string;
   event: AgendaEvent;
   start_at: string;
   end_at: string;
@@ -34,7 +37,7 @@ export function BookingPage({
     [selected, setSelected] = useState(""),
     [reservation, setReservation] = useState<Reservation>(),
     [error, setError] = useState(""),
-    [busy, setBusy] = useState(false),
+    [busy, setBusy] = useState(false), [whatsapp, setWhatsapp] = useState(""),
     [reschedule, setReschedule] = useState(false);
   const request = useRef("");
   useEffect(() => {
@@ -82,6 +85,7 @@ export function BookingPage({
     setBusy(true);
     setError("");
     request.current ||= crypto.randomUUID();
+    const formData = Object.fromEntries(new FormData(e.currentTarget));
     try {
       let result: Reservation;
       if (reservation) {
@@ -106,6 +110,8 @@ export function BookingPage({
         });
       }
       setReservation(result);
+      const url=whatsappUrl(event.title,{Nome:result.name,"E-mail":result.email||formData.email,"Telefone / WhatsApp":result.phone||formData.phone,Atendimento:event.title,"Data e horário":label(result.start_at),Status:result.status},result.id);
+      setWhatsapp(url); window.open(url,"_blank","noopener,noreferrer");
       setReschedule(false);
     } catch (e) {
       setError((e as Error).message);
@@ -118,13 +124,14 @@ export function BookingPage({
     setBusy(true);
     setError("");
     try {
-      setReservation(
-        await api("/booking/bookings/" + reservation.id, {
+      const result = await api<Reservation>("/booking/bookings/" + reservation.id, {
           method: "PATCH",
           headers: { "X-Booking-Token": reservation.access_token },
           body: JSON.stringify({ action: "cancel" }),
-        }),
-      );
+        });
+      setReservation(result);
+      const url=whatsappUrl("cancelamento de agendamento",{Nome:result.name,"E-mail":result.email,"Telefone / WhatsApp":result.phone,"Data e horário":label(result.start_at),Status:result.status},result.id);
+      setWhatsapp(url); window.open(url,"_blank","noopener,noreferrer");
     } catch (e) {
       setError((e as Error).message);
     } finally {
@@ -194,6 +201,8 @@ export function BookingPage({
                 : "Agendamento confirmado"}
             </h2>
             <p>{label(reservation.start_at)}</p>
+            <p>Enviamos a confirmação para o seu e-mail e os dados para contato@opportunityead.com.</p>
+            {whatsapp && <p><a className="fcal_btn fcal_btn_primary" href={whatsapp} target="_blank" rel="noopener noreferrer">Confirmar no WhatsApp da equipe</a><br /><small>{WHATSAPP_NOTE}</small></p>}
             {reservation.status === "scheduled" && (
               <div className="fcal_form_actions">
                 <button className="fcal_btn" onClick={calendar}>

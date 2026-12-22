@@ -100,7 +100,7 @@ def submit(db, kind, payload, request):
     verify_challenge(payload.csrf, kind)
     result = {
         "status": "success",
-        "message": "Solicitação recebida e registrada! Enviamos os dados para contato@opportunityead.com. Nossa equipe entrará em contato para confirmar o próximo passo.",
+        "message": "Solicitação recebida e registrada! Enviamos a confirmação para o seu e-mail e os dados para contato@opportunityead.com. Confirme também no WhatsApp da equipe para agilizar. Nossa equipe entrará em contato para confirmar o próximo passo.",
     }
     if payload.company_website:
         return result

@@ -139,6 +139,7 @@ def checkout(payload: Checkout, request: Request, db=Depends(get_db)):
         db.flush()
         order.access_hash = digest(service.order_token(order))
         coupons.reserve(db, order, discounts)
+        db.add(Outbox(event_key=f"order:{order.id}",kind="order_notification",payload={"order_id":order.id}))
         if total == 0:
             service.consume_cart(db, order)
             db.add(
