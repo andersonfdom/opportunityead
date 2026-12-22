@@ -48,7 +48,7 @@ INTEGRATIONS_ENABLED = os.getenv("INTEGRATIONS_ENABLED", "false").lower() == "tr
 COMPANY_LEGAL_NAME = os.getenv("COMPANY_LEGAL_NAME", "").strip()
 COMPANY_CNPJ = os.getenv("COMPANY_CNPJ", "").strip()
 COMPANY_ADDRESS = os.getenv("COMPANY_ADDRESS", "").strip()
-COMPANY_EMAIL = os.getenv("COMPANY_EMAIL", "").strip()
+COMPANY_EMAIL = os.getenv("COMPANY_EMAIL", "contato@opportunityead.com").strip() or "contato@opportunityead.com"
 CERTIFICATE_ISSUER = os.getenv("CERTIFICATE_ISSUER", "").strip()
 
 

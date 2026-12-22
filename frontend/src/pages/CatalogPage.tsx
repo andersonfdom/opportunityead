@@ -1,191 +1,57 @@
 import type { Bootstrap } from "../types";
 import { Icon } from "../components/Icon";
 import { CourseCard } from "../components/CourseCard";
-const approved = [
-  ["profissionalizantes", "Profissionalizantes", "briefcase"],
-  ["idiomas", "Idiomas", "language"],
-  ["preparatorios", "Preparatórios", "book"],
-  [
-    "analise-de-perfil-comportamental",
-    "Análise de Perfil Comportamental",
-    "users",
-  ],
-  ["eja", "EJA", "cap"],
-  ["industria", "Indústria", "building"],
-];
+const modalities = [
+  ["profissionalizantes", "Profissionalizantes", "briefcase", "Formações práticas para desenvolver habilidades profissionais e ampliar oportunidades no mercado de trabalho."],
+  ["idiomas", "Idiomas", "language", "Cursos para desenvolver comunicação em outro idioma, com estudo flexível e acompanhamento da equipe."],
+  ["industria", "Indústria", "building", "Formações voltadas às rotinas, à segurança e às competências exigidas no ambiente industrial."],
+  ["preparatorios", "Preparatórios", "book", "Preparação objetiva para provas e processos seletivos, com organização de estudos e foco no resultado."],
+  ["eja", "EJA", "cap", "Educação de Jovens e Adultos para retomar os estudos com flexibilidade e acompanhamento."],
+  ["analise-de-perfil-comportamental", "Análise de Perfil Comportamental", "users", "Avaliação para compreender comportamentos, potencialidades e caminhos de desenvolvimento pessoal e profissional."],
+] as const;
 export function CatalogPage({ data }: { data: Bootstrap }) {
   const query = new URLSearchParams(data.search);
-  const category =
-    data.path.startsWith("/categoria-curso/") ||
-    data.path.startsWith("/product-tag/")
-      ? data.path.split("/")[2]
-      : query.get("course_category") || "";
+  const category = data.path.startsWith("/categoria-curso/") || data.path.startsWith("/product-tag/") ? data.path.split("/")[2] : query.get("course_category") || "";
   const list = data.catalog!;
   const pages = Math.ceil(list.total / list.limit);
-  const categoryRecord = data.categories?.find((v) => v.slug === category);
-  const categoryTitle =
-    categoryRecord?.slug === "uncategorized"
-      ? "Produtos"
-      : categoryRecord?.name || "Produtos";
-  const categories = approved.flatMap(([slug, name, icon]) => {
-    const count = data.categories?.find((v) => v.slug === slug)?.count || 0;
-    return count ? [{ slug, name, icon, count }] : [];
-  });
-  function pageUrl(page: number) {
-    const params = new URLSearchParams(data.search);
-    params.set("paged", String(page));
-    return data.path + "?" + params.toString();
-  }
+  const selected = modalities.find(([slug]) => slug === category);
+  const categoryTitle = selected?.[1] || data.categories?.find((v) => v.slug === category)?.name || "Produtos";
+  function pageUrl(page: number) { const p = new URLSearchParams(data.search); p.set("paged", String(page)); return data.path + "?" + p.toString(); }
   return (
     <main id="conteudo" className="site-main opportunity-commerce woocommerce">
       <div className="container">
-        <nav
-          className="woocommerce-breadcrumb"
-          aria-label="Navegação estrutural"
-        >
-          <a href="/">Início</a>
-          <span aria-hidden="true">/</span>
-          <span>{categoryTitle}</span>
-        </nav>
+        <nav className="woocommerce-breadcrumb" aria-label="Navegação estrutural"><a href="/">Início</a><span aria-hidden="true">/</span><span>{categoryTitle}</span></nav>
         <header className="woocommerce-products-header">
-          <h1 className="woocommerce-products-header__title page-title">
-            {categoryTitle}
-          </h1>
+          <h1 className="woocommerce-products-header__title page-title">{category ? categoryTitle : "Escolha como você vai estudar"}</h1>
+          <p>Conheça todas as modalidades e produtos. A Opportunity EAD trabalha com pacotes de aprendizado; nossa equipe apresenta a melhor composição para o seu objetivo.</p>
         </header>
-        {!category && categories.length > 0 && (
-          <section
-            className="course-category-browser"
-            aria-labelledby="course-category-browser-title"
-          >
-            <div className="section-heading">
-              <p className="eyebrow">Catálogo</p>
-              <h2 id="course-category-browser-title">Categorias de produtos</h2>
-            </div>
-            <div className="category-grid category-grid--catalog">
-              {categories.map(({ slug, name, icon, count }) => (
-                <a
-                  className="category-card"
-                  href={"/categoria-curso/" + slug + "/"}
-                  key={slug}
-                >
-                  <span className="category-card__icon">
-                    <Icon name={icon} />
-                  </span>
-                  <span className="category-card__body">
-                    <strong>{name}</strong>
-                    <span>
-                      {count} {count === 1 ? "produto" : "produtos"}
-                    </span>
-                  </span>
-                  <Icon name="arrow" />
-                </a>
-              ))}
-            </div>
-          </section>
-        )}
-        <form
-          className="course-catalog-filters"
-          action="/cursos/"
-          method="get"
-          role="search"
-          aria-label="Pesquisar e filtrar produtos"
-        >
-          <div className="course-catalog-filters__field">
-            <label htmlFor="course-search">Buscar produto pelo nome</label>
-            <input
-              id="course-search"
-              name="course_search"
-              type="search"
-              defaultValue={query.get("course_search") || ""}
-              placeholder="Digite o nome do produto"
-            />
+        <section className="course-category-browser" aria-labelledby="modalidades-title">
+          <div className="section-heading"><p className="eyebrow">Modalidades de aprendizado</p><h2 id="modalidades-title">Todas as opções para você</h2></div>
+          <div className="category-grid category-grid--catalog">
+            {modalities.map(([slug, name, icon, description]) => {
+              const count = data.categories?.find((v) => v.slug === slug)?.count || 0;
+              return (
+                <article className="category-card" key={slug}>
+                  <span className="category-card__icon"><Icon name={icon} /></span>
+                  <span className="category-card__body"><strong>{name}</strong><span>{description}</span><span>{count ? `${count} ${count === 1 ? "produto publicado" : "produtos publicados"}` : "Consulte os pacotes com a equipe"}</span></span>
+                  <a className="text-link" href={"/categoria-curso/" + slug + "/"}>Ver {name}<Icon name="arrow" /></a>
+                </article>
+              );
+            })}
           </div>
-          {categories.length > 0 && (
-            <div className="course-catalog-filters__field">
-              <label htmlFor="course-category">Categoria</label>
-              <select
-                id="course-category"
-                name="course_category"
-                defaultValue={category}
-              >
-                <option value="">Todas as categorias</option>
-                {categories.map(({ slug, name }) => (
-                  <option value={slug} key={slug}>
-                    {name}
-                  </option>
-                ))}
-              </select>
-            </div>
-          )}
-          <button className="button button--primary" type="submit">
-            Pesquisar
-          </button>
-          {(category || query.get("course_search")) && (
-            <a className="button button--ghost" href="/cursos/">
-              Limpar filtros
-            </a>
-          )}
+          {selected && <div className="woocommerce-info" role="status"><strong>{selected[1]}:</strong> {selected[3]}</div>}
+        </section>
+        <form className="course-catalog-filters" action="/cursos/" method="get" role="search" aria-label="Pesquisar produtos">
+          <div className="course-catalog-filters__field"><label htmlFor="course-search">Buscar produto pelo nome</label><input id="course-search" name="course_search" type="search" defaultValue={query.get("course_search") || ""} placeholder="Digite o nome do produto" /></div>
+          <div className="course-catalog-filters__field"><label htmlFor="course-category">Modalidade</label><select id="course-category" name="course_category" defaultValue={category}><option value="">Todas as modalidades</option>{modalities.map(([slug, name]) => <option value={slug} key={slug}>{name}</option>)}</select></div>
+          <button className="button button--primary" type="submit">Pesquisar</button>
+          {(category || query.get("course_search")) && <a className="button button--ghost" href="/cursos/">Limpar filtros</a>}
         </form>
-        {list.items.length ? (
-          <>
-            <div className="oe-catalog-toolbar">
-              <p className="woocommerce-result-count">
-                Mostrando {(list.page - 1) * list.limit + 1}–
-                {Math.min(list.page * list.limit, list.total)} de {list.total}{" "}
-                resultados
-              </p>
-              <form className="woocommerce-ordering">
-                <label className="screen-reader-text" htmlFor="orderby">
-                  Ordenação dos produtos
-                </label>
-                <select
-                  id="orderby"
-                  value={query.get("orderby") || "title"}
-                  onChange={(e) => {
-                    const params = new URLSearchParams(data.search);
-                    params.set("orderby", e.target.value);
-                    params.delete("paged");
-                    location.href = data.path + "?" + params.toString();
-                  }}
-                >
-                  <option value="title">Ordenação por nome</option>
-                  <option value="recent">Mais recentes</option>
-                  <option value="price">Preço: menor para maior</option>
-                  <option value="price-desc">Preço: maior para menor</option>
-                </select>
-              </form>
-            </div>
-            <ul className="products columns-3 oe-course-grid">
-              {list.items.map((course) => (
-                <CourseCard key={course.id} course={course} />
-              ))}
-            </ul>
-            {pages > 1 && (
-              <nav
-                className="woocommerce-pagination"
-                aria-label="Paginação dos produtos"
-              >
-                <ul>
-                  {Array.from({ length: pages }, (_, i) => (
-                    <li key={i}>
-                      {list.page === i + 1 ? (
-                        <span className="current" aria-current="page">
-                          {i + 1}
-                        </span>
-                      ) : (
-                        <a href={pageUrl(i + 1)}>{i + 1}</a>
-                      )}
-                    </li>
-                  ))}
-                </ul>
-              </nav>
-            )}
-          </>
-        ) : (
-          <p className="woocommerce-info">
-            Nenhum produto foi encontrado para a sua seleção.
-          </p>
-        )}
+        {list.items.length ? <>
+          <p className="woocommerce-result-count">Mostrando {(list.page - 1) * list.limit + 1}–{Math.min(list.page * list.limit, list.total)} de {list.total} produtos</p>
+          <ul className="products columns-3 oe-course-grid">{list.items.map((course) => <CourseCard key={course.id} course={course} />)}</ul>
+          {pages > 1 && <nav className="woocommerce-pagination" aria-label="Paginação dos produtos"><ul>{Array.from({ length: pages }, (_, i) => <li key={i}>{list.page === i + 1 ? <span className="current" aria-current="page">{i + 1}</span> : <a href={pageUrl(i + 1)}>{i + 1}</a>}</li>)}</ul></nav>}
+        </> : <p className="woocommerce-info">Nenhum produto publicado nesta modalidade no momento. <a href="/agendar-atendimento/">Agende um atendimento</a> para conhecer os pacotes disponíveis.</p>}
       </div>
     </main>
   );

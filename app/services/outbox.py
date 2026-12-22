@@ -6,7 +6,7 @@ from email.message import EmailMessage
 from urllib.parse import quote
 from datetime import timedelta
 from sqlalchemy import select
-from app.config import INTEGRATIONS_ENABLED, PUBLIC_URL
+from app.config import COMPANY_EMAIL, INTEGRATIONS_ENABLED, PUBLIC_URL
 from app.database import SessionLocal
 from app.models import Outbox, Lead, User, Order, now
 from app.integrations import escola
@@ -75,13 +75,22 @@ def process(db, event):
         lead = db.get(Lead, event.payload["lead_id"])
         if not lead:
             return
+        labels = {
+            "scheduling_request": "Agendamento de atendimento",
+            "video_call": "Chamada de vídeo",
+        }
+        title = labels.get(lead.form_type, lead.form_type)
         body = (
-            "Solicitação Opportunity EAD\nTipo: "
-            + lead.form_type
-            + "\n\n"
-            + "\n".join(f"{k}: {v}" for k, v in lead.data.items())
+            "Olá, equipe Opportunity!\n\n"
+            "Uma nova solicitação chegou pelo site e merece um atendimento encantador.\n\n"
+            f"Tipo: {title}\nProtocolo: {lead.id}\nOrigem: {lead.source or 'site'}\n"
+            f"Data/hora do registro: {lead.created_at}\n\nDados informados:\n"
+            + "\n".join(f"- {k}: {v}" for k, v in lead.data.items() if v)
+            + "\n\nPróximo passo: confirmar com a pessoa o melhor dia e horário e registrar o retorno.\n"
+            "WhatsApp da equipe: (11) 93876-9218\nE-mail: contato@opportunityead.com"
         )
-        send_mail(os.getenv("LEAD_EMAIL", ""), "Nova solicitação Opportunity EAD", body)
+        recipient = os.getenv("LEAD_EMAIL", "") or COMPANY_EMAIL or "contato@opportunityead.com"
+        send_mail(recipient, f"Nova solicitação pelo site — {title} — Opportunity EAD", body)
         lead.notification_status = "sent"
     elif event.kind == "password_reset":
         user = db.get(User, event.payload["user_id"])
@@ -141,6 +150,19 @@ def process(db, event):
         from app.services.escola_enrollment import process as enroll
 
         enroll(db, event)
+        send_mail(
+            billing["email"],
+            "Pagamento confirmado — como começar a estudar | Opportunity EAD",
+            "Olá! Seu pagamento foi confirmado.\n\n"
+            "Como começar a estudar:\n"
+            "1. Confira este e-mail, inclusive spam e lixo eletrônico, para localizar a mensagem de acesso à plataforma de treinamento.\n"
+            "2. Abra o link de acesso e crie ou confirme sua senha.\n"
+            "3. Entre com o mesmo e-mail usado na compra e acesse seus cursos.\n"
+            "4. Guarde este e-mail como comprovante das orientações iniciais.\n\n"
+            "Não recebeu o acesso ou precisa de ajuda? Fale com nossa equipe pelo WhatsApp (11) 93876-9218 "
+            "ou pelo e-mail contato@opportunityead.com.\n\n"
+            "Seja bem-vindo(a) à Opportunity EAD. Conhecimento que transforma!",
+        )
     else:
         raise escola.IntegrationUnavailable("Unknown event type")
 

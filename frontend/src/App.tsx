@@ -10,10 +10,14 @@ import { Icon } from "./components/Icon";
 import { ContentCard } from "./components/ContentCard";
 import { BookingPage } from "./pages/BookingPage";
 import { TrustPage, TrustFooter, TRUST_PATHS } from "./pages/TrustPage";
+import { ClientCorrections } from "./components/ClientCorrections";
+import { SchedulingPage } from "./pages/SchedulingPage";
 
 export function App({ data }: { data: Bootstrap }) {
   let body;
-  if (TRUST_PATHS.includes(data.path)) body = <TrustPage path={data.path} />;
+  if (data.path === "/agendar-atendimento/") body = <SchedulingPage site={data.site} kind="scheduling_request" />;
+  else if (data.path === "/chamada-de-video/") body = <SchedulingPage site={data.site} kind="video_call" />;
+  else if (TRUST_PATHS.includes(data.path)) body = <TrustPage path={data.path} />;
   else if (data.notFound)
     body = (
       <main id="conteudo" className="site-main not-found">
@@ -149,7 +153,7 @@ export function App({ data }: { data: Bootstrap }) {
           Boolean(data.page || data.course) && !data.notFound && !data.catalog,
       }}
     >
-      <Header site={data.site} />
+      <Header site={data.site} /><ClientCorrections path={data.path} />
       {body}
       <SourceLayout html={data.site.footer_layout} site={data.site} />
       <TrustFooter />

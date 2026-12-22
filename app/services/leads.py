@@ -21,6 +21,34 @@ FORMS = json.loads(
     )
 )
 
+def _field(label, type="text", required=True, max=255, autocomplete="off"):
+    return {"label": label, "type": type, "required": required, "max": max, "autocomplete": autocomplete}
+
+FORMS.setdefault("scheduling_request", {
+    "label": "Agendamento de atendimento",
+    "fields": {
+        "name": _field("Nome", max=120, autocomplete="name"),
+        "email": _field("E-mail", "email", max=190, autocomplete="email"),
+        "phone": _field("Telefone / WhatsApp", "tel", max=30, autocomplete="tel"),
+        "preferred_date": _field("Data preferida", "date", max=10),
+        "preferred_time": _field("Horário preferido", "time", max=5),
+        "subject": _field("Assunto", max=180),
+        "message": _field("Mensagem", "textarea", required=False, max=3000),
+    },
+})
+FORMS.setdefault("video_call", {
+    "label": "Chamada de vídeo",
+    "fields": {
+        "name": _field("Nome", max=120, autocomplete="name"),
+        "email": _field("E-mail", "email", max=190, autocomplete="email"),
+        "phone": _field("Telefone / WhatsApp", "tel", max=30, autocomplete="tel"),
+        "preferred_date": _field("Data preferida", "date", max=10),
+        "preferred_time": _field("Horário preferido", "time", max=5),
+        "subject": _field("Assunto da chamada", max=180),
+        "message": _field("Mensagem", "textarea", required=False, max=3000),
+    },
+})
+
 
 def validate_fields(kind, fields):
     if kind not in FORMS:
@@ -72,13 +100,14 @@ def submit(db, kind, payload, request):
     verify_challenge(payload.csrf, kind)
     result = {
         "status": "success",
-        "message": "Solicitação recebida! Nossa equipe entrará em contato.",
+        "message": "Solicitação recebida e registrada! Enviamos os dados para contato@opportunityead.com. Nossa equipe entrará em contato para confirmar o próximo passo.",
     }
     if payload.company_website:
         return result
     request_id = str(payload.request_id)
-    if db.scalar(select(Lead.id).where(Lead.request_id == request_id)):
-        return result
+    existing = db.scalar(select(Lead.id).where(Lead.request_id == request_id))
+    if existing:
+        return {**result, "protocol": existing}
     peer = fingerprint(request)
     rate_limit(db, f"lead:{kind}:{peer}")
     data = validate_fields(kind, payload.fields)
@@ -103,6 +132,8 @@ def submit(db, kind, payload, request):
         db.commit()
     except IntegrityError:
         db.rollback()
-        if not db.scalar(select(Lead.id).where(Lead.request_id == request_id)):
+        existing = db.scalar(select(Lead.id).where(Lead.request_id == request_id))
+        if not existing:
             raise
-    return result
+        return {**result, "protocol": existing}
+    return {**result, "protocol": lead.id}
