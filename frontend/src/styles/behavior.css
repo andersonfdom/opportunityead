@@ -191,3 +191,30 @@ html { scroll-behavior: smooth; }
 .oe-client-correction { scroll-margin-top: 120px; }
 .oe-client-correction li { margin-bottom: .5rem; }
 .category-card__body span { display: block; margin-top: .35rem; }
+
+/* Auditoria 29/12: hero sem palavra partida, mídia com fallback limpo */
+.hero h1 {
+  font-size: clamp(2.4rem, 6vw, 4.6rem);
+  line-height: 1.04;
+  overflow-wrap: normal;
+  word-break: keep-all;
+  hyphens: none;
+}
+.oe-media-fallback {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  min-height: 220px;
+  padding: 2rem 1rem;
+  text-align: center;
+  color: var(--white, #fff);
+  background: linear-gradient(135deg, #06362a, #0d5c46);
+  border-radius: 12px;
+}
+.oe-media-fallback strong { font-size: 1.35rem; line-height: 1.2; }
+.oe-media-fallback span { opacity: 0.85; }
+.course-card__media .oe-media-fallback,
+.product .oe-media-fallback { min-height: 180px; width: 100%; }
+body { background: #f7f5ef; }

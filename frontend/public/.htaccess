@@ -27,7 +27,11 @@ RewriteRule ^curso/([^/]+)/?$ /produto/$1/ [R=301,L]
 RewriteRule ^wp-admin(/.*)?$ /administracao/ [R=301,L]
 RewriteCond %{QUERY_STRING} (^|&)action=lostpassword(&|$)
 RewriteRule ^wp-login\.php$ /minha-conta/?action=lostpassword [R=301,L]
-RewriteRule ^wp-login\.php$ /minha-conta/ [R=301,L,QSD]
+RewriteRule ^wp-login\.php$ /login/ [R=301,L,QSD]
+RewriteRule ^diferenciais/?$ /nossos-diferenciais/ [R=301,L]
+RewriteRule ^seja-um-representante/?$ /seja-representante/ [R=301,L]
+RewriteRule ^seja-um-franqueado/?$ /seja-franqueado/ [R=301,L]
+RewriteRule ^masteres-franqueados/?$ /seja-master-franqueado/ [R=301,L]
 
 # Assets, mídia, tema, index.html e demais arquivos reais.
 RewriteCond %{REQUEST_FILENAME} -f [OR]

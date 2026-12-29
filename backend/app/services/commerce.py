@@ -80,6 +80,11 @@ def priced_items(db, items):
             raise HTTPException(
                 409, "Um produto do carrinho não está disponível para compra."
             )
+        if course.price < 1:
+            raise HTTPException(
+                409,
+                "Este produto está com preço em atualização e ainda não pode ser comprado pelo site. Fale com a equipe pelo WhatsApp (11) 93876-9218.",
+            )
         quantity = item["quantity"]
         if (
             quantity < 1

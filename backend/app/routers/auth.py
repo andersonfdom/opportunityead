@@ -62,6 +62,73 @@ def login(payload: Login, request: Request, response: Response, db=Depends(get_d
     return {"user": user_data(user), "csrf": csrf}
 
 
+class Register(BaseModel):
+    name: str = Field(min_length=1, max_length=120)
+    email: EmailStr
+    password: str = Field(min_length=12, max_length=256)
+
+
+@router.post("/auth/register", status_code=201)
+def register(payload: Register, request: Request, response: Response, db=Depends(get_db)):
+    check_origin(request)
+    rate_limit(db, "register:" + fingerprint(request), 5, 900)
+    email = str(payload.email).lower()
+    if db.scalar(select(User.id).where(User.email == email)):
+        raise HTTPException(
+            409,
+            "Já existe uma conta com este e-mail. Entre ou use a recuperação de senha.",
+        )
+    user = User(
+        name=payload.name.strip(),
+        email=email,
+        password_hash=hash_password(payload.password),
+        role="customer",
+        active=True,
+        billing={},
+    )
+    db.add(user)
+    try:
+        db.flush()
+    except IntegrityError:
+        db.rollback()
+        raise HTTPException(
+            409,
+            "Já existe uma conta com este e-mail. Entre ou use a recuperação de senha.",
+        )
+    token = secrets.token_urlsafe(32)
+    csrf = secrets.token_hex(32)
+    db.add(
+        Session(
+            token_hash=digest(token),
+            user_id=user.id,
+            csrf=csrf,
+            expires_at=now() + timedelta(hours=12),
+        )
+    )
+    db.add(
+        Outbox(
+            event_key=f"account:register:{user.id}",
+            kind="account_notification",
+            payload={
+                "title": "Conta criada",
+                "protocol": user.id,
+                "data": {"name": user.name, "email": user.email, "action": "Conta criada pelo site"},
+            },
+        )
+    )
+    db.commit()
+    response.set_cookie(
+        "oe_session",
+        token,
+        httponly=True,
+        secure=COOKIE_SECURE,
+        samesite="lax",
+        max_age=43200,
+        path="/",
+    )
+    return {"user": user_data(user), "csrf": csrf}
+
+
 @router.get("/auth/me")
 def me(request: Request, user=Depends(current_user), db=Depends(get_db)):
     session = db.get(Session, digest(request.cookies["oe_session"]))

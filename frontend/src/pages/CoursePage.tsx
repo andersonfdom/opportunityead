@@ -7,6 +7,7 @@ export function CoursePage({ course }: { course: Course }) {
     (item) => item.kind === "product_tag" || item.slug !== "uncategorized",
   );
   const [error, setError] = useState("");
+  const [imageBroken, setImageBroken] = useState(false);
   const [busy, setBusy] = useState(false);
   const [tab, setTab] = useState(
     course.description ? "description" : "attributes",
@@ -38,16 +39,20 @@ export function CoursePage({ course }: { course: Course }) {
           <span>{course.title}</span>
         </nav>
         <div className="product">
-          {course.image && (
-            <div className="woocommerce-product-gallery images">
-              <a href={course.image}>
-                <img
-                  src={course.image}
-                  alt={course.image_alt || course.title}
-                />
-              </a>
-            </div>
-          )}
+          <div className="woocommerce-product-gallery images">
+            {course.image && !imageBroken ? (
+              <img
+                src={course.image}
+                alt={course.image_alt || course.title}
+                onError={() => setImageBroken(true)}
+              />
+            ) : (
+              <div className="oe-media-fallback" role="img" aria-label={course.title}>
+                <strong>{course.title}</strong>
+                <span>Opportunity EAD</span>
+              </div>
+            )}
+          </div>
           <div className="summary entry-summary">
             <h1 className="product_title entry-title">{course.title}</h1>
             {course.hours && (
@@ -79,7 +84,16 @@ export function CoursePage({ course }: { course: Course }) {
                 </p>
               </div>
             )}
-            {course.price !== null && (
+            {course.price !== null && Number(course.price) < 1 ? (
+              <p className="woocommerce-info" role="status">
+                Preço em atualização. Este produto ainda não pode ser comprado
+                pelo site; fale com a equipe pelo{" "}
+                <a href="https://wa.me/5511938769218?text=Ol%C3%A1!%20Quero%20saber%20o%20pre%C3%A7o%20e%20como%20comprar%20este%20produto." target="_blank" rel="noopener noreferrer">
+                  WhatsApp (11) 93876-9218
+                </a>{" "}
+                ou pelo e-mail contato@opportunityead.com.
+              </p>
+            ) : course.price !== null && (
               <p className="price">
                 {course.regular_price &&
                   Number(course.regular_price) > Number(course.price) && (

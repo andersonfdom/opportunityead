@@ -12,12 +12,22 @@ import { BookingPage } from "./pages/BookingPage";
 import { TrustPage, TrustFooter, TRUST_PATHS } from "./pages/TrustPage";
 import { ClientCorrections } from "./components/ClientCorrections";
 import { SchedulingPage } from "./pages/SchedulingPage";
+import { InfoPage, INFO_PATHS } from "./pages/InfoPage";
 
 export function App({ data }: { data: Bootstrap }) {
   let body;
   if (data.path === "/agendar-atendimento/") body = <SchedulingPage site={data.site} kind="scheduling_request" />;
   else if (data.path === "/chamada-de-video/") body = <SchedulingPage site={data.site} kind="video_call" />;
-  else if (TRUST_PATHS.includes(data.path)) body = <TrustPage path={data.path} />;
+  else if (INFO_PATHS.includes(data.path))
+    body = <InfoPage path={data.path} site={data.site} />;
+  else if (["/login/", "/cadastro/", "/minha-conta/"].includes(data.path))
+    body = (
+      <AccountPage
+        initialMode={data.path === "/cadastro/" ? "register" : "login"}
+      />
+    );
+  else if (TRUST_PATHS.includes(data.path))
+    body = <TrustPage path={data.path} site={data.site} />;
   else if (data.notFound)
     body = (
       <main id="conteudo" className="site-main not-found">

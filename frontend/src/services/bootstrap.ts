@@ -95,15 +95,19 @@ export async function loadBootstrap(
         "/courses/" + encodeURIComponent(path.split("/")[2]),
       );
     else if (path === "/administracao/") return data;
-    else if (["/contato/","/privacidade/","/politica-de-privacidade/","/termos/","/termos-de-uso/","/cancelamento-e-reembolso/","/certificado/","/agendar-atendimento/","/chamada-de-video/"].includes(path)) return data;
+    else if (["/contato/","/privacidade/","/politica-de-privacidade/","/termos/","/termos-de-uso/","/cancelamento-e-reembolso/","/certificado/","/agendar-atendimento/","/chamada-de-video/","/login/","/cadastro/","/minha-conta/","/nossos-diferenciais/","/diferenciais/","/seja-representante/","/seja-um-representante/","/seja-franqueado/","/seja-um-franqueado/","/seja-master-franqueado/","/masteres-franqueados/","/master-franqueado/"].includes(path)) return data;
     else if (!taxonomy)
       data.page = await get<Page>(
         "/pages/resolve?path=" + encodeURIComponent(path),
       );
-    if (path === "/cursos/" || taxonomy) {
+    if (
+      path === "/cursos/" ||
+      taxonomy ||
+      (path === "/produtos/" && (params.has("categoria") || params.has("course_category")))
+    ) {
       const category = taxonomy
         ? path.split("/")[2]
-        : params.get("course_category") || "";
+        : params.get("course_category") || params.get("categoria") || "";
       data.categories = await get<Category[]>("/categories");
       if (
         taxonomy &&

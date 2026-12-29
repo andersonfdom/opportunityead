@@ -7,7 +7,7 @@ export function CourseCard({ course, featured = false }: { course: Course; featu
   const excerpt = plainText(course.excerpt || course.description).split(" ");
   const summary = excerpt.slice(0, 18).join(" ") + (excerpt.length > 18 ? "…" : "");
   const category = course.categories.find((item) => item.kind === "product_tag" || item.slug !== "uncategorized");
-  const [busy, setBusy] = useState(false); const [error, setError] = useState("");
+  const [busy, setBusy] = useState(false); const [error, setError] = useState(""); const [imageBroken, setImageBroken] = useState(false);
   async function add(destination: string) {
     setBusy(true);
     try { await api("/cart/items", { method: "PUT", body: JSON.stringify({ course_id: course.id, quantity: 1 }) }); location.href = destination; }
@@ -19,7 +19,7 @@ export function CourseCard({ course, featured = false }: { course: Course; featu
   </>);
   if (featured) return (
     <article className="course-card">
-      <a className="course-card__media" href={course.path} tabIndex={-1} aria-hidden="true">{course.image ? <img src={course.image} alt="" loading="lazy" /> : <Icon name="book" />}</a>
+      <a className="course-card__media" href={course.path} tabIndex={-1} aria-hidden="true">{course.image && !imageBroken ? <img src={course.image} alt="" loading="lazy" onError={() => setImageBroken(true)} /> : <Icon name="book" />}</a>
       <div className="course-card__body">
         {category && <p className="course-card__category">{category.name}</p>}
         <h4><a href={course.path}>{course.title}</a></h4>
@@ -33,7 +33,7 @@ export function CourseCard({ course, featured = false }: { course: Course; featu
   return (
     <li className="product">
       <a href={course.path} className="woocommerce-LoopProduct-link woocommerce-loop-product__link">
-        <img src={course.image || "/theme/woocommerce/images/placeholder.webp"} alt={course.image_alt || course.title} loading="lazy" />
+        {course.image && !imageBroken ? <img src={course.image} alt={course.image_alt || course.title} loading="lazy" onError={() => setImageBroken(true)} /> : <span className="oe-media-fallback" role="img" aria-label={course.title}><strong>{course.title}</strong><span>Opportunity EAD</span></span>}
         <h2 className="woocommerce-loop-product__title">{course.title}</h2>
         {category && <p className="opportunity-product-category">{category.name}</p>}
         {course.hours && <p className="opportunity-product-hours"><span aria-hidden="true">◷</span> {course.hours} {course.hours === 1 ? "hora" : "horas"}</p>}

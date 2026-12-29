@@ -49,17 +49,26 @@ const primaryMenuLabels: Record<string, string> = {
   "/institucional/": "Institucional",
   "/cursos/": "Produtos",
   "/diferenciais/": "Nossos diferenciais",
-  "/seja-um-representante/": "Seja um representante Oportunity",
-  "/seja-um-franqueado/": "Seja um franqueado Oportunity",
-  "/masteres-franqueados/": "Seja um master franqueado Oportunity",
+  "/seja-um-representante/": "Seja um representante Opportunity",
+  "/seja-um-franqueado/": "Seja um franqueado Opportunity",
+  "/masteres-franqueados/": "Seja um master franqueado Opportunity",
 };
 const primaryMenuOrder = Object.keys(primaryMenuLabels);
 
 function Navigation({ site, location }: { site: Site; location: string }) {
   const context = useContext(PageContext);
   const [open, setOpen] = useState<number | null>(null);
+  const aliases: Record<string, string> = {
+    "/produtos/": "/cursos/",
+    "/nossos-diferenciais/": "/nossos-diferenciais/",
+    "/diferenciais/": "/nossos-diferenciais/",
+    "/seja-um-representante/": "/seja-representante/",
+    "/seja-um-franqueado/": "/seja-franqueado/",
+    "/masteres-franqueados/": "/seja-master-franqueado/",
+    "/login/": "/login/",
+  };
   const menu = site.menu.map((item) => {
-    const url = item.url === "/produtos/" ? "/cursos/" : item.url;
+    const url = aliases[item.url] || item.url;
     const label =
       location === "primary" && !item.parent
         ? primaryMenuLabels[url]
@@ -271,7 +280,11 @@ export function SourceLayout({
       'href="' + attr(site.login_url || "/minha-conta/") + '"',
     )
     .replaceAll("/theme/assets/images/logo-opportunity.jpg", attr(site.logo))
-    .replace(/Ver cursos/gi, "Ver produtos");
+    .replace(/Ver cursos/gi, "Ver produtos")
+    .replaceAll('href="/diferenciais/"', 'href="/nossos-diferenciais/"')
+    .replaceAll('href="/seja-um-representante/"', 'href="/seja-representante/"')
+    .replaceAll('href="/seja-um-franqueado/"', 'href="/seja-franqueado/"')
+    .replaceAll('href="/masteres-franqueados/"', 'href="/seja-master-franqueado/"');
   return (
     <>
       {parse(rendered, {
@@ -384,6 +397,45 @@ export function SourceLayout({
             const id = slug
               ? Number(settings["checkout_" + slug + "_product_id"] || 0)
               : 0;
+            if (slug && !id)
+              return (
+                <article className="study-mode-card">
+                  {domToReact(
+                    node.children as Parameters<typeof domToReact>[0],
+                    {
+                      replace(child) {
+                        if (child instanceof Element && child.name === "button")
+                          return (
+                            <a
+                              className="button button--primary"
+                              href={
+                                "https://wa.me/5511938769218?text=" +
+                                encodeURIComponent(
+                                  "Olá! Quero esse plano (" + title + ") e falar com a equipe para concluir minha matrícula.",
+                                )
+                              }
+                              target="_blank"
+                              rel="noopener noreferrer"
+                            >
+                              Quero esse — falar com a equipe
+                            </a>
+                          );
+                        if (
+                          child instanceof Element &&
+                          child.attribs.class === "study-mode-card__note"
+                        )
+                          return (
+                            <p className="study-mode-card__note">
+                              Matrícula assistida pela equipe no WhatsApp ou
+                              pelo e-mail contato@opportunityead.com, com
+                              orientação do próximo passo após o pagamento.
+                            </p>
+                          );
+                      },
+                    },
+                  )}
+                </article>
+              );
             if (id)
               return (
                 <article className="study-mode-card">

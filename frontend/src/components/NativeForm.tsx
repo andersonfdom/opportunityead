@@ -174,7 +174,7 @@ export function NativeForm({
         </p>
       )}
       {form && !(message && form.definition.hide_form) && (
-        <form className="frm-fluent-form fluent_form" onSubmit={submit}>
+        <form className="frm-fluent-form fluent_form" onSubmit={submit} noValidate>
           {fields(form.definition.fields)}
           <div className="form-honeypot" aria-hidden="true">
             <input name="company_website" tabIndex={-1} autoComplete="off" />

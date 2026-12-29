@@ -4,14 +4,14 @@ import { AccountDetails } from "../components/AccountDetails";
 import { api, money } from "../services/api";
 import { whatsappUrl, WHATSAPP_NOTE } from "../services/whatsapp";
 import type { Order, User } from "../types";
-export function AccountPage() {
+export function AccountPage({ initialMode = "login" }: { initialMode?: string } = {}) {
   const [session, setSession] = useState<{ user: User; csrf: string } | null>(
     null,
   );
   const [orders, setOrders] = useState<Order[]>([]);
   const [error, setError] = useState("");
   const [message, setMessage] = useState("");
-  const [mode, setMode] = useState("login");
+  const [mode, setMode] = useState(initialMode);
   const [busy, setBusy] = useState(false); const [whatsapp,setWhatsapp]=useState("");
   useEffect(() => {
     if (new URLSearchParams(location.search).get("action") === "lostpassword")
@@ -41,6 +41,15 @@ export function AccountPage() {
             body: JSON.stringify(data),
           }),
         );
+      else if (mode === "register") {
+        setSession(
+          await api("/auth/register", {
+            method: "POST",
+            body: JSON.stringify(data),
+          }),
+        );
+        setMessage("Conta criada. Você já está conectado; acompanhe seus pedidos aqui e confira também o seu e-mail.");
+      }
       else if (mode === "forgot") {
         const r = await api<{ message: string }>("/auth/forgot-password", {
           method: "POST",
@@ -145,10 +154,18 @@ export function AccountPage() {
             <h2>
               {mode === "login"
                 ? "Entrar"
-                : mode === "forgot"
-                  ? "Recuperar senha"
-                  : "Definir nova senha"}
+                : mode === "register"
+                  ? "Criar conta"
+                  : mode === "forgot"
+                    ? "Recuperar senha"
+                    : "Definir nova senha"}
             </h2>
+            {mode === "register" && (
+              <div className="form-field">
+                <label htmlFor="account-name">Nome completo *</label>
+                <input id="account-name" type="text" name="name" autoComplete="name" required maxLength={120} />
+              </div>
+            )}
             {mode !== "reset" && (
               <div className="form-field">
                 <label htmlFor="account-email">E-mail *</label>
@@ -169,17 +186,20 @@ export function AccountPage() {
                   name="password"
                   type="password"
                   required
-                  minLength={mode === "reset" ? 12 : 1}
+                  minLength={mode === "reset" || mode === "register" ? 12 : 1}
                   autoComplete={
-                    mode === "reset" ? "new-password" : "current-password"
+                    mode === "reset" || mode === "register" ? "new-password" : "current-password"
                   }
                 />
               </div>
             )}
             {mode === "forgot" && <p>Informe o e-mail cadastrado. Enviaremos as instruções de recuperação para esse endereço; confira também spam e lixo eletrônico.</p>}<button className="button" type="submit" disabled={busy}>
-              {busy ? "Aguarde…" : mode === "login" ? "Entrar" : "Continuar"}
+              {busy ? "Aguarde…" : mode === "login" ? "Entrar" : mode === "register" ? "Criar conta" : "Continuar"}
             </button>
+            {mode === "register" && <p>Use o mesmo e-mail da compra para acompanhar pedidos. O acesso às aulas é enviado para esse e-mail após a confirmação do pagamento; a equipe também entra em contato com o próximo passo.</p>}
             <p>
+              {mode !== "register" && <><a href="/cadastro/">Criar conta</a>{" · "}</>}
+              {mode === "register" && <><a href="/login/">Já tenho conta</a>{" · "}</>}
               <button
                 type="button"
                 className="oe-text-button"

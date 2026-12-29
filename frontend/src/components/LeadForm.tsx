@@ -28,6 +28,11 @@ export function LeadForm({ config, site }: { config: FormProps; site: Site }) {
     if (!contract || busy) return;
     const form = event.currentTarget;
     const data = new FormData(form);
+    if (data.get("consent") !== "1") {
+      setError("Para enviar, confirme a autorização de contato e a Política de Privacidade.");
+      setInvalid(["consent"]);
+      return;
+    }
     setBusy(true); setError(""); setSuccess(""); setWhatsappUrl(""); setInvalid([]);
     requestId.current ||= crypto.randomUUID();
     const fields: Record<string, string> = { ...config.hidden_fields };
@@ -64,7 +69,7 @@ export function LeadForm({ config, site }: { config: FormProps; site: Site }) {
 
   const fields = config.fields || Object.entries(contract?.fields || {}).map(([name, value]) => ({ ...value, name }));
   return (
-    <form className={"lead-form" + (config.compact ? " lead-form--compact" : "")} onSubmit={submit}>
+    <form className={"lead-form" + (config.compact ? " lead-form--compact" : "")} onSubmit={submit} noValidate>
       {config.title && <h3 className="lead-form__title">{config.title}</h3>}
       {config.description && <p className="lead-form__description">{config.description}</p>}
       <div className="form-honeypot" aria-hidden="true">
@@ -87,9 +92,10 @@ export function LeadForm({ config, site }: { config: FormProps; site: Site }) {
         })}
       </div>
       <label className="form-consent">
-        <input type="checkbox" name="consent" value="1" required />
+        <input type="checkbox" name="consent" value="1" aria-invalid={invalid.includes("consent") || undefined} aria-describedby={invalid.includes("consent") ? id + "consent-error" : undefined} />
         <span>Autorizo o contato da Opportunity EAD e concordo com a <a href={site.privacy_url}>Política de Privacidade</a>.</span>
       </label>
+      {invalid.includes("consent") && <p id={id + "consent-error"} className="lead-notice lead-notice--error" role="alert">Confirme a autorização para enviar o formulário.</p>}
       <div ref={notice} tabIndex={-1} role={error ? "alert" : "status"}>
         {error && <p className="lead-notice lead-notice--error">{error}</p>}
         {success && <p className="lead-notice lead-notice--success">{success}</p>}

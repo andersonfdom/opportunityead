@@ -51,6 +51,31 @@ function section(id: string, html: string) {
 export function ClientCorrections({ path }: { path: string }) {
   useEffect(() => {
     const apply = () => {
+      document.querySelectorAll<HTMLImageElement>("img").forEach((img) => {
+        const fallback = () => {
+          if (img.dataset.oeFallback) return;
+          img.dataset.oeFallback = "1";
+          const box = document.createElement("div");
+          box.className = "oe-media-fallback";
+          box.setAttribute("role", "img");
+          box.setAttribute("aria-label", img.alt || "Opportunity EAD");
+          box.innerHTML = "<strong>Opportunity EAD</strong><span>Conhecimento que transforma</span>";
+          img.replaceWith(box);
+        };
+        img.addEventListener("error", fallback, { once: true });
+        if (img.complete && img.naturalWidth === 0 && img.src) fallback();
+      });
+      document.querySelectorAll<HTMLAnchorElement>("a[href]").forEach((a) => {
+        const href = a.getAttribute("href") || "";
+        const aliases: Record<string, string> = {
+          "/diferenciais/": "/nossos-diferenciais/",
+          "/seja-um-representante/": "/seja-representante/",
+          "/seja-um-franqueado/": "/seja-franqueado/",
+          "/masteres-franqueados/": "/seja-master-franqueado/",
+          "/minha-conta/": "/login/",
+        };
+        if (aliases[href]) a.href = aliases[href];
+      });
       const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
       const nodes: Text[] = [];
       while (walker.nextNode()) nodes.push(walker.currentNode as Text);
@@ -104,7 +129,9 @@ export function ClientCorrections({ path }: { path: string }) {
       if (path === "/institucional/")
         section(
           "oe-institucional-cliente",
-          `<p class="eyebrow">Institucional</p><h2>Missão e visão</h2>
+          `<p class="eyebrow">Institucional</p><h2 id="nossa-historia">Nossa história</h2>
+           <p>A Opportunity EAD nasceu para democratizar o acesso à educação, combinando tecnologia, flexibilidade e qualidade para quem precisa estudar e transformar o futuro.</p>
+           <h2 id="missao-e-visao">Missão e visão</h2>
            <p>Criar novas possibilidades de aprendizado e participar da escrita de uma história vencedora através do ensino a distância combinando tecnologia, flexibilidade e qualidade.</p>
            <p>Nossa trajetória é sustentada por três pilares:</p>
            <ol><li>Democratizar o acesso à educação</li><li>Construir um relacionamento genuíno com cada aluno</li><li>Cultivar a confiança em cada etapa dessa jornada</li></ol>
@@ -134,6 +161,10 @@ export function ClientCorrections({ path }: { path: string }) {
       // Pós-pagamento Pix/cartão é nativo no CheckoutPage, com protocolo e CTA.
     };
     apply();
+    if (location.hash) {
+      const target = document.querySelector(location.hash);
+      if (target) window.setTimeout(() => target.scrollIntoView(), 50);
+    }
     const timer = window.setTimeout(apply, 600);
     return () => window.clearTimeout(timer);
   }, [path]);

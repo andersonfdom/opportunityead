@@ -13,9 +13,34 @@ export function buildMetadata(data: Bootstrap, origin: string): PageMetadata {
   const base = origin.replace(/\/$/, "");
   const page = data.page;
   const seo = page?.seo || data.course?.seo || {};
+  const routeTitles: Record<string, string> = {
+    "/contato/": "Contato",
+    "/privacidade/": "Política de Privacidade",
+    "/politica-de-privacidade/": "Política de Privacidade",
+    "/termos/": "Termos de Uso",
+    "/termos-de-uso/": "Termos de Uso",
+    "/cancelamento-e-reembolso/": "Cancelamento e Reembolso",
+    "/certificado/": "Certificado",
+    "/login/": "Entrar",
+    "/cadastro/": "Criar conta",
+    "/minha-conta/": "Minha conta",
+    "/nossos-diferenciais/": "Nossos diferenciais",
+    "/diferenciais/": "Nossos diferenciais",
+    "/seja-representante/": "Seja um representante Opportunity",
+    "/seja-um-representante/": "Seja um representante Opportunity",
+    "/seja-franqueado/": "Seja um franqueado Opportunity",
+    "/seja-um-franqueado/": "Seja um franqueado Opportunity",
+    "/seja-master-franqueado/": "Seja um master franqueado Opportunity",
+    "/masteres-franqueados/": "Seja um master franqueado Opportunity",
+    "/master-franqueado/": "Seja um master franqueado Opportunity",
+    "/agendar-atendimento/": "Agendar atendimento",
+    "/chamada-de-video/": "Chamada de vídeo",
+    "/administracao/": "Administração",
+  };
   const title = data.notFound
     ? "Página não encontrada"
-    : seo._yoast_wpseo_title ||
+    : routeTitles[data.path] ||
+      seo._yoast_wpseo_title ||
       seo.rank_math_title ||
       data.course?.title ||
       (data.catalog ? data.archiveTitle || "Produtos" : "") ||
@@ -24,7 +49,7 @@ export function buildMetadata(data: Bootstrap, origin: string): PageMetadata {
       data.bookingEvents?.[0]?.title ||
       (data.bookingManage ? "Agendamento" : "") ||
       (data.searchResults ? "Resultados da busca" : "") ||
-      "Administração";
+      "Opportunity EAD";
   const description =
     seo._yoast_wpseo_metadesc ||
     seo.rank_math_description ||
@@ -42,6 +67,8 @@ export function buildMetadata(data: Bootstrap, origin: string): PageMetadata {
         ? "?paged=" + (data.catalog?.page || data.searchResults?.page)
         : "");
   const privatePage = [
+    "/login/",
+    "/cadastro/",
     "/minha-conta/",
     "/carrinho/",
     "/finalizar-compra/",
