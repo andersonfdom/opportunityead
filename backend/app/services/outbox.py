@@ -172,22 +172,29 @@ def process(db, event):
         from app.services.escola_enrollment import process as enroll
 
         enroll(db, event)
+        method = "cartão" if (order.payment_data or {}).get("method") == "card" else "Pix"
+        items = ", ".join(str(i.get("title","")) for i in order.items)
         send_mail(
             billing["email"],
-            "Pagamento confirmado — como começar a estudar | Opportunity EAD",
-            "Olá! Seu pagamento foi confirmado.\n\n"
-            "Como começar a estudar:\n"
+            f"Pagamento confirmado — protocolo #{order.id} — como começar a estudar | Opportunity EAD",
+            "Olá! Seu pagamento foi confirmado. Agora é só começar.\n\n"
+            f"Protocolo do pedido: #{order.id}\n"
+            f"Forma de pagamento: {method}\n"
+            f"Total: R$ {order.total}\n"
+            f"Itens: {items}\n\n"
+            "Próximo passo:\n"
             "1. Confira este e-mail, inclusive spam e lixo eletrônico, para localizar a mensagem de acesso à plataforma de treinamento.\n"
             "2. Abra o link de acesso e crie ou confirme sua senha.\n"
             "3. Entre com o mesmo e-mail usado na compra e acesse seus cursos.\n"
-            "4. Guarde este e-mail como comprovante das orientações iniciais.\n\n"
-            "Não recebeu o acesso ou precisa de ajuda? Fale com nossa equipe pelo WhatsApp (11) 93876-9218 "
-            "ou pelo e-mail contato@opportunityead.com.\n\n"
-            "Seja bem-vindo(a) à Opportunity EAD. Conhecimento que transforma!",
+            "4. Nossa equipe também entra em contato pelo WhatsApp ou e-mail cadastrado para confirmar seu acesso, em até 1 dia útil.\n"
+            f"5. Se não receber o acesso, fale com a equipe e informe o protocolo #{order.id}. Não pague novamente.\n\n"
+            "WhatsApp da equipe: (11) 93876-9218\n"
+            "E-mail: contato@opportunityead.com\n\n"
+            "Guarde este e-mail e o protocolo como comprovante. Seja bem-vindo(a) à Opportunity EAD. Conhecimento que transforma!",
         )
         safe={k:billing.get(k) for k in ("first_name","last_name","email","phone","city","state")}
-        safe.update({"order_id":order.id,"status":order.status,"total":str(order.total),"items":", ".join(str(i.get("title","")) for i in order.items)})
-        send_mail(TEAM_EMAIL,f"Pagamento confirmado — pedido {order.id} — Opportunity EAD",_team("Compra confirmada / pós-Pix",order.id,"checkout do site",order.created_at,safe))
+        safe.update({"order_id":order.id,"status":order.status,"payment_method":method,"total":str(order.total),"items":items})
+        send_mail(TEAM_EMAIL,f"Pagamento confirmado — pedido {order.id} — Opportunity EAD",_team("Compra confirmada / pós-pagamento Pix/cartão",order.id,"checkout do site",order.created_at,safe))
     elif event.kind == "native_form_notification":
         from app.models import FormSubmission, NativeForm
         from app.services.native_forms import leaves

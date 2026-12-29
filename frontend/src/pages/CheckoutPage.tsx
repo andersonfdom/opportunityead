@@ -599,10 +599,65 @@ export function CheckoutPage({ site }: { site: Site }) {
         ) : order ? (
           ["processing", "completed"].includes(order.status) ? (
             <div className="woocommerce-message">
-              <h2>Pagamento confirmado</h2>
+              <h2>Pagamento confirmado. Agora é só começar.</h2>
               <p>
-                Pedido #{order.id}. Acompanhe as orientações de acesso no seu
-                e-mail.
+                Protocolo do pedido: <strong>#{order.id}</strong> · Pagamento:{" "}
+                <strong>{method === "card" ? "cartão" : "Pix"}</strong> · Total:{" "}
+                <strong>{money(order.total)}</strong>
+              </p>
+              <h3>Próximo passo</h3>
+              <ol>
+                <li>
+                  Confira o e-mail usado na compra, inclusive spam e lixo
+                  eletrônico. Enviamos a confirmação e as orientações de
+                  acesso para esse e-mail, com cópia dos dados para
+                  contato@opportunityead.com.
+                </li>
+                <li>
+                  Abra a mensagem de acesso à plataforma de treinamento e
+                  crie ou confirme sua senha. Entre com o mesmo e-mail da
+                  compra.
+                </li>
+                <li>
+                  Nossa equipe também entra em contato pelo WhatsApp ou e-mail
+                  cadastrado para confirmar seu acesso, em até 1 dia útil.
+                </li>
+                <li>
+                  Se não receber o acesso, clique no botão abaixo e informe o
+                  protocolo #{order.id}. Não pague novamente.
+                </li>
+              </ol>
+              <p>
+                <a
+                  className="button button--primary"
+                  href={whatsappUrl(
+                    "pós-pagamento / acesso ao curso",
+                    {
+                      Protocolo: order.id,
+                      Pagamento: method === "card" ? "Cartão" : "Pix",
+                      Status: "Pagamento confirmado",
+                      Total: money(order.total),
+                      Itens: order.items.map((i) => i.title).join(", "),
+                    },
+                    order.id,
+                  )}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Falar com a equipe no WhatsApp
+                </a>{" "}
+                <a className="button" href="/minha-conta/">
+                  Acompanhar meu pedido
+                </a>
+              </p>
+              <p>
+                <small>
+                  WhatsApp da equipe: (11) 93876-9218 · E-mail:{" "}
+                  <a href="mailto:contato@opportunityead.com">
+                    contato@opportunityead.com
+                  </a>
+                  . Guarde o protocolo #{order.id}.
+                </small>
               </p>
               <button className="button" onClick={resetOrder}>
                 Fazer nova compra
@@ -675,6 +730,14 @@ export function CheckoutPage({ site }: { site: Site }) {
                   : order.status === "on-hold"
                     ? "Em análise"
                     : order.status}
+              </p>
+              <p>
+                Depois de pagar, aguarde nesta tela: ela atualiza sozinha e
+                mostra o próximo passo para acessar o curso. Você também
+                receberá a confirmação por e-mail. Se o Pix já foi pago e o
+                status não mudar, fale com a equipe no WhatsApp (11)
+                93876-9218 informando o protocolo #{order.id}; não pague
+                novamente.
               </p>
               {!order.payment.qr_code && (
                 <button

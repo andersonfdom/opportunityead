@@ -131,15 +131,7 @@ export function ClientCorrections({ path }: { path: string }) {
            <p>No mapa, nome, telefone e demais informações de cada master serão exibidos assim que forem informados e autorizados pela Opportunity EAD.</p>
            <p><a class="button button--primary" href="/agendar-atendimento/">Agendar atendimento</a></p>`,
         );
-      if (document.body.textContent?.includes("Pagamento confirmado"))
-        section(
-          "oe-pos-compra",
-          `<h2>Como começar a estudar</h2><ol>
-           <li>Confira o e-mail usado na compra, inclusive spam e lixo eletrônico.</li>
-           <li>Abra a mensagem de acesso da plataforma de treinamento e crie ou confirme sua senha.</li>
-           <li>Entre com o mesmo e-mail da compra e acesse seus cursos.</li>
-           <li>Não recebeu o acesso? Fale com a equipe no WhatsApp <a href="${WHATSAPP}">(11) 93876-9218</a> ou pelo e-mail <a href="mailto:contato@opportunityead.com">contato@opportunityead.com</a>.</li></ol>`,
-        );
+      // Pós-pagamento Pix/cartão é nativo no CheckoutPage, com protocolo e CTA.
     };
     apply();
     const timer = window.setTimeout(apply, 600);
