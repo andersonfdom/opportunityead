@@ -200,7 +200,7 @@ function FeaturedCourses({
           <p className="eyebrow">Catálogo</p>
           <h3>Produtos em destaque</h3>
         </div>
-        <a className="text-link" href="/cursos/">
+        <a className="text-link" href="/produtos/">
           Ver todos os produtos
           <Icon name="arrow" />
         </a>
@@ -504,7 +504,7 @@ export function Header({ site }: { site: Site }) {
   }, []);
   const links: [string, string][] = [
     ["/institucional/", "Institucional"],
-    ["/cursos/", "Produtos"],
+    ["/produtos/", "Produtos"],
     ["/seja-representante/", "Representante"],
     ["/seja-franqueado/", "Franqueado"],
     ["/seja-master-franqueado/", "Master franqueado"],
@@ -512,8 +512,8 @@ export function Header({ site }: { site: Site }) {
     ["/carrinho/", "Carrinho"],
   ];
   const current = (url: string) =>
-    url === "/cursos/"
-      ? context.path === url || context.path.startsWith("/produto/")
+    url === "/produtos/"
+      ? context.path === url || context.path === "/cursos/" || context.path.startsWith("/produto/") || context.path.startsWith("/categoria-curso/")
       : context.path === url;
   const nav = (
     <ul className="oe-nav__list">

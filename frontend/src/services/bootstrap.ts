@@ -28,7 +28,12 @@ export async function loadBootstrap(
       );
     return response.json();
   }
-  const site = await get<Site>("/site");
+  const site = await get<Site>("/site").catch((): Site => ({
+    name: "Opportunity EAD", description: "", menu: [], header_layout: "",
+    footer_layout: "", public_settings: { whatsapp: "5511938769218", public_email: "contato@opportunityead.com" },
+    logo: "/theme/assets/images/logo-opportunity.jpg", privacy_url: "/privacidade/",
+    booking_url: "/agendar-atendimento/", login_url: "/login/", source_site: "",
+  }));
   const data: Bootstrap = { site, path, search };
   const params = new URLSearchParams(search);
   const taxonomyBases: Record<string, string> = {
@@ -94,16 +99,15 @@ export async function loadBootstrap(
       data.course = await get<Course>(
         "/courses/" + encodeURIComponent(path.split("/")[2]),
       );
-    else if (path === "/administracao/") return data;
+    else if (path === "/administracao/" || path === "/carrinho/" || path === "/finalizar-compra/") return data;
+    else if (path === "/produtos/" || path === "/cursos/") { /* catálogo nativo abaixo, sem depender da página do banco */ }
     else if (["/contato/","/privacidade/","/politica-de-privacidade/","/termos/","/termos-de-uso/","/cancelamento-e-reembolso/","/certificado/","/agendar-atendimento/","/chamada-de-video/","/login/","/cadastro/","/minha-conta/","/nossos-diferenciais/","/diferenciais/","/seja-representante/","/seja-um-representante/","/seja-franqueado/","/seja-um-franqueado/","/seja-master-franqueado/","/masteres-franqueados/","/master-franqueado/"].includes(path)) return data;
     else if (!taxonomy)
       data.page = await get<Page>(
         "/pages/resolve?path=" + encodeURIComponent(path),
       );
     if (
-      path === "/cursos/" ||
-      taxonomy ||
-      (path === "/produtos/" && (params.has("categoria") || params.has("course_category")))
+      path === "/cursos/" || path === "/produtos/" || taxonomy
     ) {
       const category = taxonomy
         ? path.split("/")[2]

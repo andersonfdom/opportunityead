@@ -42,13 +42,14 @@ export function CartPage() {
           </p>
         )}
         {!cart ? (
-          <p role="status">Carregando carrinho…</p>
+          error ? <p><button className="button" onClick={() => location.reload()}>Tentar novamente</button>{" "}<a className="button" href="/produtos/">Ver produtos</a></p>
+          : <p role="status">Carregando carrinho…</p>
         ) : !cart.items.length ? (
           <>
             <p className="cart-empty woocommerce-info">
               Seu carrinho está vazio.
             </p>
-            <a className="button" href="/cursos/">
+            <a className="button" href="/produtos/">
               Ver produtos
             </a>
           </>
@@ -86,11 +87,11 @@ export function CartPage() {
                         type="number"
                         min="1"
                         max="100"
-                        value={item.quantity}
+                        defaultValue={item.quantity}
+                        key={item.course_id + "-" + item.quantity}
                         disabled={busy}
-                        onChange={(e) =>
-                          change(item.course_id, Number(e.target.value))
-                        }
+                        onBlur={(e) => { const q = Math.max(1, Math.min(100, Number(e.target.value) || item.quantity)); if (q !== item.quantity) change(item.course_id, q); }}
+                        onKeyDown={(e) => { if (e.key === "Enter") (e.target as HTMLInputElement).blur(); }}
                       />
                     </td>
                     <td data-title="Subtotal">{money(item.subtotal)}</td>
@@ -178,6 +179,7 @@ export function CartPage() {
               <p>
                 <strong>Total: {money(cart.total)}</strong>
               </p>
+              <a className="button button--outline" href="/produtos/">Continuar comprando</a>{" "}
               <a className="checkout-button button" href="/finalizar-compra/">
                 Continuar para a finalização de compra
               </a>

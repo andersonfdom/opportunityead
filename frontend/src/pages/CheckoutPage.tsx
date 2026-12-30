@@ -576,10 +576,11 @@ export function CheckoutPage({ site }: { site: Site }) {
         )}
         {whatsapp && order && <p role="status">Enviamos a confirmação do pedido para o seu e-mail e os dados para contato@opportunityead.com. <a className="button" href={whatsapp} target="_blank" rel="noopener noreferrer">Confirmar no WhatsApp da equipe</a><br /><small>{WHATSAPP_NOTE}</small></p>}
         {!cart || !config ? (
-          <p role="status">Carregando…</p>
+          error ? <p><button className="button" onClick={() => location.reload()}>Tentar novamente</button>{" "}<a className="button" href="/carrinho/">Voltar ao carrinho</a></p>
+          : <p role="status">Carregando…</p>
         ) : !order && !cart.items.length ? (
           <p>
-            Seu carrinho está vazio. <a href="/cursos/">Ver produtos</a>
+            Seu carrinho está vazio. <a href="/produtos/">Ver produtos</a>
           </p>
         ) : !order && !config.enabled && !freeOrder ? (
           <p className="woocommerce-info">
@@ -662,7 +663,7 @@ export function CheckoutPage({ site }: { site: Site }) {
               <button className="button" onClick={resetOrder}>
                 Fazer nova compra
               </button>{" "}
-              <a className="button" href="/cursos/">
+              <a className="button" href="/produtos/">
                 Ver produtos
               </a>
             </div>

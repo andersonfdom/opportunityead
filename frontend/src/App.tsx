@@ -56,6 +56,9 @@ export function App({ data }: { data: Bootstrap }) {
         </div>
       </main>
     );
+  else if (data.path === "/carrinho/") body = <CartPage />;
+  else if (data.path === "/finalizar-compra/") body = <CheckoutPage site={data.site} />;
+  else if ((data.path === "/produtos/" || data.path === "/cursos/") && data.catalog) body = <CatalogPage data={data} />;
   else if (data.bookingEvents || data.bookingManage)
     body = <BookingPage events={data.bookingEvents} search={data.search} />;
   else if (data.searchResults || data.page?.kind === "post") {

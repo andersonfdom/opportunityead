@@ -41,13 +41,13 @@ export function CatalogPage({ data }: { data: Bootstrap }) {
               );
             })}
           </div>
-          {category && <div className="woocommerce-info" role="status">Mostrando produtos da categoria <strong>{categoryTitle}</strong>.{selected ? " " + selected[3] : ""} <a href="/cursos/">Ver todas as categorias</a></div>}
+          {category && <div className="woocommerce-info" role="status">Mostrando produtos da categoria <strong>{categoryTitle}</strong>.{selected ? " " + selected[3] : ""} <a href="/produtos/">Ver todas as categorias</a></div>}
         </section>
-        <form className="course-catalog-filters" action="/cursos/" method="get" role="search" aria-label="Pesquisar produtos">
+        <form className="course-catalog-filters" action="/produtos/" method="get" role="search" aria-label="Pesquisar produtos">
           <div className="course-catalog-filters__field"><label htmlFor="course-search">Buscar produto pelo nome</label><input id="course-search" name="course_search" type="search" defaultValue={query.get("course_search") || ""} placeholder="Digite o nome do produto" /></div>
           <div className="course-catalog-filters__field"><label htmlFor="course-category">Modalidade</label><select id="course-category" name="course_category" defaultValue={category}><option value="">Todas as modalidades</option>{modalities.map(([slug, name]) => <option value={slug} key={slug}>{name}</option>)}</select></div>
           <button className="button button--primary" type="submit">Pesquisar</button>
-          {(category || query.get("course_search")) && <a className="button button--ghost" href="/cursos/">Limpar filtros</a>}
+          {(category || query.get("course_search")) && <a className="button button--ghost" href="/produtos/">Limpar filtros</a>}
         </form>
         {list.items.length ? <>
           <p className="woocommerce-result-count">Mostrando {(list.page - 1) * list.limit + 1}–{Math.min(list.page * list.limit, list.total)} de {list.total} produtos</p>
