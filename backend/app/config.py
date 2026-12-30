@@ -44,10 +44,12 @@ BACKUP_DIR = Path(
 if not BACKUP_DIR.is_absolute():
     BACKUP_DIR = APP_DIR / BACKUP_DIR
 INTEGRATIONS_ENABLED = os.getenv("INTEGRATIONS_ENABLED", "false").lower() == "true"
-# Dados públicos da empresa (preencher no .env de produção; sem valor inventado)
-COMPANY_LEGAL_NAME = os.getenv("COMPANY_LEGAL_NAME", "").strip()
-COMPANY_CNPJ = os.getenv("COMPANY_CNPJ", "").strip()
-COMPANY_ADDRESS = os.getenv("COMPANY_ADDRESS", "").strip()
+# Dados públicos da empresa informados pelo cliente; .env pode sobrescrever
+COMPANY_LEGAL_NAME = os.getenv("COMPANY_LEGAL_NAME", "DPR SERVICOS EMPRESARIAIS LTDA").strip()
+COMPANY_TRADE_NAME = os.getenv("COMPANY_TRADE_NAME", "OPPORTUNITY PROFISSIONALIZANTE EAD").strip()
+COMPANY_CNPJ = os.getenv("COMPANY_CNPJ", "50.964.835/0001-30").strip()
+COMPANY_ADDRESS = os.getenv("COMPANY_ADDRESS", "Rua Leonardo de Fassio, 97, Jardim Santa Helena, São Paulo/SP, CEP 04.785-020").strip()
+COMPANY_PHONE = os.getenv("COMPANY_PHONE", "(11) 93876-9218").strip()
 COMPANY_EMAIL = os.getenv("COMPANY_EMAIL", "contato@opportunityead.com").strip() or "contato@opportunityead.com"
 CERTIFICATE_ISSUER = os.getenv("CERTIFICATE_ISSUER", "").strip()
 

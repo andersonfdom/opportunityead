@@ -1,6 +1,6 @@
 from fastapi import APIRouter, Depends, HTTPException, Query, Request
 from sqlalchemy import select, func, or_
-from app.config import CERTIFICATE_ISSUER, COMPANY_ADDRESS, COMPANY_CNPJ, COMPANY_EMAIL, COMPANY_LEGAL_NAME
+from app.config import CERTIFICATE_ISSUER, COMPANY_ADDRESS, COMPANY_CNPJ, COMPANY_EMAIL, COMPANY_LEGAL_NAME, COMPANY_PHONE, COMPANY_TRADE_NAME
 from app.database import get_db
 from app.models import (
     Category,
@@ -103,15 +103,17 @@ def search(
 
 @router.get("/company")
 def company():
-    """Dados públicos da empresa vindos do ambiente; vazio = em atualização."""
+    """Dados públicos da empresa informados pelo cliente."""
     data = {
         "legal_name": COMPANY_LEGAL_NAME,
+        "trade_name": COMPANY_TRADE_NAME,
         "cnpj": COMPANY_CNPJ,
         "address": COMPANY_ADDRESS,
         "email": COMPANY_EMAIL,
+        "phone": COMPANY_PHONE,
         "certificate_issuer": CERTIFICATE_ISSUER,
     }
-    data["complete"] = all(data.values())
+    data["complete"] = all(data[k] for k in ("legal_name", "cnpj", "address", "email"))
     return data
 
 

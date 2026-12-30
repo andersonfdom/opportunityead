@@ -321,7 +321,8 @@ export function SourceLayout({
                 <li>
                   <Icon name="building" />
                   <span>
-                    {settings.address || "Atendimento em todo o Brasil"}
+                    {settings.address ||
+                      "Rua Leonardo de Fassio, 97, Jardim Santa Helena, São Paulo/SP, CEP 04.785-020"}
                   </span>
                 </li>
                 {phone && (
@@ -461,10 +462,24 @@ export function SourceLayout({
               <div className="site-footer__bottom">
                 <div className="container site-footer__bottom-inner">
                   <p>
-                    © {new Date().getFullYear()} Opportunity EAD. Todos os
-                    direitos reservados.
+                    © {new Date().getFullYear()} OPPORTUNITY
+                    PROFISSIONALIZANTE EAD. Todos os direitos reservados.
                   </p>
-                  <a href={site.privacy_url}>Política de Privacidade</a>
+                  <p className="site-footer__legal">
+                    DPR SERVICOS EMPRESARIAIS LTDA · CNPJ
+                    50.964.835/0001-30 · Rua Leonardo de Fassio, 97, Jardim
+                    Santa Helena, São Paulo/SP, CEP 04.785-020 · WhatsApp
+                    (11) 93876-9218 · contato@opportunityead.com
+                  </p>
+                  <nav aria-label="Informações legais">
+                    <a href="/contato/">Contato</a>{" "}
+                    <a href={site.privacy_url}>Política de Privacidade</a>{" "}
+                    <a href="/termos/">Termos de Uso</a>{" "}
+                    <a href="/cancelamento-e-reembolso/">
+                      Cancelamento e Reembolso
+                    </a>{" "}
+                    <a href="/certificado/">Certificado</a>
+                  </nav>
                 </div>
               </div>
             );

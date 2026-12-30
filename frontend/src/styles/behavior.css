@@ -218,3 +218,89 @@ html { scroll-behavior: smooth; }
 .course-card__media .oe-media-fallback,
 .product .oe-media-fallback { min-height: 180px; width: 100%; }
 body { background: #f7f5ef; }
+
+/* 30/12: contraste profissional — verde institucional legível, sem texto escuro sobre fundo escuro */
+:root{
+  --green-950:#073b2a;--green-900:#0a4d38;--green-800:#0d5f46;--green-700:#0f7355;--green-600:#12805f;
+  --green-300:#8fc7b2;--green-100:#dcefe8;--green-050:#f0f8f4;
+  --gold-600:#9a6b14;--gold-500:#c9972f;--gold-400:#e3bd63;
+  --ink:#12261c;--muted:#40584c;--surface:#f7f9f7;--surface-strong:#edf3ef;--line:#d5e0d9;
+}
+body{background:#f7f9f7;color:var(--ink)}
+h1,h2,h3,h4{color:var(--green-950)}
+a{color:#0b6549}a:hover{color:var(--green-950)}
+.eyebrow{color:#0b6549}
+.site-header{background:rgba(255,255,255,.98);color:var(--ink)}
+.site-header a,.primary-menu a{color:var(--green-950)}
+.site-header a:hover,.primary-menu a:hover{color:#0b6549}
+.button--primary,.button--contact,.site-header__login{background:var(--green-800);color:#fff}
+.button--primary:hover,.button--contact:hover,.site-header__login:hover{background:var(--green-950);color:#fff}
+.button--gold{background:var(--gold-400);color:#17301f}
+.button--outline{border-color:var(--green-800);color:var(--green-950);background:#fff}
+.button--outline:hover{background:var(--green-800);color:#fff}
+
+/* Áreas verdes: fundo menos fechado e texto sempre claro */
+.hero,.section--dark,.page-hero,.booking,.differentials-hero{
+  background:radial-gradient(circle at 78% 12%,rgba(227,189,99,.20),transparent 28rem),linear-gradient(135deg,#0a4d38,#073b2a 72%);
+  color:#fff;
+}
+.hero :where(h1,h2,h3,h4),.section--dark :where(h1,h2,h3,h4),.page-hero :where(h1,h2,h3,h4),
+.booking :where(h1,h2,h3,h4),.differentials-hero :where(h1,h2,h3,h4),
+.section-heading--light :where(h1,h2,h3,h4){color:#fff}
+.hero :where(p,li),.section--dark :where(p,li),.page-hero :where(p,li),
+.booking :where(p,li),.differentials-hero :where(p,li),.section-heading--light>p{color:rgba(255,255,255,.92)}
+.hero .eyebrow,.section--dark .eyebrow,.page-hero .eyebrow,.booking .eyebrow,.differentials-hero .eyebrow{color:#f0cd78}
+.hero a:not(.button),.section--dark a:not(.button),.page-hero a:not(.button),.booking a:not(.button),.differentials-hero a:not(.button){color:#f0cd78}
+.hero h1 span{color:#f0cd78}
+
+/* Cards claros dentro ou fora de seção verde mantêm texto escuro */
+:where(.study-mode-card,.course-card,.category-card,.products-category-card,.content-card,.plan-card,.pillar-card,.partnership-card,.differential-card,.booking__form,.lead-form,.empty-state){
+  background:#fff;color:var(--ink);
+}
+:where(.study-mode-card,.course-card,.category-card,.products-category-card,.content-card,.plan-card,.pillar-card,.partnership-card,.differential-card,.booking__form,.lead-form,.empty-state) :where(h1,h2,h3,h4){color:var(--green-950)}
+:where(.study-mode-card,.course-card,.category-card,.products-category-card,.content-card,.plan-card,.pillar-card,.partnership-card,.differential-card,.booking__form,.lead-form,.empty-state) :where(p,li,label,small){color:#33483d}
+:where(.study-mode-card,.course-card,.category-card,.products-category-card,.content-card,.plan-card) a:not(.button){color:#0b6549}
+
+/* Bloco de slogan injetado: cartão claro, legível sobre qualquer fundo */
+.oe-client-correction{
+  margin-block:1.5rem;padding:clamp(2rem,5vw,3.5rem) clamp(1.25rem,4vw,3rem);
+  background:linear-gradient(135deg,#fff,#eef7f2);color:var(--ink);
+  border:1px solid var(--line);border-radius:1.25rem;box-shadow:var(--shadow-sm);
+}
+.oe-client-correction :where(h1,h2,h3,h4){color:var(--green-950)}
+.oe-client-correction :where(p,li){color:#33483d}
+.oe-client-correction .eyebrow{color:#0b6549}
+
+/* Formulários, login/cadastro, produtos e checkout */
+:where(input,select,textarea){background:#fff;color:var(--ink);border-color:#b9cbc1}
+:where(input,select,textarea)::placeholder{color:#5a6d61;opacity:1}
+label{color:var(--ink)}
+.booking__form label,.lead-form label{color:var(--ink)}
+.woocommerce,.opportunity-commerce,.page-main{background:#f7f9f7;color:var(--ink)}
+.woocommerce :where(h1,h2,h3,h4),.page-main :where(h1,h2,h3,h4){color:var(--green-950)}
+.page-main .page-hero :where(h1,h2,h3,h4){color:#fff}
+.page-main .page-hero :where(p,li){color:rgba(255,255,255,.92)}
+
+/* Rodapé principal e rodapé legal */
+.site-footer{background:#073b2a;color:rgba(255,255,255,.90)}
+.site-footer :where(h1,h2,h3,h4){color:#fff}
+.site-footer :where(p,li){color:rgba(255,255,255,.90)}
+.site-footer a{color:#f0cd78}.site-footer a:hover{color:#fff}
+.site-footer__bottom{border-top:1px solid rgba(255,255,255,.22);color:rgba(255,255,255,.92)}
+.site-footer__legal{margin-top:.35rem}
+.oe-legal-footer{background:#fff;color:var(--ink);border-top:1px solid var(--line);padding:2rem 0}
+.oe-legal-footer__inner{display:grid;gap:1.25rem}
+.oe-company-block{font-style:normal;line-height:1.65;color:#33483d}
+.oe-company-block strong{color:var(--green-950)}
+.oe-company-block a{color:#0b6549;font-weight:700}
+.oe-legal-footer nav{display:flex;gap:1rem;flex-wrap:wrap}
+.oe-legal-footer nav a{color:#0b6549;font-weight:700}
+@media(min-width:64rem){.oe-legal-footer__inner{grid-template-columns:1.4fr 1fr;align-items:start}.oe-legal-footer nav{justify-content:flex-end}}
+
+body{background:#f7f9f7!important}
+.oe-trust-page{background:#f7f9f7;color:var(--ink);padding:2rem 0 4rem}
+.oe-trust-card{background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:1.25rem;box-shadow:var(--shadow-sm);margin-top:1rem}
+.oe-trust-card :where(h1,h2,h3,h4){color:var(--green-950)}
+.oe-trust-card :where(p,li){color:#33483d}
+.oe-trust-card a{color:#0b6549}
+.oe-trust-card .oe-company-block{background:#f0f8f4;border:1px solid var(--line);border-radius:1rem;padding:1rem 1.25rem;margin-bottom:1.5rem}
