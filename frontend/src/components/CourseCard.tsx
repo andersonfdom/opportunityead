@@ -13,18 +13,13 @@ export function CourseCard({ course, featured = false }: { course: Course; featu
     try { await api("/cart/items", { method: "PUT", body: JSON.stringify({ course_id: course.id, quantity: 1 }) }); location.href = destination; }
     catch (e) { setError((e as Error).message); setBusy(false); }
   }
-  const testPrice = course.price !== null && Number(course.price) < 1;
-  const price = testPrice
-    ? <p className="price oe-price-update">Preço em atualização</p>
-    : course.price !== null && <p className="price"><strong>{money(course.price)}</strong></p>;
-  const actions = course.purchasable ? (<>
+  const purchasable = course.price !== null && Number(course.price) > 0;
+  const price = course.price !== null && <p className="price"><strong>{money(course.price)}</strong></p>;
+  const actions = purchasable ? (<>
     <button className="button button--primary" type="button" disabled={busy} onClick={() => add("/finalizar-compra/")}>{busy ? "Adicionando…" : "Comprar agora"}</button>
     <button className="button button--outline" type="button" disabled={busy} onClick={() => add("/carrinho/")}>Adicionar ao carrinho</button>
   </>) : (
-    <a className="button button--primary" target="_blank" rel="noopener noreferrer"
-      href={"https://wa.me/5511938769218?text=" + encodeURIComponent("Olá! Quero saber o preço e como comprar: " + course.title)}>
-      Falar com a equipe
-    </a>
+    <a className="button button--primary" href={course.path}>Ver detalhes</a>
   );
   if (featured) return (
     <article className="course-card">

@@ -51,9 +51,9 @@ def course_dict(course, categories):
     ]
     result = {key: getattr(course, key) for key in keys}
     result["categories"] = categories.get(course.id, [])
-    # Preço abaixo de R$ 1,00 é tratado como teste/configuração pendente:
-    # não vender em produção até a equipe confirmar o preço final.
-    result["purchasable"] = course.price is not None and course.price >= 1
+    # O preço cadastrado é o preço de venda vigente, inclusive valores
+    # abaixo de R$ 1,00, até a equipe alterá-lo no painel.
+    result["purchasable"] = course.price is not None and course.price > 0
     result["path"] = "/produto/" + course.slug + "/"
     return result
 

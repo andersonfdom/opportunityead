@@ -84,16 +84,7 @@ export function CoursePage({ course }: { course: Course }) {
                 </p>
               </div>
             )}
-            {course.price !== null && Number(course.price) < 1 ? (
-              <p className="woocommerce-info" role="status">
-                Preço em atualização. Este produto ainda não pode ser comprado
-                pelo site; fale com a equipe pelo{" "}
-                <a href="https://wa.me/5511938769218?text=Ol%C3%A1!%20Quero%20saber%20o%20pre%C3%A7o%20e%20como%20comprar%20este%20produto." target="_blank" rel="noopener noreferrer">
-                  WhatsApp (11) 93876-9218
-                </a>{" "}
-                ou pelo e-mail contato@opportunityead.com.
-              </p>
-            ) : course.price !== null && (
+            {course.price !== null && (
               <p className="price">
                 {course.regular_price &&
                   Number(course.regular_price) > Number(course.price) && (
@@ -105,7 +96,7 @@ export function CoursePage({ course }: { course: Course }) {
             <div className="woocommerce-product-details__short-description">
               {parse(course.excerpt)}
             </div>
-            {course.purchasable && (
+            {course.price !== null && Number(course.price) > 0 && (
               <>
                 <button
                   type="button"
