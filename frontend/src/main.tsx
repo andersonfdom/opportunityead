@@ -6,6 +6,7 @@ import type { Bootstrap } from "./types";
 import "./styles/original.css";
 import "./styles/behavior.css";
 import "./styles/responsive.css";
+import "./styles/professional.css";
 
 declare global {
   interface Window {
