@@ -9,7 +9,7 @@ import { AdminPage } from "./pages/AdminPage";
 import { Icon } from "./components/Icon";
 import { ContentCard } from "./components/ContentCard";
 import { BookingPage } from "./pages/BookingPage";
-import { TrustPage, TrustFooter, TRUST_PATHS } from "./pages/TrustPage";
+import { TrustPage, SiteFooter, TRUST_PATHS } from "./pages/TrustPage";
 import { ClientCorrections } from "./components/ClientCorrections";
 import { SchedulingPage } from "./pages/SchedulingPage";
 import { InfoPage, INFO_PATHS } from "./pages/InfoPage";
@@ -165,8 +165,7 @@ export function App({ data }: { data: Bootstrap }) {
     >
       <Header site={data.site} /><ClientCorrections path={data.path} />
       {body}
-      <SourceLayout html={data.site.footer_layout} site={data.site} />
-      <TrustFooter />
+      <SiteFooter site={data.site} />
     </PageContext.Provider>
   );
 }

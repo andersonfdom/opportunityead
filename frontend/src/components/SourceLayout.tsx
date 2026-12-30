@@ -494,62 +494,69 @@ export function SourceLayout({
 }
 
 export function Header({ site }: { site: Site }) {
-  const container = useRef<HTMLDivElement>(null);
+  const context = useContext(PageContext);
   const [open, setOpen] = useState(false);
   useEffect(() => {
-    document.body.classList.toggle("is-menu-open", open);
-    const toggle =
-      container.current?.querySelector<HTMLButtonElement>("[data-menu-toggle]");
-    toggle?.setAttribute("aria-expanded", String(open));
-    if (open)
-      container.current
-        ?.querySelector<HTMLElement>("[data-menu-panel] a")
-        ?.focus();
-    return () => document.body.classList.remove("is-menu-open");
-  }, [open]);
-  useEffect(() => {
-    const query = matchMedia("(min-width:1180px)");
+    const query = matchMedia("(min-width:80rem)");
     const close = () => setOpen(false);
     query.addEventListener("change", close);
     return () => query.removeEventListener("change", close);
   }, []);
+  const links: [string, string][] = [
+    ["/institucional/", "Institucional"],
+    ["/cursos/", "Produtos"],
+    ["/seja-representante/", "Representante"],
+    ["/seja-franqueado/", "Franqueado"],
+    ["/seja-master-franqueado/", "Master franqueado"],
+    ["/nossos-diferenciais/", "Diferenciais"],
+    ["/carrinho/", "Carrinho"],
+  ];
+  const current = (url: string) =>
+    url === "/cursos/"
+      ? context.path === url || context.path.startsWith("/produto/")
+      : context.path === url;
+  const nav = (
+    <ul className="oe-nav__list">
+      {links.map(([url, label]) => (
+        <li key={url}>
+          <a href={url} aria-current={current(url) ? "page" : undefined} onClick={() => setOpen(false)}>
+            {label}
+          </a>
+        </li>
+      ))}
+    </ul>
+  );
+  const actions = (
+    <>
+      <a className="button button--contact" href="https://wa.me/5511938769218" target="_blank" rel="noopener noreferrer">
+        Fale Conosco
+      </a>
+      <a className="button button--primary" href="/login/">Faça seu login</a>
+    </>
+  );
   return (
-    <div
-      ref={container}
-      onClick={(e) => {
-        const target = e.target as HTMLElement;
-        if (target.closest("[data-menu-toggle]")) setOpen(!open);
-        if (target.closest("[data-menu-panel] a")) setOpen(false);
-      }}
-      onKeyDown={(e) => {
-        if (!open) return;
-        const button =
-          container.current?.querySelector<HTMLButtonElement>(
-            "[data-menu-toggle]",
-          );
-        if (e.key === "Escape") {
-          setOpen(false);
-          button?.focus();
-        }
-        if (e.key === "Tab") {
-          const nodes = Array.from(
-            container.current?.querySelectorAll<HTMLElement>(
-              "a[href],button",
-            ) || [],
-          ).filter((v) => v.getClientRects().length);
-          const first = nodes[0],
-            last = nodes.at(-1);
-          if (e.shiftKey && document.activeElement === first) {
-            e.preventDefault();
-            last?.focus();
-          } else if (!e.shiftKey && document.activeElement === last) {
-            e.preventDefault();
-            first?.focus();
-          }
-        }
-      }}
-    >
-      <SourceLayout html={site.header_layout} site={site} />
-    </div>
+    <header className="oe-header">
+      <div className="container oe-header__inner">
+        <a className="oe-brand" href="/" aria-label="Opportunity EAD — início">
+          {site.logo && <img className="oe-brand__logo" src={site.logo} alt="" width="54" height="54" />}
+          <span className="oe-brand__text">
+            <span className="oe-brand__name">OPPORTUNITY EAD</span>
+            <span className="oe-brand__tagline">Conhecimento que transforma!</span>
+          </span>
+        </a>
+        <nav className="oe-nav" aria-label="Menu principal">{nav}</nav>
+        <div className="oe-header__actions">{actions}</div>
+        <button className="oe-menu-button" type="button" aria-expanded={open}
+          aria-controls="oe-mobile-menu" onClick={() => setOpen(!open)}>
+          {open ? "Fechar ✕" : "Menu ☰"}
+        </button>
+      </div>
+      <div className="oe-mobile-panel" id="oe-mobile-menu" data-open={open}>
+        <div className="container">
+          <nav aria-label="Menu principal móvel">{nav}</nav>
+          <div className="oe-mobile-panel__actions">{actions}</div>
+        </div>
+      </div>
+    </header>
   );
 }

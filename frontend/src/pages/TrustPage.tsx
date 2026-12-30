@@ -58,6 +58,72 @@ export function TrustFooter() {
     </div>
   </footer>;
 }
+
+export function SiteFooter({ site }: { site: Site }) {
+  const company = useCompany();
+  const year = new Date().getFullYear();
+  return <footer className="oe-footer">
+    <div className="container oe-footer__grid">
+      <div>
+        <div className="oe-footer__brand">
+          {site.logo && <img className="oe-footer__logo" src={site.logo} alt="" width="64" height="64" />}
+          <div>
+            <div className="oe-footer__name">OPPORTUNITY EAD</div>
+            <div className="oe-footer__tagline">Conhecimento que transforma!</div>
+          </div>
+        </div>
+        <p className="oe-footer__about">Cursos profissionalizantes com matrícula assistida, acompanhamento da equipe e próximo passo claro após o pagamento.</p>
+      </div>
+      <nav aria-label="Navegação do rodapé">
+        <h3>Navegação</h3>
+        <ul className="oe-footer__links">
+          <li><a href="/institucional/">Institucional</a></li>
+          <li><a href="/cursos/">Produtos</a></li>
+          <li><a href="/nossos-diferenciais/">Nossos diferenciais</a></li>
+          <li><a href="/seja-representante/">Seja um representante</a></li>
+          <li><a href="/seja-franqueado/">Seja um franqueado</a></li>
+          <li><a href="/seja-master-franqueado/">Master franqueado</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Informações legais">
+        <h3>Informações</h3>
+        <ul className="oe-footer__links">
+          <li><a href="/contato/">Contato</a></li>
+          <li><a href="/privacidade/">Política de Privacidade</a></li>
+          <li><a href="/termos/">Termos de Uso</a></li>
+          <li><a href="/cancelamento-e-reembolso/">Cancelamento e Reembolso</a></li>
+          <li><a href="/certificado/">Certificado</a></li>
+          <li><a href="/login/">Área do aluno</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h3>Empresa e contato</h3>
+        <address className="oe-footer__legal">
+          <strong>{company.trade_name || "OPPORTUNITY PROFISSIONALIZANTE EAD"}</strong>
+          <span>{company.legal_name}</span>
+          <span>CNPJ: {company.cnpj}</span>
+          <span>{company.address}</span>
+        </address>
+        <p className="oe-footer__contact">
+          <a href="https://wa.me/5511938769218" target="_blank" rel="noopener noreferrer">WhatsApp: {company.phone || "(11) 93876-9218"}</a>
+          <a href={`mailto:${company.email}`}>{company.email}</a>
+        </p>
+      </div>
+    </div>
+    <div className="oe-footer__bottom">
+      <div className="container oe-footer__bottom-inner">
+        <p>© {year} OPPORTUNITY PROFISSIONALIZANTE EAD. Todos os direitos reservados.</p>
+        <nav aria-label="Links legais rápidos">
+          <a href="/privacidade/">Privacidade</a>
+          <a href="/termos/">Termos</a>
+          <a href="/cancelamento-e-reembolso/">Reembolso</a>
+          <a href="/certificado/">Certificado</a>
+        </nav>
+      </div>
+    </div>
+  </footer>;
+}
+
 export function TrustPage({ path, site }: { path: string; site: Site }) {
   const company = useCompany();
   const titles: Record<string,string> = {"/contato/":"Contato","/privacidade/":"Política de Privacidade","/politica-de-privacidade/":"Política de Privacidade","/termos/":"Termos de Uso","/termos-de-uso/":"Termos de Uso","/cancelamento-e-reembolso/":"Cancelamento e Reembolso","/certificado/":"Certificado"};

@@ -7,6 +7,7 @@ import "./styles/original.css";
 import "./styles/behavior.css";
 import "./styles/responsive.css";
 import "./styles/professional.css";
+import "./styles/designer.css";
 
 declare global {
   interface Window {

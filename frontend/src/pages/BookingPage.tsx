@@ -162,7 +162,7 @@ export function BookingPage({
   }
   return (
     <main id="conteudo" className="site-main page-main">
-      <link rel="stylesheet" href="/theme/fluent-booking-public.css" />
+      
       <div className="container container--narrow section-space">
         <h1>{event?.title || "Agendamento"}</h1>
         {error && (

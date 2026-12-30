@@ -166,7 +166,7 @@ export function NativeForm({
   }
   return (
     <div className="fluentform">
-      <link rel="stylesheet" href="/theme/fluent-forms-public.css" />
+      
       {error && <p role="alert">{error}</p>}
       {message && (
         <p role="status" className="ff-message-success">
